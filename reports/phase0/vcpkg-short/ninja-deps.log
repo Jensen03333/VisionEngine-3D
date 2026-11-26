@@ -1,0 +1,168 @@
+start=2026-11-26T13:28:21.0536322+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+args=-C V:\b -t deps CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj
+CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj: #deps 162, deps mtime 8173740974929813 (VALID)
+    C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/outputs/VisionEngine-3D/include/vision_engine/core/frame_context.hpp
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/assert.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memcpy_s.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memory.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_search.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_stdio_config.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_terminate.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wconio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wdirect.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wprocess.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstring.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wtime.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/crtdbg.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/ctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/errno.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/float.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/locale.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stddef.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/string.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/stat.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/types.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/time.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/wchar.h
+    deps/x64-windows/include/eigen3/Eigen/Core
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ArithmeticSequence.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Array.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ArrayBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ArrayWrapper.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Assign.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/AssignEvaluator.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/BandMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Block.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/BooleanRedux.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CommaInitializer.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ConditionEstimator.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CoreEvaluators.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CoreIterators.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CwiseTernaryOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CwiseUnaryOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/CwiseUnaryView.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/DenseBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/DenseCoeffsBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/DenseStorage.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Diagonal.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/DiagonalMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/DiagonalProduct.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Dot.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/EigenBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Fuzzy.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/GeneralProduct.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/GenericPacketMath.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/GlobalFunctions.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/IO.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/IndexedView.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Inverse.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Map.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/MapBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/MathFunctions.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/MathFunctionsImpl.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Matrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/MatrixBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/NestByValue.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/NoAlias.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/NumTraits.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/PartialReduxEvaluator.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/PermutationMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/PlainObjectBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Product.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ProductEvaluators.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Random.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Redux.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Ref.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Replicate.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Reshaped.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/ReturnByValue.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Reverse.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Select.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/SelfAdjointView.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/SelfCwiseBinaryOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Solve.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/SolveTriangular.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/SolverBase.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/StableNorm.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/StlIterators.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Stride.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Swap.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Transpose.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Transpositions.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/TriangularMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/VectorBlock.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/VectorwiseOp.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/Visitor.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/BFloat16.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/ConjHelper.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/Half.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/Settings.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/TypeCasting.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/Complex.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/MathFunctions.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/TypeCasting.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/BinaryFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/NullaryFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/StlFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/TernaryFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/functors/UnaryFunctors.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralBlockPanelKernel.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixVector.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/Parallelizer.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixVector.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointProduct.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularMatrixMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularSolverMatrix.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularSolverVector.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/BlasUtil.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/Constants.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/ForwardDeclarations.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/IndexedViewHelper.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/IntegralConstant.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/MKL_support.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/Macros.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/Memory.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/Meta.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/ReenableStupidWarnings.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/ReshapedHelper.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/StaticAssert.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/SymbolicIndex.h
+    deps/x64-windows/include/eigen3/Eigen/src/Core/util/XprHelper.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/ArrayCwiseBinaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/ArrayCwiseUnaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/BlockMethods.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/CommonCwiseBinaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/CommonCwiseUnaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/IndexedViewMethods.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/MatrixCwiseBinaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/MatrixCwiseUnaryOps.h
+    deps/x64-windows/include/eigen3/Eigen/src/plugins/ReshapedMethods.h
+
+exit=0 wall_ms=42

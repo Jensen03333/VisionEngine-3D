@@ -1,0 +1,35 @@
+{
+  "split": "test",
+  "frames": 113,
+  "reviewed_frames": 102,
+  "instance_slots": 269,
+  "unmatched": 0,
+  "instances_iou_over_995": 269,
+  "mean_iou": 0.9999995623536426,
+  "min_iou": 0.999938856618771,
+  "fraction_iou_over_995": 1.0,
+  "python_ort_cpp": {
+    "instance_slots": 269,
+    "unmatched": 0,
+    "instances_iou_over_995": 269,
+    "mean_iou": 0.9999995623536426,
+    "min_iou": 0.999938856618771,
+    "fraction_iou_over_995": 1.0,
+    "max_abs": {
+      "box_px": 0.0,
+      "score": 0.0,
+      "coefficient": 0.0,
+      "prototype": 0.0
+    }
+  },
+  "torch_python_ort": {
+    "instance_slots": 269,
+    "unmatched": 0,
+    "instances_iou_over_995": 269,
+    "mean_iou": 1.0,
+    "min_iou": 1.0,
+    "fraction_iou_over_995": 1.0
+  },
+  "input_max_abs": 0.0,
+  "strict_gate_passed": true
+}

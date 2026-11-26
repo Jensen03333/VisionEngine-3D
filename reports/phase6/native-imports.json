@@ -1,0 +1,43 @@
+[
+  {
+    "target": "run_phase6_comparison",
+    "sha256": "D7EB59E9E51E9DCAD44037D163D32BF2FA4B7A330777C674531394C44FCE1DF3",
+    "imports": [
+      "pcl_registration.dll",
+      "pcl_search.dll",
+      "pcl_common.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "KERNEL32.dll"
+    ]
+  },
+  {
+    "target": "run_vision_pipeline",
+    "sha256": "D16120449F37E47C08D99D297E72F9A6A57C7186218BB8D574F003A8A34FAD5C",
+    "imports": [
+      "onnxruntime.dll",
+      "bcrypt.dll",
+      "MSVCP140.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "KERNEL32.dll"
+    ]
+  }
+]

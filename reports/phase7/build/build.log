@@ -1,0 +1,43 @@
+start=2026-11-26T17:51:57.1471157+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase6-signoff --parallel 2
+[1/39] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[2/39] Linking CXX static library vision_pointcloud.lib
+[3/39] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[4/39] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[5/39] Linking CXX static library vision_bop.lib
+[6/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\model.cpp.obj
+[7/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh.cpp.obj
+[8/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\metrics.cpp.obj
+[9/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh_ransac.cpp.obj
+[10/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\robust_icp.cpp.obj
+[11/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\ppf.cpp.obj
+[12/39] Building CXX object CMakeFiles\vision_grasp.dir\src\grasp\guidance.cpp.obj
+[13/39] Building CXX object CMakeFiles\vision_pose.dir\src\pose\point_icp.cpp.obj
+[14/39] Linking CXX static library vision_pose.lib
+[15/39] Building CXX object CMakeFiles\vision_grasp.dir\src\grasp\protocol.cpp.obj
+[16/39] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[17/39] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\pose_replay.cpp.obj
+[18/39] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\guidance_replay.cpp.obj
+[19/39] Building CXX object CMakeFiles\ve_pcl_baseline.dir\apps\pcl_icp.cpp.obj
+[20/39] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[21/39] Building CXX object CMakeFiles\run_seg_benchmark.dir\apps\run_seg_benchmark.cpp.obj
+[22/39] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\inference_release_test.cpp.obj
+[23/39] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\inference_letterbox_reference_test.cpp.obj
+[24/39] Building CXX object CMakeFiles\run_benchmark_suite.dir\apps\run_benchmark_suite.cpp.obj
+[25/39] Linking CXX static library vision_grasp.lib
+[26/39] Building CXX object CMakeFiles\vision_grasp_tests.dir\tests\grasp_test.cpp.obj
+[27/39] Linking CXX static library ve_pcl_baseline.lib
+[28/39] Building CXX object CMakeFiles\vision_pose_tests.dir\tests\pose_test.cpp.obj
+[29/39] Building CXX object CMakeFiles\run_phase6_comparison.dir\apps\run_phase6_comparison.cpp.obj
+[30/39] Linking CXX executable run_vision_pipeline.exe
+[31/39] Linking CXX executable vision_phase1_tests.exe
+[32/39] Linking CXX executable run_seg_benchmark.exe
+[33/39] Linking CXX executable vision_infer_tests.exe
+[34/39] Linking CXX executable run_benchmark_suite.exe
+[35/39] Building CXX object CMakeFiles\ve_pcl_tests.dir\tests\pcl_icp_test.cpp.obj
+[36/39] Linking CXX executable vision_pose_tests.exe
+[37/39] Linking CXX executable vision_grasp_tests.exe
+[38/39] Linking CXX executable run_phase6_comparison.exe
+[39/39] Linking CXX executable ve_pcl_tests.exe
+exit=0 wall_ms=45742

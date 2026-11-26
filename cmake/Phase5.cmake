@@ -1,0 +1,18 @@
+add_library(vision_pose STATIC src/pose/model.cpp src/pose/metrics.cpp src/pose/fpfh.cpp
+  src/pose/fpfh_ransac.cpp src/pose/robust_icp.cpp src/pose/ppf.cpp src/pose/point_icp.cpp)
+add_library(VisionEngine::pose ALIAS vision_pose)
+target_link_libraries(vision_pose PUBLIC VisionEngine::bop PRIVATE yaml-cpp::yaml-cpp)
+ve_enable_warnings(vision_pose)
+target_link_libraries(run_vision_pipeline PRIVATE VisionEngine::pose)
+target_sources(run_vision_pipeline PRIVATE apps/pose_replay.cpp)
+target_compile_definitions(run_vision_pipeline PRIVATE VE_WITH_POSE)
+add_executable(run_benchmark_suite apps/run_benchmark_suite.cpp)
+target_link_libraries(run_benchmark_suite PRIVATE VisionEngine::pose)
+ve_enable_warnings(run_benchmark_suite)
+
+if(BUILD_TESTING)
+  add_executable(vision_pose_tests tests/pose_test.cpp)
+  target_link_libraries(vision_pose_tests PRIVATE VisionEngine::pose GTest::gtest_main)
+  ve_enable_warnings(vision_pose_tests)
+  gtest_discover_tests(vision_pose_tests DISCOVERY_TIMEOUT 45)
+endif()

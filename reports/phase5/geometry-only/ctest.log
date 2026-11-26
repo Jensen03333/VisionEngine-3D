@@ -1,0 +1,108 @@
+start=2026-11-26T17:18:24.2697612+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe
+args=--test-dir C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev --output-on-failure --no-tests=error -j 1
+Internal ctest changing into directory: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase5-dev
+Test project C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase5-dev
+      Start  1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew
+ 1/49 Test  #1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew ..............................   Passed    0.01 sec
+      Start  2: FrameContext.PreservesStorageAcrossOwnershipHandoff
+ 2/49 Test  #2: FrameContext.PreservesStorageAcrossOwnershipHandoff ..............................   Passed    0.01 sec
+      Start  3: FrameContext.PreservesGrayAndRawDepthUnits
+ 3/49 Test  #3: FrameContext.PreservesGrayAndRawDepthUnits .......................................   Passed    0.01 sec
+      Start  4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids
+ 4/49 Test  #4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids ........................   Passed    0.01 sec
+      Start  5: FrameContext.RejectsEmptyGridAndAddressOverflow
+ 5/49 Test  #5: FrameContext.RejectsEmptyGridAndAddressOverflow ..................................   Passed    0.01 sec
+      Start  6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths
+ 6/49 Test  #6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths ...........................   Passed    0.01 sec
+      Start  7: FrameContext.RejectsNonFinitePrincipalPointAndSkew
+ 7/49 Test  #7: FrameContext.RejectsNonFinitePrincipalPointAndSkew ...............................   Passed    0.01 sec
+      Start  8: FrameContext.RejectsInvalidMetricScale
+ 8/49 Test  #8: FrameContext.RejectsInvalidMetricScale ...........................................   Passed    0.01 sec
+      Start  9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers
+ 9/49 Test  #9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers .......................   Passed    0.01 sec
+      Start 10: FrameContext.RejectsUnrecognizedColorEncoding
+10/49 Test #10: FrameContext.RejectsUnrecognizedColorEncoding ....................................   Passed    0.01 sec
+      Start 11: ScopedProfiler.MonotonicBoundsContainMeasuredWork
+11/49 Test #11: ScopedProfiler.MonotonicBoundsContainMeasuredWork ................................   Passed    0.02 sec
+      Start 12: ScopedProfiler.RecordsDuringExceptionUnwind
+12/49 Test #12: ScopedProfiler.RecordsDuringExceptionUnwind ......................................   Passed    0.01 sec
+      Start 13: ScopedProfiler.NestedScopesHaveIndependentOutputs
+13/49 Test #13: ScopedProfiler.NestedScopesHaveIndependentOutputs ................................   Passed    0.01 sec
+      Start 14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles
+14/49 Test #14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles ............................   Passed    0.01 sec
+      Start 15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep
+15/49 Test #15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep ....................   Passed    0.01 sec
+      Start 16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike
+16/49 Test #16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike ....................   Passed    0.01 sec
+      Start 17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity
+17/49 Test #17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity ..........   Passed    0.01 sec
+      Start 18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask
+18/49 Test #18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask ..........................   Passed    0.01 sec
+      Start 19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity
+19/49 Test #19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity .......................   Passed    0.01 sec
+      Start 20: Voxel.UsesSignedFloorCentroidColorAndStableOrder
+20/49 Test #20: Voxel.UsesSignedFloorCentroidColorAndStableOrder .................................   Passed    0.01 sec
+      Start 21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation
+21/49 Test #21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation ......................   Passed    0.01 sec
+      Start 22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction
+22/49 Test #22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction .........................   Passed    0.01 sec
+      Start 23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius
+23/49 Test #23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius .....................   Passed    0.01 sec
+      Start 24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint
+24/49 Test #24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint ...............................   Passed    0.01 sec
+      Start 25: Pipeline.PreservesAnInstanceWithPlanarGeometry
+25/49 Test #25: Pipeline.PreservesAnInstanceWithPlanarGeometry ...................................   Passed    0.01 sec
+      Start 26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray
+26/49 Test #26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray ............   Passed    0.02 sec
+      Start 27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles
+27/49 Test #27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles ..............   Passed    0.02 sec
+      Start 28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres
+28/49 Test #28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres ............   Passed    0.02 sec
+      Start 29: BopTest.RejectsImproperRotation
+29/49 Test #29: BopTest.RejectsImproperRotation ..................................................   Passed    0.02 sec
+      Start 30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError
+30/49 Test #30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError .................   Passed    0.02 sec
+      Start 31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale
+31/49 Test #31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale ..........................   Passed    0.02 sec
+      Start 32: BopTest.CameraAdaptersForwardTheSameImmutableFrame
+32/49 Test #32: BopTest.CameraAdaptersForwardTheSameImmutableFrame ...............................   Passed    0.02 sec
+      Start 33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex
+33/49 Test #33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex ...............................   Passed    0.02 sec
+      Start 34: BopTest.LoadsBinaryPlyAndBothStlEncodings
+34/49 Test #34: BopTest.LoadsBinaryPlyAndBothStlEncodings ........................................   Passed    0.02 sec
+      Start 35: Se3Exponential.QuarterTurnCouplesTranslationAndInvertsAtNegativeTwist
+35/49 Test #35: Se3Exponential.QuarterTurnCouplesTranslationAndInvertsAtNegativeTwist ............   Passed    0.01 sec
+      Start 36: PoseGeometry.AreaWeightedSamplingUsesMetricTrianglesAndRejectsEmptyArea
+36/49 Test #36: PoseGeometry.AreaWeightedSamplingUsesMetricTrianglesAndRejectsEmptyArea ..........   Passed    0.01 sec
+      Start 37: PoseGeometry.OrientedVoxelsDropOppositeNormalsAndTreeBreaksTiesByInputIndex
+37/49 Test #37: PoseGeometry.OrientedVoxelsDropOppositeNormalsAndTreeBreaksTiesByInputIndex ......   Passed    0.01 sec
+      Start 38: Fpfh.RigidMotionPreservesAllThreeMarginalsAndSparsePointsStayUnsupported
+38/49 Test #38: Fpfh.RigidMotionPreservesAllThreeMarginalsAndSparsePointsStayUnsupported .........   Passed    0.05 sec
+      Start 39: FpfhRansac.FindsFullPoseWithoutAnInitialTransformUnderPartialOcclusion
+39/49 Test #39: FpfhRansac.FindsFullPoseWithoutAnInitialTransformUnderPartialOcclusion ...........   Passed    0.29 sec
+      Start 40: FpfhRansac.RejectsSparseDescriptorsAndInvalidRatio
+40/49 Test #40: FpfhRansac.RejectsSparseDescriptorsAndInvalidRatio ...............................   Passed    0.02 sec
+      Start 41: FpfhRansac.EdgeCheckRejectsUniformScaleEvenWithMatchingDescriptors
+41/49 Test #41: FpfhRansac.EdgeCheckRejectsUniformScaleEvenWithMatchingDescriptors ...............   Passed    0.01 sec
+      Start 42: RobustIcp.BothKernelsRecoverPerturbationWithOcclusionDepthNoiseAndClutter
+42/49 Test #42: RobustIcp.BothKernelsRecoverPerturbationWithOcclusionDepthNoiseAndClutter ........   Passed    0.02 sec
+      Start 43: RobustIcp.TukeyRejectsBiasedReturnsWhileHuberRetainsBoundedInfluence
+43/49 Test #43: RobustIcp.TukeyRejectsBiasedReturnsWhileHuberRetainsBoundedInfluence .............   Passed    0.01 sec
+      Start 44: RobustIcp.ReportsUnobservablePlaneDisjointCloudAndUnconvergedBudget
+44/49 Test #44: RobustIcp.ReportsUnobservablePlaneDisjointCloudAndUnconvergedBudget ..............   Passed    0.01 sec
+      Start 45: RobustIcp.FinalFitnessAndBothResidualsAgreeWithExhaustiveCorrespondences
+45/49 Test #45: RobustIcp.FinalFitnessAndBothResidualsAgreeWithExhaustiveCorrespondences .........   Passed    0.05 sec
+      Start 46: RobustIcp.RejectsReflectionsInvalidSchedulesAndNonfiniteSamples
+46/49 Test #46: RobustIcp.RejectsReflectionsInvalidSchedulesAndNonfiniteSamples ..................   Passed    0.01 sec
+      Start 47: PoseMetrics.UsesCatalogSymmetryForOffsetAxisHalfTurnAndStrictDiameterThreshold
+47/49 Test #47: PoseMetrics.UsesCatalogSymmetryForOffsetAxisHalfTurnAndStrictDiameterThreshold ...   Passed    0.01 sec
+      Start 48: PoseMetrics.AddSQueriesTruthAgainstEstimateWithEuclideanUnsquaredDistances
+48/49 Test #48: PoseMetrics.AddSQueriesTruthAgainstEstimateWithEuclideanUnsquaredDistances .......   Passed    0.01 sec
+      Start 49: PoseMetrics.AngularErrorRemovesTextRoundoffAndADDUsesOriginalCoordinates
+49/49 Test #49: PoseMetrics.AngularErrorRemovesTextRoundoffAndADDUsesOriginalCoordinates .........   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 49
+
+Total Test time (real) =   1.08 sec
+exit=0 wall_ms=1117

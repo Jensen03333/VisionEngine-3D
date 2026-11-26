@@ -1,0 +1,161 @@
+start=2026-11-26T13:18:32.7589295+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=-S C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D -B C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\vcpkg -G Ninja -DCMAKE_CXX_COMPILER=cl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DBUILD_TESTING=ON "-DCMAKE_TOOLCHAIN_FILE=E:\Microsoft Visual Studio\vs2022\VC\vcpkg\scripts\buildsystems\vcpkg.cmake" -DVCPKG_TARGET_TRIPLET=x64-windows -DVE_USE_SYSTEM_DEPS=ON
+-- Running vcpkg install
+Fetching registry information from https://github.com/microsoft/vcpkg (HEAD)...
+Detecting compiler hash for triplet x64-windows...
+-- Automatically setting %HTTP(S)_PROXY% environment variables to "127.0.0.1:7897".
+Compiler found: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe
+The following packages will be built and installed:
+    eigen3:x64-windows@3.4.1#1 -- git+https://github.com/microsoft/vcpkg@ea6ed04401cca325eff95c17cc0d01326a3c6a85
+    gtest:x64-windows@1.17.0#2 -- git+https://github.com/microsoft/vcpkg@b8a81820356e90917e5eb5dfe0092bfac57dbb12
+  * vcpkg-cmake:x64-windows@2024-04-23 -- git+https://github.com/microsoft/vcpkg@e74aa1e8f93278a8e71372f1fa08c3df420eb840
+  * vcpkg-cmake-config:x64-windows@2024-05-23 -- git+https://github.com/microsoft/vcpkg@97a63e4bc1a17422ffe4eff71da53b4b561a7841
+Additional packages (*) will be modified to complete this operation.
+A suitable version of 7zip was not found (required v25.1.0).
+Downloading https://github.com/ip7z/7zip/releases/download/25.01/7z2501.exe -> 7z2501.7z.exe
+Successfully downloaded 7z2501.7z.exe
+Extracting 7zip...
+A suitable version of 7zr was not found (required v25.1.0).
+Downloading https://github.com/ip7z/7zip/releases/download/25.01/7zr.exe -> 7d84fcad-7zr.exe
+Successfully downloaded 7d84fcad-7zr.exe
+Restored 0 package(s) from C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\vcpkg-cache\archives in 484 us. Use --debug to see more details.
+Installing 1/4 vcpkg-cmake-config:x64-windows@2024-05-23...
+Building vcpkg-cmake-config:x64-windows@2024-05-23...
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\vcpkg-cache\registries\git-trees\97a63e4bc1a17422ffe4eff71da53b4b561a7841: info: installing from git registry git+https://github.com/microsoft/vcpkg@97a63e4bc1a17422ffe4eff71da53b4b561a7841
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg_cmake_config_fixup.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/vcpkg-port-config.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake-config_x64-windows/share/vcpkg-cmake-config/copyright
+-- Skipping post-build validation due to VCPKG_POLICY_EMPTY_PACKAGE
+Starting submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake-config:x64-windows: 115 ms
+vcpkg-cmake-config:x64-windows package ABI: 34dfd688f53b9d073ea781d8c7d4f8246dadd187d582e6794452f615f5628d6c
+Installing 2/4 vcpkg-cmake:x64-windows@2024-04-23...
+Building vcpkg-cmake:x64-windows@2024-04-23...
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\vcpkg-cache\registries\git-trees\e74aa1e8f93278a8e71372f1fa08c3df420eb840: info: installing from git registry git+https://github.com/microsoft/vcpkg@e74aa1e8f93278a8e71372f1fa08c3df420eb840
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_configure.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_build.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg_cmake_install.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake_x64-windows/share/vcpkg-cmake/vcpkg-port-config.cmake
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/vcpkg-cmake_x64-windows/share/vcpkg-cmake/copyright
+-- Performing post-build validation
+Starting submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in the background
+Elapsed time to handle vcpkg-cmake:x64-windows: 143 ms
+vcpkg-cmake:x64-windows package ABI: a2c189ffe22bae9e3205eaaaa29482b053b450f6ca009614a6da47645e1ac1f8
+Completed submission of vcpkg-cmake-config:x64-windows@2024-05-23 to 1 binary cache(s) in 84.8 ms
+Installing 3/4 eigen3:x64-windows@3.4.1#1...
+Building eigen3:x64-windows@3.4.1#1...
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\vcpkg-cache\registries\git-trees\ea6ed04401cca325eff95c17cc0d01326a3c6a85: info: installing from git registry git+https://github.com/microsoft/vcpkg@ea6ed04401cca325eff95c17cc0d01326a3c6a85
+CMake Warning at scripts/cmake/vcpkg_buildpath_length_warning.cmake:4 (message):
+  eigen3's buildsystem uses very long paths and may fail on your system.
+
+  We recommend moving vcpkg to a short path such as 'C:\src\vcpkg' or using
+  the subst command.
+Call Stack (most recent call first):
+  C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/vcpkg-cache/registries/git-trees/ea6ed04401cca325eff95c17cc0d01326a3c6a85/portfile.cmake:1 (vcpkg_buildpath_length_warning)
+  scripts/ports.cmake:206 (include)
+
+
+Downloading https://gitlab.com/libeigen/eigen/-/archive/3.4.1/eigen-3.4.1.tar.gz -> libeigen-eigen-3.4.1.tar.gz
+Successfully downloaded libeigen-eigen-3.4.1.tar.gz
+-- Extracting source C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/vcpkg-cache/downloads/libeigen-eigen-3.4.1.tar.gz
+-- Using source at C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/blds/eigen3/src/3.4.1-0ff0cf177d.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/eigen3_x64-windows/lib/pkgconfig/eigen3.pc
+Downloading msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst, trying https://mirror.msys2.org/mingw/mingw64/mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Successfully downloaded msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+Downloading msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst, trying https://mirror.msys2.org/msys/x86_64/msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+Successfully downloaded msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/vcpkg-cache/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/eigen3_x64-windows/debug/lib/pkgconfig/eigen3.pc
+-- Performing post-build validation
+Starting submission of eigen3:x64-windows@3.4.1#1 to 1 binary cache(s) in the background
+Elapsed time to handle eigen3:x64-windows: 49 s
+eigen3:x64-windows package ABI: 65c20d522214baa69e9c3494ffbaef4b848be2e4ece71fa2ba1616732b079879
+Completed submission of vcpkg-cmake:x64-windows@2024-04-23 to 1 binary cache(s) in 48.9 ms
+Installing 4/4 gtest:x64-windows@1.17.0#2...
+Building gtest:x64-windows@1.17.0#2...
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\vcpkg-cache\registries\git-trees\b8a81820356e90917e5eb5dfe0092bfac57dbb12: info: installing from git registry git+https://github.com/microsoft/vcpkg@b8a81820356e90917e5eb5dfe0092bfac57dbb12
+Downloading https://github.com/google/googletest/archive/v1.17.0.tar.gz -> google-googletest-v1.17.0.tar.gz
+Successfully downloaded google-googletest-v1.17.0.tar.gz
+-- Extracting source C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/vcpkg-cache/downloads/google-googletest-v1.17.0.tar.gz
+-- Applying patch 001-fix-UWP-death-test.patch
+-- Applying patch clang-tidy-no-lint.patch
+-- Applying patch fix-main-lib-path.patch
+-- Using source at C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/blds/gtest/src/v1.17.0-0c449efaff.clean
+-- Configuring x64-windows
+-- Building x64-windows-dbg
+-- Building x64-windows-rel
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest_main.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-all.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-assertion-result.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-death-test.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-filepath.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-internal-inl.h
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-matchers.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-port.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-printers.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-test-part.cc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/src/gtest-typed-test.cc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/lib/pkgconfig/gmock.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/lib/pkgconfig/gmock_main.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/lib/pkgconfig/gtest.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/lib/pkgconfig/gtest_main.pc
+-- Using cached msys2-mingw-w64-x86_64-pkgconf-1~2.4.3-1-any.pkg.tar.zst
+-- Using cached msys2-msys2-runtime-3.6.2-2-x86_64.pkg.tar.zst
+-- Using msys root at C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/vcpkg-cache/downloads/tools/msys2/9272adbcaf19caef
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/debug/lib/pkgconfig/gmock.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/debug/lib/pkgconfig/gmock_main.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/debug/lib/pkgconfig/gtest.pc
+-- Fixing pkgconfig file: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/debug/lib/pkgconfig/gtest_main.pc
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/share/gtest/copyright
+-- Installing: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg/vcpkg_installed/vcpkg/pkgs/gtest_x64-windows/share/gtest/usage
+-- Performing post-build validation
+Starting submission of gtest:x64-windows@1.17.0#2 to 1 binary cache(s) in the background
+Elapsed time to handle gtest:x64-windows: 29 s
+gtest:x64-windows package ABI: 77a37cd4c0ace94d54d02327ab27d36e7ca3a2d115de699b6fe6f9ef2973b8cf
+Installed contents are licensed to you by owners. Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+Packages installed in this vcpkg installation declare the following licenses:
+BSD-3-Clause
+MIT
+MPL-2.0
+eigen3 provides CMake targets:
+
+  # this is heuristically generated, and may not be correct
+  find_package(Eigen3 CONFIG REQUIRED)
+  target_link_libraries(main PRIVATE Eigen3::Eigen)
+
+eigen3 provides pkg-config modules:
+
+  # A C++ template library for linear algebra: vectors, matrices, and related algorithms
+  eigen3
+
+The package gtest is compatible with built-in CMake targets:
+
+    enable_testing()
+    
+    find_package(GTest CONFIG REQUIRED)
+    target_link_libraries(main PRIVATE GTest::gtest GTest::gtest_main GTest::gmock GTest::gmock_main)
+    
+    add_test(AllTestsInMain main)
+
+Completed submission of eigen3:x64-windows@3.4.1#1 to 1 binary cache(s) in 334 ms
+Waiting for 1 remaining binary cache submissions...
+Completed submission of gtest:x64-windows@1.17.0#2 to 1 binary cache(s) in 1 s (1/1)
+All requested installations completed successfully in: 1.3 min
+-- Running vcpkg install - done
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Using installed CMake packages: Eigen3 3.4.1, GTest 1.17.0
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (442.5s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/vcpkg
+exit=0 wall_ms=442701

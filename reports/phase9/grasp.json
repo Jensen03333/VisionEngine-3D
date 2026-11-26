@@ -1,0 +1,35 @@
+{
+  "frames": [
+    {
+      "frame": 2,
+      "obstacle_points": 386684,
+      "clear": 9,
+      "rejected": 51,
+      "status": 1,
+      "object_id": 23
+    },
+    {
+      "frame": 253,
+      "obstacle_points": 382134,
+      "clear": 9,
+      "rejected": 51,
+      "status": 1,
+      "object_id": 23
+    },
+    {
+      "frame": 493,
+      "obstacle_points": 223994,
+      "clear": 0,
+      "rejected": 0,
+      "status": 0,
+      "object_id": 0
+    }
+  ],
+  "json_loopback_frames": 3,
+  "ascii_loopback_frames": 1,
+  "all_candidate_counts_and_clearances_match_full_image": true,
+  "calibrated_base": {
+    "fixed_and_per_frame_x_shift_mm": 10,
+    "invalid_units_preserved_published_file": true
+  }
+}

@@ -1,0 +1,232 @@
+Source: C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D-Phase2
+Build: C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\p2-relocation, previously existing = False
+HTTP(S)/ALL_PROXY = http://127.0.0.1:9, NO_PROXY empty, two build jobs
+Verified 93 DS1 files, including 88 physical robot captures.
+**********************************************************************
+** Visual Studio 2022 Developer PowerShell v17.14.44
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- The C compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- Dependency yaml-cpp-0.8.0.tar.gz: bundled local archive
+-- Dependency lodepng-7b2893e.tar.gz: bundled local archive
+-- OpenCV ARCH: x64
+-- OpenCV RUNTIME: vc16
+-- OpenCV STATIC: OFF
+-- Found OpenCV: C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library (found suitable version "4.10.0", minimum required is "4") found components: core imgproc calib3d imgcodecs
+-- Found OpenCV 4.10.0 in C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library/cmake/x64/vc16/lib
+-- You might need to add C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake\x64\vc16\bin to your PATH to be able to run your applications.
+-- vision_calib | OpenCV 4.10.0 | C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (9.1s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/p2-relocation
+[1/66] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/66] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\binary.cpp.obj
+[4/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\convert.cpp.obj
+[5/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\depthguard.cpp.obj
+[6/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\directives.cpp.obj
+[7/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emit.cpp.obj
+[8/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitfromevents.cpp.obj
+[9/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitter.cpp.obj
+[10/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterstate.cpp.obj
+[11/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterutils.cpp.obj
+[12/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exceptions.cpp.obj
+[13/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\memory.cpp.obj
+[14/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exp.cpp.obj
+[15/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node.cpp.obj
+[16/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node_data.cpp.obj
+[17/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodebuilder.cpp.obj
+[18/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\null.cpp.obj
+[19/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodeevents.cpp.obj
+[20/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\ostream_wrapper.cpp.obj
+[21/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parse.cpp.obj
+[22/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parser.cpp.obj
+[23/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\regex_yaml.cpp.obj
+[24/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanscalar.cpp.obj
+[25/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanner.cpp.obj
+[26/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantag.cpp.obj
+[27/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantoken.cpp.obj
+[28/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\simplekey.cpp.obj
+[29/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\singledocparser.cpp.obj
+[30/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\stream.cpp.obj
+[31/66] Linking CXX static library vision_core.lib
+[32/66] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\tag.cpp.obj
+[33/66] Linking CXX static library vision_yaml.lib
+[34/66] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[35/66] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[36/66] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[37/66] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[38/66] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[39/66] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[40/66] Linking CXX static library vision_png.lib
+[41/66] Linking CXX static library vision_pointcloud.lib
+[42/66] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[43/66] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[44/66] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[45/66] Building CXX object CMakeFiles\vision_calib.dir\src\calib\camera.cpp.obj
+[46/66] Building CXX object CMakeFiles\vision_calib.dir\src\calib\refinement.cpp.obj
+[47/66] Linking CXX static library lib\gtest.lib
+[48/66] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[49/66] Building CXX object CMakeFiles\vision_calib.dir\src\calib\handeye.cpp.obj
+[50/66] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[51/66] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[52/66] Linking CXX static library vision_bop.lib
+[53/66] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[54/66] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[55/66] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[56/66] Linking CXX static library vision_calib.lib
+[57/66] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[58/66] Building CXX object CMakeFiles\run_handeye_calib.dir\apps\run_handeye_calib.cpp.obj
+[59/66] Linking CXX static library lib\gtest_main.lib
+[60/66] Linking CXX executable vision_core_smoke.exe
+[61/66] Linking CXX executable vision_core_tests.exe
+[62/66] Linking CXX executable run_vision_pipeline.exe
+[63/66] Linking CXX executable vision_phase1_tests.exe
+[64/66] Linking CXX executable run_handeye_calib.exe
+[65/66] Building CXX object CMakeFiles\vision_calib_tests.dir\tests\calibration_test.cpp.obj
+[66/66] Linking CXX executable vision_calib_tests.exe
+Internal ctest changing into directory: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/p2-relocation
+Test project C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/p2-relocation
+      Start  1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew
+ 1/46 Test  #1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew ..........................   Passed    0.01 sec
+      Start  2: FrameContext.PreservesStorageAcrossOwnershipHandoff
+ 2/46 Test  #2: FrameContext.PreservesStorageAcrossOwnershipHandoff ..........................   Passed    0.01 sec
+      Start  3: FrameContext.PreservesGrayAndRawDepthUnits
+ 3/46 Test  #3: FrameContext.PreservesGrayAndRawDepthUnits ...................................   Passed    0.01 sec
+      Start  4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids
+ 4/46 Test  #4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids ....................   Passed    0.01 sec
+      Start  5: FrameContext.RejectsEmptyGridAndAddressOverflow
+ 5/46 Test  #5: FrameContext.RejectsEmptyGridAndAddressOverflow ..............................   Passed    0.01 sec
+      Start  6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths
+ 6/46 Test  #6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths .......................   Passed    0.01 sec
+      Start  7: FrameContext.RejectsNonFinitePrincipalPointAndSkew
+ 7/46 Test  #7: FrameContext.RejectsNonFinitePrincipalPointAndSkew ...........................   Passed    0.01 sec
+      Start  8: FrameContext.RejectsInvalidMetricScale
+ 8/46 Test  #8: FrameContext.RejectsInvalidMetricScale .......................................   Passed    0.01 sec
+      Start  9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers
+ 9/46 Test  #9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers ...................   Passed    0.02 sec
+      Start 10: FrameContext.RejectsUnrecognizedColorEncoding
+10/46 Test #10: FrameContext.RejectsUnrecognizedColorEncoding ................................   Passed    0.01 sec
+      Start 11: ScopedProfiler.MonotonicBoundsContainMeasuredWork
+11/46 Test #11: ScopedProfiler.MonotonicBoundsContainMeasuredWork ............................   Passed    0.02 sec
+      Start 12: ScopedProfiler.RecordsDuringExceptionUnwind
+12/46 Test #12: ScopedProfiler.RecordsDuringExceptionUnwind ..................................   Passed    0.01 sec
+      Start 13: ScopedProfiler.NestedScopesHaveIndependentOutputs
+13/46 Test #13: ScopedProfiler.NestedScopesHaveIndependentOutputs ............................   Passed    0.01 sec
+      Start 14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles
+14/46 Test #14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles ........................   Passed    0.01 sec
+      Start 15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep
+15/46 Test #15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep ................   Passed    0.01 sec
+      Start 16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike
+16/46 Test #16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike ................   Passed    0.02 sec
+      Start 17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity
+17/46 Test #17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity ......   Passed    0.01 sec
+      Start 18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask
+18/46 Test #18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask ......................   Passed    0.01 sec
+      Start 19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity
+19/46 Test #19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity ...................   Passed    0.01 sec
+      Start 20: Voxel.UsesSignedFloorCentroidColorAndStableOrder
+20/46 Test #20: Voxel.UsesSignedFloorCentroidColorAndStableOrder .............................   Passed    0.01 sec
+      Start 21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation
+21/46 Test #21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation ..................   Passed    0.01 sec
+      Start 22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction
+22/46 Test #22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction .....................   Passed    0.01 sec
+      Start 23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius
+23/46 Test #23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius .................   Passed    0.01 sec
+      Start 24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint
+24/46 Test #24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint ...........................   Passed    0.02 sec
+      Start 25: Pipeline.PreservesAnInstanceWithPlanarGeometry
+25/46 Test #25: Pipeline.PreservesAnInstanceWithPlanarGeometry ...............................   Passed    0.01 sec
+      Start 26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray
+26/46 Test #26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray ........   Passed    0.02 sec
+      Start 27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles
+27/46 Test #27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles ..........   Passed    0.02 sec
+      Start 28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres
+28/46 Test #28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres ........   Passed    0.02 sec
+      Start 29: BopTest.RejectsImproperRotation
+29/46 Test #29: BopTest.RejectsImproperRotation ..............................................   Passed    0.03 sec
+      Start 30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError
+30/46 Test #30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError .............   Passed    0.02 sec
+      Start 31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale
+31/46 Test #31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale ......................   Passed    0.02 sec
+      Start 32: BopTest.CameraAdaptersForwardTheSameImmutableFrame
+32/46 Test #32: BopTest.CameraAdaptersForwardTheSameImmutableFrame ...........................   Passed    0.02 sec
+      Start 33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex
+33/46 Test #33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex ...........................   Passed    0.02 sec
+      Start 34: BopTest.LoadsBinaryPlyAndBothStlEncodings
+34/46 Test #34: BopTest.LoadsBinaryPlyAndBothStlEncodings ....................................   Passed    0.03 sec
+      Start 35: HandEye.RecoversBothPhysicalMountsAndFullSE3WithTwoSolvers
+35/46 Test #35: HandEye.RecoversBothPhysicalMountsAndFullSE3WithTwoSolvers ...................   Passed    0.02 sec
+      Start 36: HandEye.HandlesAHalfTurnExtrinsic
+36/46 Test #36: HandEye.HandlesAHalfTurnExtrinsic ............................................   Passed    0.02 sec
+      Start 37: HandEye.RejectsSingleAxisPureTranslationAndMissingPairs
+37/46 Test #37: HandEye.RejectsSingleAxisPureTranslationAndMissingPairs ......................   Passed    0.01 sec
+      Start 38: HandEye.AgreesWithIndependentOpenCVDualQuaternionSolution
+38/46 Test #38: HandEye.AgreesWithIndependentOpenCVDualQuaternionSolution ....................   Passed    0.02 sec
+      Start 39: HandEye.TsaiRemainsStableWithAnisotropicSmallRotationsAndNoise
+39/46 Test #39: HandEye.TsaiRemainsStableWithAnisotropicSmallRotationsAndNoise ...............   Passed    0.03 sec
+      Start 40: HandEye.PixelRefinementRecoversTwoPosesFromBothRobotMounts
+40/46 Test #40: HandEye.PixelRefinementRecoversTwoPosesFromBothRobotMounts ...................   Passed    0.02 sec
+      Start 41: CalibrationFrames.OpticalAxesMapToForwardLeftUpAndToolMotionIsComposedOnce
+41/46 Test #41: CalibrationFrames.OpticalAxesMapToForwardLeftUpAndToolMotionIsComposedOnce ...   Passed    0.01 sec
+      Start 42: CalibrationFrames.RejectsReflectionsBadLastRowAndNaN
+42/46 Test #42: CalibrationFrames.RejectsReflectionsBadLastRowAndNaN .........................   Passed    0.02 sec
+      Start 43: CameraCalibration.ZhangAndDistortionRecoverKnownLensOnUnseenPose
+43/46 Test #43: CameraCalibration.ZhangAndDistortionRecoverKnownLensOnUnseenPose .............   Passed    0.04 sec
+      Start 44: CameraCalibration.FailsOnRepeatedOrientationAndMalformedView
+44/46 Test #44: CameraCalibration.FailsOnRepeatedOrientationAndMalformedView .................   Passed    0.02 sec
+      Start 45: CameraCalibration.SubpixelImageCornersAndBlankImage
+45/46 Test #45: CameraCalibration.SubpixelImageCornersAndBlankImage ..........................   Passed    0.05 sec
+      Start 46: CameraCalibration.RemapUsesInverseSamplingAndRetainsOriginalImageSize
+46/46 Test #46: CameraCalibration.RemapUsesInverseSamplingAndRetainsOriginalImageSize ........   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 46
+
+Total Test time (real) =   0.89 sec
+fixture=synthetic-2x2-gray8-depth16 sequence=1 samples=4 same_storage=true frame_publish_us=1.500
+camera fit=70 holdout=18 missing=0 fit_mean_px=0.0932142 fit_rms_px=0.111236 holdout_mean_px=0.0968314
+hand-eye sessions=2 methods=2
+hand-eye sessions=216 methods=2
+Real camera mean fit/holdout 0.093214/0.096831 px, unseen-corner holdout 0.111176 px.
+Real tsai_lenz holdout closure 9.1771 mm, 0.45093 deg.
+  Refined robot-only reprojection 1.54841 px; independent pose closure 7.5437 mm and 0.57131 deg.
+Real daniilidis holdout closure 8.3873 mm, 0.46142 deg.
+  Refined robot-only reprojection 1.54841 px; independent pose closure 7.5437 mm and 0.57131 deg.
+Known-truth trials 432; declared nominal group 48/48 under 0.5 mm, worst 0.23237 mm, 0.02314 deg.
+Rendered camera_calibration.png and handeye_sensitivity.png from the measured outputs.
+Reports: C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase2-work\relocation\reports
+Images: C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase2-work\relocation\assets
+DS1 calibration: C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase2-work\relocation\camera_handeye.yaml
+Process exit = 0
+Reproduced byte for byte: validation.json SHA256=b8e9e7fafa0745409166af7f49f1565a4ba73a1908f49bc6ef6b4b4af76f8424
+Reproduced byte for byte: handeye.json SHA256=cfcda88da2f8f6c35d154ed1174cd1930d9c19a9d047447d981433f2ac8f615a
+Reproduced byte for byte: noise_trials.csv SHA256=21e404d54a0578d81cca55639dd66df87a979487dec2f81c0f58ad997251b9e1
+Reproduced byte for byte: noise_summary.json SHA256=ec507046dc2b2baad240fc55653ef2e2f25a1184da9a28fbbd0aabae499ce6e2
+Reproduced byte for byte: base_object.json SHA256=98895911873277de0f353ec36df5b02cc457eefbee563c851ededb9253dbb099
+Reproduced byte for byte: camera_calibration.png SHA256=d5d8fcba0bc8c7be2c392fcb30b705f917a5484080ce7cb01d9e65187dee2949
+Reproduced byte for byte: handeye_sensitivity.png SHA256=d35c4a168a52825e9ebbb59b74dada524f765b762b923fccbedde268a2d74549
+Reproduced byte for byte: camera_handeye.yaml SHA256=3597f3361cfc92ea0b43d1978a1d58579a2870a14d1eeb5666882f8ec1499091
+Camera JSON: all numerical results identical, both referenced preview PNGs byte-identical.

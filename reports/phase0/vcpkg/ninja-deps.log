@@ -1,0 +1,168 @@
+start=2026-11-26T13:25:59.9425939+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+args=-C C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\vcpkg -t deps CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj
+CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj: #deps 162, deps mtime 8173739564287116 (VALID)
+    ../../../outputs/VisionEngine-3D/include/vision_engine/core/frame_context.hpp
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/assert.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memcpy_s.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memory.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_search.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_stdio_config.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_terminate.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wconio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wdirect.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wprocess.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstring.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wtime.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/crtdbg.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/ctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/errno.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/float.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/locale.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stddef.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/string.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/stat.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/types.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/time.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/wchar.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/Core
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ArithmeticSequence.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Array.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ArrayBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ArrayWrapper.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Assign.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/AssignEvaluator.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/BandMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Block.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/BooleanRedux.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CommaInitializer.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ConditionEstimator.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CoreEvaluators.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CoreIterators.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CwiseNullaryOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CwiseTernaryOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CwiseUnaryOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/CwiseUnaryView.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/DenseBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/DenseCoeffsBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/DenseStorage.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Diagonal.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/DiagonalMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/DiagonalProduct.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Dot.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/EigenBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Fuzzy.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/GeneralProduct.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/GenericPacketMath.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/GlobalFunctions.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/IO.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/IndexedView.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Inverse.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Map.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/MapBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/MathFunctions.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/MathFunctionsImpl.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Matrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/MatrixBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/NestByValue.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/NoAlias.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/NumTraits.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/PartialReduxEvaluator.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/PermutationMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/PlainObjectBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Product.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ProductEvaluators.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Random.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Redux.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Ref.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Replicate.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Reshaped.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/ReturnByValue.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Reverse.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Select.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/SelfAdjointView.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/SelfCwiseBinaryOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Solve.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/SolveTriangular.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/SolverBase.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/StableNorm.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/StlIterators.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Stride.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Swap.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Transpose.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Transpositions.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/TriangularMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/VectorBlock.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/VectorwiseOp.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/Visitor.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/BFloat16.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/ConjHelper.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/Half.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/Settings.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/Default/TypeCasting.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/Complex.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/MathFunctions.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/PacketMath.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/arch/SSE/TypeCasting.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/AssignmentFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/BinaryFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/NullaryFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/StlFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/TernaryFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/functors/UnaryFunctors.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralBlockPanelKernel.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/GeneralMatrixVector.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/Parallelizer.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointMatrixVector.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointProduct.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/SelfadjointRank2Update.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularMatrixMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularMatrixVector.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularSolverMatrix.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/products/TriangularSolverVector.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/BlasUtil.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/ConfigureVectorization.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/Constants.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/DisableStupidWarnings.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/ForwardDeclarations.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/IndexedViewHelper.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/IntegralConstant.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/MKL_support.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/Macros.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/Memory.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/Meta.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/ReenableStupidWarnings.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/ReshapedHelper.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/StaticAssert.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/SymbolicIndex.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/Core/util/XprHelper.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/ArrayCwiseBinaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/ArrayCwiseUnaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/BlockMethods.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/CommonCwiseBinaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/CommonCwiseUnaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/IndexedViewMethods.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/MatrixCwiseBinaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/MatrixCwiseUnaryOps.h
+    vcpkg_installed/x64-windows/include/eigen3/Eigen/src/plugins/ReshapedMethods.h
+
+exit=0 wall_ms=43

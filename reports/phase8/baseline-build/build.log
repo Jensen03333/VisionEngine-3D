@@ -1,0 +1,8 @@
+start=2026-11-26T17:55:10.7942090+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase6-signoff --parallel 2
+[1/4] Building CXX object CMakeFiles\run_optimization_benchmark.dir\apps\guidance_replay.cpp.obj
+[2/4] Building CXX object CMakeFiles\run_optimization_benchmark.dir\apps\run_optimization_benchmark.cpp.obj
+[3/4] Building CXX object CMakeFiles\run_optimization_benchmark.dir\apps\pose_replay.cpp.obj
+[4/4] Linking CXX executable run_optimization_benchmark.exe
+exit=0 wall_ms=4379

@@ -1,0 +1,1242 @@
+{
+  "synthetic": true,
+  "trials": 432,
+  "seeds": [
+    1701,
+    1702,
+    1703,
+    1704,
+    1705,
+    1706
+  ],
+  "nominal_acceptance_runs": 48,
+  "nominal_max_mm": 0.23236616267242832,
+  "nominal_max_deg": 0.023144406422383693,
+  "all_conditions_max_mm": 23.880687694596112,
+  "grouped": [
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        4.374614596554937e-13,
+        1.9798880382323427e-14
+      ],
+      "max_mm_deg": [
+        1.3334958258850062e-12,
+        3.508183388167467e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        4.602062756394154e-13,
+        6.462262220601337e-14
+      ],
+      "max_mm_deg": [
+        3.2519731660760857e-12,
+        2.681298077861937e-13
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.8051044469115425,
+        0.033031996146339365
+      ],
+      "max_mm_deg": [
+        1.990873533186486,
+        0.07964688923520459
+      ],
+      "below_half_mm": 2
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.8729479605141974,
+        0.08633356836700942
+      ],
+      "max_mm_deg": [
+        3.1838494403211928,
+        0.18455463549124612
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        14.132574027083184,
+        0.250500481476614
+      ],
+      "max_mm_deg": [
+        15.716322847575869,
+        0.6270840198708592
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        15.056363139730951,
+        0.6839398179515523
+      ],
+      "max_mm_deg": [
+        23.880687694596112,
+        1.4844693620181013
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        2.0307380781564746e-13,
+        8.315026438544465e-15
+      ],
+      "max_mm_deg": [
+        2.7026078727940895e-13,
+        1.3227477967087829e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        2.0575606129100495e-13,
+        1.0696506515606246e-14
+      ],
+      "max_mm_deg": [
+        3.243515426387745e-13,
+        1.8913348489423488e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.1764848184022731,
+        0.01011989342784074
+      ],
+      "max_mm_deg": [
+        0.24440710733859292,
+        0.026322487829977315
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.17033074526633615,
+        0.012885596864621637
+      ],
+      "max_mm_deg": [
+        0.24108484154790838,
+        0.028226393851686283
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.3476346346464259,
+        0.08125539116359384
+      ],
+      "max_mm_deg": [
+        1.931658062078299,
+        0.20990926499863752
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.2864882091783274,
+        0.10339338355645568
+      ],
+      "max_mm_deg": [
+        1.9245729913647285,
+        0.22613513341618954
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        5.449411893442602e-13,
+        2.1886288002143084e-14
+      ],
+      "max_mm_deg": [
+        8.061071660990574e-13,
+        4.673509847799313e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        7.088029362981266e-13,
+        3.36123401278629e-14
+      ],
+      "max_mm_deg": [
+        1.8848391240807012e-12,
+        2.784529316135744e-13
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.4995686422773107,
+        0.04103464481262212
+      ],
+      "max_mm_deg": [
+        1.3322051865702706,
+        0.08240179927764867
+      ],
+      "below_half_mm": 3
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.4661624237277317,
+        0.031119596436348367
+      ],
+      "max_mm_deg": [
+        1.586966312389718,
+        0.15691119287458197
+      ],
+      "below_half_mm": 4
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        3.8705825807062415,
+        0.31756873174415917
+      ],
+      "max_mm_deg": [
+        9.751386225352089,
+        0.659494463271837
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        3.9055510534334776,
+        0.2488780842820291
+      ],
+      "max_mm_deg": [
+        11.932642224798862,
+        1.2757181560728843
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.8535888747869308e-13,
+        1.1682613616059613e-14
+      ],
+      "max_mm_deg": [
+        2.737127597257086e-13,
+        1.732018725900345e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.9842967487527143e-13,
+        3.179716690089192e-14
+      ],
+      "max_mm_deg": [
+        2.8744111503786723e-13,
+        5.2255937872031226e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.11482109293573087,
+        0.008220372010166838
+      ],
+      "max_mm_deg": [
+        0.21593974374589228,
+        0.021810712122273857
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.10172821922048557,
+        0.009077903663265895
+      ],
+      "max_mm_deg": [
+        0.23236616267242832,
+        0.023144406422383693
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.8801066841312349,
+        0.06549795022498978
+      ],
+      "max_mm_deg": [
+        1.6725974173338967,
+        0.17308032099286882
+      ],
+      "below_half_mm": 1
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.7721300080067843,
+        0.07253772039134299
+      ],
+      "max_mm_deg": [
+        1.8117873907000912,
+        0.18544605953237592
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        3.9125016458430073e-13,
+        3.3997540325335106e-14
+      ],
+      "max_mm_deg": [
+        5.812126222352033e-13,
+        4.2373677635095343e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        5.146118766908176e-13,
+        4.8630571796684034e-14
+      ],
+      "max_mm_deg": [
+        6.173666139290608e-13,
+        1.279784302375524e-13
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.41228624741435443,
+        0.02815820639707036
+      ],
+      "max_mm_deg": [
+        0.8908340705325547,
+        0.048859788225928014
+      ],
+      "below_half_mm": 4
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.5122001851122922,
+        0.05234567784272112
+      ],
+      "max_mm_deg": [
+        0.8401191493285991,
+        0.07892261524074716
+      ],
+      "below_half_mm": 2
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        3.0622729193020746,
+        0.23054821980692214
+      ],
+      "max_mm_deg": [
+        6.910480579642227,
+        0.3919165452363778
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        4.062001649960881,
+        0.4180126049310392
+      ],
+      "max_mm_deg": [
+        6.660475183610421,
+        0.6408381821895762
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.348561485533146e-13,
+        1.2602737754637425e-14
+      ],
+      "max_mm_deg": [
+        2.9110293291727307e-13,
+        1.7068388243338794e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        2.4203987239125983e-13,
+        3.820594853261088e-14
+      ],
+      "max_mm_deg": [
+        4.3890903691691435e-13,
+        6.826931504225398e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.084079384508978,
+        0.005542391702175908
+      ],
+      "max_mm_deg": [
+        0.11612117779878837,
+        0.009997886252413997
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.08547969388977547,
+        0.007667937979095827
+      ],
+      "max_mm_deg": [
+        0.11181275331734508,
+        0.010676463172797572
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.666848604508657,
+        0.044537881549047864
+      ],
+      "max_mm_deg": [
+        0.9066808685924109,
+        0.07961496453910037
+      ],
+      "below_half_mm": 2
+    },
+    {
+      "mount": "eye_in_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.66505168905225,
+        0.06139599753516928
+      ],
+      "max_mm_deg": [
+        0.875418894416494,
+        0.0854866350225241
+      ],
+      "below_half_mm": 1
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        9.010458454657349e-13,
+        3.6888408918156095e-14
+      ],
+      "max_mm_deg": [
+        2.836098344511144e-12,
+        7.783352116982548e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        6.695539876890122e-13,
+        1.565228762701161e-14
+      ],
+      "max_mm_deg": [
+        9.265502197791347e-13,
+        1.3995612108432731e-13
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.5675220687183893,
+        0.04167057963528216
+      ],
+      "max_mm_deg": [
+        1.1953862731313243,
+        0.11186125120711263
+      ],
+      "below_half_mm": 2
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.0144301636936925,
+        0.09038112298232724
+      ],
+      "max_mm_deg": [
+        1.8269906643580185,
+        0.23484587247377534
+      ],
+      "below_half_mm": 1
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        4.892154232286574,
+        0.3237281108311093
+      ],
+      "max_mm_deg": [
+        7.645962529526809,
+        0.9248518170737867
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        7.7857576395988755,
+        0.7243994089636067
+      ],
+      "max_mm_deg": [
+        14.003127666412265,
+        1.8454459589757892
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        5.399725924461667e-13,
+        1.543594736899925e-14
+      ],
+      "max_mm_deg": [
+        8.196123257993793e-13,
+        2.3052322674743623e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        4.714426501713314e-13,
+        1.667749208443754e-14
+      ],
+      "max_mm_deg": [
+        9.55453187570982e-13,
+        2.7711486679170983e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.16811620336656896,
+        0.015050504630791054
+      ],
+      "max_mm_deg": [
+        0.2172712917248794,
+        0.023381417945546528
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.20590282194310328,
+        0.02071160952899494
+      ],
+      "max_mm_deg": [
+        0.30985896950257036,
+        0.027377531543427355
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.3384831964712443,
+        0.12177006943500623
+      ],
+      "max_mm_deg": [
+        1.7540409341729044,
+        0.1870053506204587
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 8,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.6539357181581584,
+        0.16557128317822764
+      ],
+      "max_mm_deg": [
+        2.4668216429240744,
+        0.21896068525518556
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        5.468009380917621e-13,
+        2.270960248727089e-14
+      ],
+      "max_mm_deg": [
+        1.2228213315207787e-12,
+        7.692339147875027e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        8.215991126093912e-13,
+        2.0030193815473343e-14
+      ],
+      "max_mm_deg": [
+        5.888093064052994e-12,
+        3.043861224820603e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.410937778904604,
+        0.03463479047997128
+      ],
+      "max_mm_deg": [
+        0.8865370848020727,
+        0.09075640666053213
+      ],
+      "below_half_mm": 4
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.7795048860563689,
+        0.07252690066930781
+      ],
+      "max_mm_deg": [
+        1.0570939233013947,
+        0.18119802978156718
+      ],
+      "below_half_mm": 1
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        3.347123011043916,
+        0.2918267133778782
+      ],
+      "max_mm_deg": [
+        6.717006612918613,
+        0.7330340921981443
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        6.0829435224640065,
+        0.5910130617914189
+      ],
+      "max_mm_deg": [
+        8.26398419849432,
+        1.4467198657253573
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        3.577696721304216e-13,
+        2.0803841341528566e-14
+      ],
+      "max_mm_deg": [
+        7.514536976383426e-13,
+        2.6561459803713138e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        6.008179621820313e-13,
+        2.4920081610276372e-14
+      ],
+      "max_mm_deg": [
+        1.247535165059216e-12,
+        3.986295224635297e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.10957490798351077,
+        0.014540855567470817
+      ],
+      "max_mm_deg": [
+        0.16724717273766318,
+        0.019583790246694908
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.12617191983987863,
+        0.01018505981062507
+      ],
+      "max_mm_deg": [
+        0.15840383724372317,
+        0.022568795810627543
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.8031962617017858,
+        0.11649863316918473
+      ],
+      "max_mm_deg": [
+        1.3411775845850877,
+        0.15755511852839257
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 16,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.9840997282311748,
+        0.08155940550266443
+      ],
+      "max_mm_deg": [
+        1.2468414726615045,
+        0.18046870873543622
+      ],
+      "below_half_mm": 1
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        5.093809692827807e-13,
+        2.495187749902395e-14
+      ],
+      "max_mm_deg": [
+        7.529898907871222e-13,
+        2.9195027403395204e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.5177166432703007e-12,
+        4.3691398031949935e-14
+      ],
+      "max_mm_deg": [
+        3.196595994179288e-12,
+        9.608947239173457e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.21079937121307663,
+        0.01955092702101768
+      ],
+      "max_mm_deg": [
+        0.52839506916575,
+        0.0966130869168473
+      ],
+      "below_half_mm": 5
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.4361829198360879,
+        0.053437510235557276
+      ],
+      "max_mm_deg": [
+        0.5508322342126187,
+        0.13100747675460028
+      ],
+      "below_half_mm": 4
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        1.480811471617462,
+        0.15481712025609376
+      ],
+      "max_mm_deg": [
+        4.483735714183719,
+        0.7800187463697622
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 6,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        3.193118272922713,
+        0.42261078237049654
+      ],
+      "max_mm_deg": [
+        5.211490366550148,
+        1.0532296177242966
+      ],
+      "below_half_mm": 0
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        2.401776536392352e-13,
+        1.2570474045124747e-14
+      ],
+      "max_mm_deg": [
+        4.414794563419551e-13,
+        2.72546114199555e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "exact",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        1.1961536400650834e-12,
+        2.6155098940610668e-14
+      ],
+      "max_mm_deg": [
+        2.483154709225781e-12,
+        5.93481825627358e-14
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.06855302433448682,
+        0.009054805636889682
+      ],
+      "max_mm_deg": [
+        0.1382788821155193,
+        0.019118588989231723
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "nominal",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.0660594544306799,
+        0.007843839965131291
+      ],
+      "max_mm_deg": [
+        0.10214184892160605,
+        0.01606287327448689
+      ],
+      "below_half_mm": 6
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "daniilidis",
+      "runs": 6,
+      "median_mm_deg": [
+        0.5726809286593588,
+        0.0721261220330616
+      ],
+      "max_mm_deg": [
+        1.0251754360879808,
+        0.15299830047535168
+      ],
+      "below_half_mm": 2
+    },
+    {
+      "mount": "eye_to_hand",
+      "n": 32,
+      "cone_deg": 70,
+      "level": "stress",
+      "method": "tsai_lenz",
+      "runs": 6,
+      "median_mm_deg": [
+        0.5093553848827856,
+        0.06266107351804681
+      ],
+      "max_mm_deg": [
+        0.8259655360544942,
+        0.12854652876030995
+      ],
+      "below_half_mm": 2
+    }
+  ]
+}

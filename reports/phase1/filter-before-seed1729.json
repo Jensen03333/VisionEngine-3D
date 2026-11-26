@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "source": {
+    "synthetic": true,
+    "seed": 1729,
+    "cad": "models_cad/obj_000019.ply",
+    "source": "T-LESS, CC BY 4.0",
+    "gaussian_sigma_m": 0.00065,
+    "plane_z_m": 0.72,
+    "occluded_pixels": 803,
+    "dropout_pixels": 413,
+    "planted_flying": 17
+  },
+  "detected": 35,
+  "detected_planted": 17,
+  "detected_elsewhere": 18,
+  "planted_recall": 1.0,
+  "holes_marked_as_flying": 0,
+  "clean_points": 1225
+}

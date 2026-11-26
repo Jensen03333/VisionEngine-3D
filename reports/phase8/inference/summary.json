@@ -1,0 +1,97 @@
+{
+  "warmup": 6,
+  "images": 113,
+  "image_list_sha256": "063aef63bf6794d3d058c2eafc5d84def30a0efcb84406d9f62c18b53cf3dafb",
+  "backends": {
+    "cpu": {
+      "mean_ms": 114.07350088495575,
+      "p95_ms": 125.97929999999998,
+      "p99_ms": 137.46673599999997,
+      "fps": 8.76627781423584,
+      "memory": {
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "610.88",
+        "interval_target_ms": 10,
+        "sample_count": 914,
+        "max_sample_gap_ms": 26.667099999031052,
+        "pid_local_peak_bytes": 0,
+        "pid_budget_peak_bytes": 0,
+        "pid_dedicated_peak_bytes": 0,
+        "registered_samples": 0,
+        "board_baseline_bytes": 1513218048,
+        "board_peak_bytes": 1530191872,
+        "min_free_ram_bytes": 4807266304
+      }
+    },
+    "cuda-fp32": {
+      "mean_ms": 15.495707079646017,
+      "p95_ms": 16.6741,
+      "p99_ms": 18.224904,
+      "fps": 64.53400253761404,
+      "memory": {
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "610.88",
+        "interval_target_ms": 10,
+        "sample_count": 240,
+        "max_sample_gap_ms": 55.428899999242276,
+        "pid_local_peak_bytes": 256569344,
+        "pid_budget_peak_bytes": 255852544,
+        "pid_dedicated_peak_bytes": 256569344,
+        "registered_samples": 228,
+        "board_baseline_bytes": 1511841792,
+        "board_peak_bytes": 1776283648,
+        "min_free_ram_bytes": 4313620480
+      }
+    },
+    "cuda-fp16": {
+      "mean_ms": 12.788033628318585,
+      "p95_ms": 13.736360000000001,
+      "p99_ms": 14.050604,
+      "fps": 78.19810528066961,
+      "memory": {
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "610.88",
+        "interval_target_ms": 10,
+        "sample_count": 225,
+        "max_sample_gap_ms": 24.829800007864833,
+        "pid_local_peak_bytes": 195751936,
+        "pid_budget_peak_bytes": 195035136,
+        "pid_dedicated_peak_bytes": 195751936,
+        "registered_samples": 213,
+        "board_baseline_bytes": 1510268928,
+        "board_peak_bytes": 1715597312,
+        "min_free_ram_bytes": 4058537984
+      }
+    },
+    "cuda-fp16-checked": {
+      "mean_ms": 31.11211946902655,
+      "p95_ms": 38.92162,
+      "p99_ms": 40.032604,
+      "fps": 32.14181537826579,
+      "memory": {
+        "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "driver": "610.88",
+        "interval_target_ms": 10,
+        "sample_count": 408,
+        "max_sample_gap_ms": 86.30470000207424,
+        "pid_local_peak_bytes": 384499712,
+        "pid_budget_peak_bytes": 383778816,
+        "pid_dedicated_peak_bytes": 384499712,
+        "registered_samples": 397,
+        "board_baseline_bytes": 1510268928,
+        "board_peak_bytes": 2064576512,
+        "min_free_ram_bytes": 3873964032
+      }
+    }
+  },
+  "host": {
+    "system": "Windows",
+    "arch": "AMD64",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "visible_ram_gib": 15.797355651855469,
+    "compiler": "MSVC",
+    "compiler_version": "19.44.35229.0",
+    "build_type": "Release",
+    "generator": "Ninja"
+  }
+}

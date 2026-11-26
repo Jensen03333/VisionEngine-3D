@@ -1,0 +1,90 @@
+timestamp=2026-11-26T13:28:23.7128086+08:00
+Microsoft Windows 11 企业版 build=26200 arch=64 位
+12th Gen Intel(R) Core(TM) i7-12700H cores=14 logical=20
+RAM installed_GiB=16 visible_GiB=15.8 free_GiB=5.07
+PowerShell=7.6.9
+[Original shell, before VS activation]
+cl = NOT FOUND on PATH
+gcc = NOT FOUND on PATH
+g++ = NOT FOUND on PATH
+clang = NOT FOUND on PATH
+clang++ = NOT FOUND on PATH
+clang-cl = NOT FOUND on PATH
+cmake = NOT FOUND on PATH
+ctest = NOT FOUND on PATH
+ninja = NOT FOUND on PATH
+vcpkg = NOT FOUND on PATH
+conda = D:\Anaconda\Scripts\conda.exe
+python = D:\Anaconda\python.exe
+nvcc = NOT FOUND on PATH
+nvidia-smi = C:\Windows\system32\nvidia-smi.exe
+git = D:\Git\Git\cmd\git.exe
+name, driver_version, memory.total [MiB], memory.used [MiB]
+NVIDIA GeForce RTX 3050 Laptop GPU, 610.88, 4096 MiB, 1302 MiB
+| NVIDIA-SMI 610.88                 KMD Version: 610.88        CUDA UMD Version: 13.3     |
+CUDA_PATH= standard_toolkit_nvcc_count=0
+[Registered WSL distros]
+  NAME              STATE           VERSION
+* docker-desktop    Stopped         2
+[MSVC workload and Windows SDK]
+VS=E:\Microsoft Visual Studio\vs2022
+VS product version=17.14.37827.9
+cl = E:\Microsoft Visual Studio\vs2022\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\cl.exe
+link = E:\Microsoft Visual Studio\vs2022\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64\link.exe
+rc = E:\Windows Kits\10\bin\10.0.26100.0\\x64\rc.exe
+cmake = E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+ctest = E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe
+ninja = E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+vcpkg = E:\Microsoft Visual Studio\vs2022\VC\vcpkg\vcpkg.exe
+clang = NOT FOUND on PATH
+clang-cl = NOT FOUND on PATH
+cl=19.44.35229.0 VCTools=14.44.35207 WindowsSDK=10.0.26100.0\
+cmake version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+ctest version 3.31.6-msvc6
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+1.12.1
+vcpkg package management program version 2025-11-19-da1f056dc0775ac651bea7e3fbbf4066146a55f3
+
+See LICENSE.txt for license information.
+git version 2.56.0.windows.4
+conda 24.9.2
+[Python packages, native SDK evidence and isolated runtime probes]
+inventory_python=3.12.7 interpreter=D:\Anaconda\python.exe
+env=Anaconda conda={"python": "3.12.7", "yaml-cpp": "0.8.0"} python_packages={}
+env=ivl conda={"python": "3.11.18"} python_packages={"opencv-python": "5.0.0.93", "torch": "2.11.0+cu128", "torchvision": "0.26.0+cu128", "ultralytics": "8.4.204"}
+env=langchain1.2 conda={"python": "3.13.12"} python_packages={}
+env=nlp conda={"python": "3.12.14"} python_packages={"torch": "2.5.1+cu121", "torchvision": "0.20.1+cu121"}
+env=tf conda={"python": "3.10.0"} python_packages={"torch": "1.12.1+cu113", "torchvision": "0.13.1+cu113"}
+env=tray-inspect conda={"python": "3.11.18"} python_packages={"onnx": "1.17.0", "onnxruntime": "1.20.1", "opencv-python": "4.11.0.86", "torch": "2.5.1+cpu", "torchvision": "0.20.1+cpu", "ultralytics": "8.3.228"}
+env=r_env conda={} python_packages={}
+  x86_64-w64-mingw32-g++.exe: x86_64-w64-mingw32-g++.exe (conda-forge gcc 16.2.0-7) 16.2.0
+env=opencv-env conda={"eigen": "5.0.1", "libopencv": "4.10.0", "opencv": "4.10.0", "python": "3.13.18"} python_packages={"opencv-python": "4.10.0", "opencv-python-headless": "4.10.0"}
+env=fit5047_pacman conda={"python": "3.9.25"} python_packages={}
+env=myenv conda={"python": "3.9.25"} python_packages={}
+env=pytorch131 conda={"python": "3.7.12"} python_packages={}
+env=torch_gpu conda={"python": "3.10.20"} python_packages={"opencv-python": "4.13.0.92", "torch": "2.5.1+cu121", "torchvision": "0.20.1+cu121"}
+native Eigen3: header=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\include\eigen3\Eigen\Core link=header-only
+native OpenCV: header=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\include\opencv2\core.hpp link=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\lib\opencv_core4100.lib
+native PCL: NOT FOUND in inspected prefixes
+native Open3D: NOT FOUND in inspected prefixes
+native ONNXRuntime: header=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\ort-sdk\include\onnxruntime_cxx_api.h link=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\ort-sdk\lib\onnxruntime.lib C_API=22 DLLs=['onnxruntime.dll', 'onnxruntime_providers_shared.dll']
+native yaml-cpp: header=D:\Anaconda\Library\include\yaml-cpp\yaml.h link=D:\Anaconda\Library\lib\yaml-cpp.lib
+native GoogleTest: header=D:\Anaconda\Library\include\gtest\gtest.h link=D:\Anaconda\Library\lib\gtest.lib cmake_version=1.11.0
+torch CUDA: env=torch_gpu exit=0
+torch 2.5.1+cu121 CUDA runtime 12.1 cuDNN 90100
+CUDA available True
+device NVIDIA GeForce RTX 3050 Laptop GPU compute capability (8, 6)
+device tensor 1+1 = 2.0
+ORT Python: env=tray-inspect exit=0
+1.20.1 ['AzureExecutionProvider', 'CPUExecutionProvider']
+OpenCV Python: env=ivl exit=0
+5.0.0
+[Native ORT header, import library and app-local DLL]
+probe_ort_sdk.cpp
+loaded_dll=C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\doctor-native\ort-check\onnxruntime.dll
+native_ort_version=1.22.1 header_API=22
+provider=AzureExecutionProvider
+provider=CPUExecutionProvider

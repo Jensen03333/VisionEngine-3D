@@ -1,0 +1,171 @@
+{
+  "dataset_doi": "10.15482/USDA.ADC/1340592",
+  "camera": {
+    "fit_views": 70,
+    "holdout_views": 18,
+    "missing": [],
+    "corners_per_frame": 48,
+    "max_projection_disagreement_px": 3.1510427561443066e-05,
+    "max_map_disagreement_px": 2.707877661123348e-05,
+    "fit": {
+      "n_corners": 3360,
+      "mean_px": 0.09321396173580616,
+      "rms_px": 0.11123598606693595,
+      "p95_px": 0.19903895483610193,
+      "max_px": 0.6393322853464571
+    },
+    "holdout": {
+      "n_corners": 864,
+      "mean_px": 0.09683129503296371,
+      "rms_px": 0.11470463442026697,
+      "p95_px": 0.2051187262137569,
+      "max_px": 0.5810564666976016
+    },
+    "disjoint_holdout": {
+      "n_corners": 432,
+      "mean_px": 0.11117649518639779,
+      "rms_px": 0.13137138822820585,
+      "p95_px": 0.2375433877308115,
+      "max_px": 0.6415209517379871
+    }
+  },
+  "real_handeye": {
+    "ds1_images": {
+      "methods": {
+        "tsai_lenz": {
+          "fit": {
+            "n": 70,
+            "translation_rms_mm": 9.04383770602792,
+            "rotation_rms_deg": 0.5710349153112203
+          },
+          "holdout": {
+            "n": 18,
+            "translation_rms_mm": 9.177080613745051,
+            "rotation_rms_deg": 0.4509341561284332
+          },
+          "difference_to_author_estimate_mm_deg": [
+            73.27295173412932,
+            0.8200951578886675
+          ],
+          "excitation_ratio": 0.45636782013882604,
+          "refined": {
+            "fit": {
+              "robot_rms_px": 1.639700868853075,
+              "pose_closure_rms_mm_deg": [
+                7.993217282259236,
+                0.7161520123324604
+              ]
+            },
+            "holdout": {
+              "robot_rms_px": 1.5484116434152977,
+              "pose_closure_rms_mm_deg": [
+                7.543663511814441,
+                0.5713089143069817
+              ]
+            },
+            "initial_robot_rms_px": 4.223991958585096,
+            "difference_to_author_estimate_mm_deg": [
+              35.71858685438021,
+              0.5498052906279787
+            ]
+          }
+        },
+        "daniilidis": {
+          "fit": {
+            "n": 70,
+            "translation_rms_mm": 8.472623258020372,
+            "rotation_rms_deg": 0.5786999960485435
+          },
+          "holdout": {
+            "n": 18,
+            "translation_rms_mm": 8.38729834874381,
+            "rotation_rms_deg": 0.46141642682361866
+          },
+          "difference_to_author_estimate_mm_deg": [
+            82.05449504816629,
+            0.5809965348451401
+          ],
+          "excitation_ratio": 0.45636782013882604,
+          "refined": {
+            "fit": {
+              "robot_rms_px": 1.6397008688530759,
+              "pose_closure_rms_mm_deg": [
+                7.993217279507149,
+                0.7161520119102096
+              ]
+            },
+            "holdout": {
+              "robot_rms_px": 1.5484116432369788,
+              "pose_closure_rms_mm_deg": [
+                7.543663509141486,
+                0.5713089138724514
+              ]
+            },
+            "initial_robot_rms_px": 4.039825750589709,
+            "difference_to_author_estimate_mm_deg": [
+              35.71858681995234,
+              0.5498052901699314
+            ]
+          }
+        }
+      },
+      "method_difference_mm_deg": [
+        32.5714170275966,
+        0.9701163625892171
+      ],
+      "refined_method_difference_mm_deg": [
+        9.058185648057352e-08,
+        4.769300742895831e-10
+      ]
+    },
+    "ds1_published": {
+      "methods": {
+        "tsai_lenz": {
+          "fit": {
+            "n": 70,
+            "translation_rms_mm": 7.641508366626787,
+            "rotation_rms_deg": 0.4205074703932669
+          },
+          "holdout": {
+            "n": 18,
+            "translation_rms_mm": 7.675456008853953,
+            "rotation_rms_deg": 0.3446271866762552
+          },
+          "difference_to_author_estimate_mm_deg": [
+            43.64283675633581,
+            0.5247121267103443
+          ],
+          "excitation_ratio": 0.45636782013882604
+        },
+        "daniilidis": {
+          "fit": {
+            "n": 70,
+            "translation_rms_mm": 6.986758814998239,
+            "rotation_rms_deg": 0.43060777510272874
+          },
+          "holdout": {
+            "n": 18,
+            "translation_rms_mm": 6.7874821281550615,
+            "rotation_rms_deg": 0.35786403230303754
+          },
+          "difference_to_author_estimate_mm_deg": [
+            53.57487108875664,
+            0.5106866327863867
+          ],
+          "excitation_ratio": 0.45636782013882604
+        }
+      },
+      "method_difference_mm_deg": [
+        21.955306844066317,
+        0.6922497276462076
+      ]
+    }
+  },
+  "absolute_real_handeye_error": "UNTESTED: no independent surveyed extrinsic",
+  "controlled": {
+    "nominal_runs": 48,
+    "worst_mm": 0.23236616267242832,
+    "worst_deg": 0.023144406422383693
+  },
+  "example_transform_id": "0"
+}

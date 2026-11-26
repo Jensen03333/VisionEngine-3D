@@ -1,0 +1,62 @@
+start=2026-11-26T14:00:02.0836208+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase1-acceptance --parallel 2
+[1/58] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/58] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\binary.cpp.obj
+[4/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\convert.cpp.obj
+[5/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\depthguard.cpp.obj
+[6/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\directives.cpp.obj
+[7/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emit.cpp.obj
+[8/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitfromevents.cpp.obj
+[9/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitter.cpp.obj
+[10/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterstate.cpp.obj
+[11/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterutils.cpp.obj
+[12/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exceptions.cpp.obj
+[13/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\memory.cpp.obj
+[14/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exp.cpp.obj
+[15/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node.cpp.obj
+[16/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node_data.cpp.obj
+[17/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodebuilder.cpp.obj
+[18/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodeevents.cpp.obj
+[19/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\null.cpp.obj
+[20/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\ostream_wrapper.cpp.obj
+[21/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parse.cpp.obj
+[22/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parser.cpp.obj
+[23/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\regex_yaml.cpp.obj
+[24/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanscalar.cpp.obj
+[25/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanner.cpp.obj
+[26/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantag.cpp.obj
+[27/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantoken.cpp.obj
+[28/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\simplekey.cpp.obj
+[29/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\singledocparser.cpp.obj
+[30/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\stream.cpp.obj
+[31/58] Linking CXX static library vision_core.lib
+[32/58] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\tag.cpp.obj
+[33/58] Linking CXX static library vision_yaml.lib
+[34/58] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[35/58] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[36/58] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[37/58] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[38/58] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[39/58] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[40/58] Linking CXX static library vision_png.lib
+[41/58] Linking CXX static library vision_pointcloud.lib
+[42/58] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[43/58] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[44/58] Linking CXX static library lib\gtest.lib
+[45/58] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[46/58] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[47/58] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[48/58] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[49/58] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[50/58] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[51/58] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[52/58] Linking CXX static library lib\gtest_main.lib
+[53/58] Linking CXX static library vision_bop.lib
+[54/58] Linking CXX executable vision_core_smoke.exe
+[55/58] Linking CXX executable vision_core_tests.exe
+[56/58] Linking CXX executable run_vision_pipeline.exe
+[57/58] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[58/58] Linking CXX executable vision_phase1_tests.exe
+exit=0 wall_ms=22457

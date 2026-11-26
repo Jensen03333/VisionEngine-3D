@@ -1,0 +1,28 @@
+{
+  "model": "YOLO11s-seg",
+  "upstream_sha256": "1caa81c0195412efa411b632bcfb8c184939dddb6ae41f6a80c41b211ff257c3",
+  "amp": true,
+  "scaler": true,
+  "best_epoch": 4,
+  "epochs": 16,
+  "best_val_mask_ap": 0.33056,
+  "imgsz": 512,
+  "batch": 4,
+  "allocator_limit_bytes": 1120660224,
+  "best_checkpoint": "../../build/phase3-final/training/fit/weights/best.pt",
+  "checkpoint_sha256": "2e7e8253cf6f33f6383b75f55870c1e95cb250386d5b7e47f4109d1cdc0c8bd6",
+  "split_sha256": "99d28221177f3bf9bc8cebd1aa90682c751c5386613ca73bded9e442b919d509",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "python": "3.10.20",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "versions": {
+    "ultralytics": "8.3.228",
+    "torchvision": "0.20.1+cu121",
+    "pycocotools": "2.0.10",
+    "onnx": "1.17.0",
+    "onnxruntime": "1.20.1",
+    "nvidia-ml-py": "13.580.82"
+  }
+}

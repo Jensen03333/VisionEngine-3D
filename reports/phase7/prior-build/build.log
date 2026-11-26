@@ -1,0 +1,5 @@
+start=2026-11-26T17:47:35.1384820+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase6-signoff --parallel 2
+ninja: no work to do.
+exit=0 wall_ms=143

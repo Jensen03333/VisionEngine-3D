@@ -1,0 +1,54 @@
+start=2026-11-26T15:07:58.4800705+08:00 exe=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase3-env\Scripts\python.exe args=python_lab/train_seg/train.py --reports C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\reports\phase3 --runs C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase3-final\training
+
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 1% ──────────── 8.0/755.1KB 5.0KB/s 0.5s<2:28
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 2% ──────────── 16.0/755.1KB 6.5KB/s 1.3s<1:53
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 4% ╸─────────── 32.0/755.1KB 20.5KB/s 1.6s<35.3s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 6% ╸─────────── 48.0/755.1KB 33.3KB/s 1.8s<21.2s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 8% ━─────────── 64.0/755.1KB 42.1KB/s 2.1s<16.4s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 11% ━─────────── 80.0/755.1KB 36.6KB/s 2.8s<18.5s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 13% ━╸────────── 96.0/755.1KB 31.4KB/s 3.6s<21.0s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 21% ━━╸───────── 160.0/755.1KB 65.5KB/s 4.0s<9.1s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 23% ━━╸───────── 176.0/755.1KB 61.6KB/s 4.3s<9.4s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 25% ━━━───────── 192.0/755.1KB 52.3KB/s 4.9s<10.8s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 30% ━━━╸──────── 224.0/755.1KB 69.0KB/s 5.2s<7.7s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 32% ━━━╸──────── 240.0/755.1KB 72.8KB/s 5.4s<7.1s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 34% ━━━━──────── 256.0/755.1KB 76.6KB/s 5.5s<6.5s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 36% ━━━━──────── 272.0/755.1KB 81.9KB/s 5.7s<5.9s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 38% ━━━━╸─────── 288.0/755.1KB 75.9KB/s 6.0s<6.2s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 40% ━━━━╸─────── 304.0/755.1KB 56.8KB/s 7.3s<7.9s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 49% ━━━━━╸────── 368.0/755.1KB 112.8KB/s 7.5s<3.4s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 51% ━━━━━━────── 384.0/755.1KB 107.0KB/s 7.7s<3.5s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 53% ━━━━━━────── 400.0/755.1KB 83.7KB/s 8.2s<4.2s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 55% ━━━━━━╸───── 416.0/755.1KB 105.2KB/s 8.4s<3.2s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 61% ━━━━━━━───── 464.0/755.1KB 110.2KB/s 8.7s<2.6s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 64% ━━━━━━━╸──── 480.0/755.1KB 92.1KB/s 9.1s<3.0s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 66% ━━━━━━━╸──── 496.0/755.1KB 79.0KB/s 9.4s<3.3s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 68% ━━━━━━━━──── 512.0/755.1KB 62.1KB/s 10.1s<3.9s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 70% ━━━━━━━━──── 528.0/755.1KB 48.1KB/s 11.1s<4.7s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 74% ━━━━━━━━╸─── 560.0/755.1KB 43.0KB/s 12.2s<4.5s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 83% ━━━━━━━━━╸── 624.0/755.1KB 63.3KB/s 12.7s<2.1s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 87% ━━━━━━━━━━── 656.0/755.1KB 58.6KB/s 13.4s<1.7s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 89% ━━━━━━━━━━╸─ 672.0/755.1KB 59.3KB/s 13.7s<1.4s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 95% ━━━━━━━━━━━─ 720.0/755.1KB 70.5KB/s 14.2s<0.5s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 100% ━━━━━━━━━━━━ 755.1KB 53.0KB/s 14.3s
+[KDownloading https://ultralytics.com/assets/Arial.ttf to '\tmp\Ultralytics\Arial.ttf': 100% ━━━━━━━━━━━━ 755.1KB 53.0KB/s 14.3s
+CUDA AMP=True scaler=True allocator_limit=1120660224 device=NVIDIA GeForce RTX 3050 Laptop GPU
+epoch=1 val_mask_AP=0.263370 losses=[1.089525818824768, 2.461939573287964, 2.252467393875122, 1.1738308668136597] peak_device_MB=2514.7
+epoch=2 val_mask_AP=0.079410 losses=[1.143161654472351, 2.4116740226745605, 1.466562032699585, 1.1531621217727661] peak_device_MB=2514.7
+epoch=3 val_mask_AP=0.184000 losses=[1.123129963874817, 2.2131032943725586, 1.355075716972351, 1.1319632530212402] peak_device_MB=2514.7
+epoch=4 val_mask_AP=0.330560 losses=[1.0656213760375977, 2.117804765701294, 1.1675682067871094, 1.1117628812789917] peak_device_MB=2522.5
+epoch=5 val_mask_AP=0.249360 losses=[0.9891523718833923, 1.9714220762252808, 1.0360491275787354, 1.0763170719146729] peak_device_MB=2522.5
+epoch=6 val_mask_AP=0.226490 losses=[0.9928131103515625, 1.9457008838653564, 0.9930821657180786, 1.0840160846710205] peak_device_MB=2522.5
+epoch=7 val_mask_AP=0.301300 losses=[0.9371107220649719, 1.8234598636627197, 0.9713951945304871, 1.0499591827392578] peak_device_MB=2522.5
+epoch=8 val_mask_AP=0.268990 losses=[0.9094771146774292, 1.7579079866409302, 0.9359302520751953, 1.043626070022583] peak_device_MB=2522.5
+epoch=9 val_mask_AP=0.270410 losses=[0.8567817211151123, 1.6885854005813599, 0.870394766330719, 1.0237833261489868] peak_device_MB=2522.5
+epoch=10 val_mask_AP=0.302010 losses=[0.835003674030304, 1.5727884769439697, 0.8121099472045898, 1.0061352252960205] peak_device_MB=2522.5
+epoch=11 val_mask_AP=0.233740 losses=[0.8400039672851562, 1.577954649925232, 0.7655856013298035, 1.0099107027053833] peak_device_MB=2522.5
+epoch=12 val_mask_AP=0.272520 losses=[0.8066954016685486, 1.4998928308486938, 0.7575148344039917, 0.9771832823753357] peak_device_MB=2522.5
+epoch=13 val_mask_AP=0.231010 losses=[0.7902186512947083, 1.4580662250518799, 0.7257359623908997, 0.9854084253311157] peak_device_MB=2522.5
+epoch=14 val_mask_AP=0.245830 losses=[0.7967218160629272, 1.4721053838729858, 0.730019748210907, 0.9872549772262573] peak_device_MB=2522.5
+epoch=15 val_mask_AP=0.233730 losses=[0.7496957778930664, 1.3569793701171875, 0.6558776497840881, 0.9669103622436523] peak_device_MB=2522.5
+epoch=16 val_mask_AP=0.267990 losses=[0.7218815088272095, 1.336287498474121, 0.6201403141021729, 0.9558313488960266] peak_device_MB=2522.5
+Resources {"budget_bytes": 3200000000, "nvml_baseline_bytes": 1579339776, "device_capacity_bytes": 4294967296, "nvml_peak_bytes": 2522472448, "torch_peak_allocated_bytes": 702110208, "torch_peak_reserved_bytes": 750780416, "samples": 2087, "sample_interval_s": 0.1, "host_min_available_bytes": 3028692992, "host_process_peak_rss_bytes": 2567581696, "elapsed_s": 224.19052229999943}
+Training {"model": "YOLO11s-seg", "upstream_sha256": "1caa81c0195412efa411b632bcfb8c184939dddb6ae41f6a80c41b211ff257c3", "amp": true, "scaler": true, "best_epoch": 4, "epochs": 16, "best_val_mask_ap": 0.33056, "imgsz": 512, "batch": 4, "allocator_limit_bytes": 1120660224, "best_checkpoint": "../../build/phase3-final/training/fit/weights/best.pt", "checkpoint_sha256": "2e7e8253cf6f33f6383b75f55870c1e95cb250386d5b7e47f4109d1cdc0c8bd6", "split_sha256": "99d28221177f3bf9bc8cebd1aa90682c751c5386613ca73bded9e442b919d509", "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU", "python": "3.10.20", "torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "versions": {"ultralytics": "8.3.228", "torchvision": "0.20.1+cu121", "pycocotools": "2.0.10", "onnx": "1.17.0", "onnxruntime": "1.20.1", "nvidia-ml-py": "13.580.82"}}
+exit=0 end=2026-11-26T15:11:54.9088673+08:00

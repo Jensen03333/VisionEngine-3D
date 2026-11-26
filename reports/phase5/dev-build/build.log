@@ -1,0 +1,769 @@
+start=2026-11-26T17:07:45.7487055+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev --parallel 2
+[1/65] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/65] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\binary.cpp.obj
+[4/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\convert.cpp.obj
+[5/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\depthguard.cpp.obj
+[6/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\directives.cpp.obj
+[7/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emit.cpp.obj
+[8/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitfromevents.cpp.obj
+[9/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitter.cpp.obj
+[10/65] Building CXX object CMakeFiles\vision_core.dir\src\core\rigid_transform.cpp.obj
+[11/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterstate.cpp.obj
+[12/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterutils.cpp.obj
+[13/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exceptions.cpp.obj
+[14/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exp.cpp.obj
+[15/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\memory.cpp.obj
+[16/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node.cpp.obj
+[17/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node_data.cpp.obj
+[18/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodebuilder.cpp.obj
+[19/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodeevents.cpp.obj
+[20/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\null.cpp.obj
+[21/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\ostream_wrapper.cpp.obj
+[22/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parse.cpp.obj
+[23/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parser.cpp.obj
+[24/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\regex_yaml.cpp.obj
+[25/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanscalar.cpp.obj
+[26/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanner.cpp.obj
+[27/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantag.cpp.obj
+[28/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantoken.cpp.obj
+[29/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\simplekey.cpp.obj
+[30/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\singledocparser.cpp.obj
+[31/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\stream.cpp.obj
+[32/65] Linking CXX static library vision_core.lib
+[33/65] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\tag.cpp.obj
+[34/65] Linking CXX static library vision_yaml.lib
+[35/65] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[36/65] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[37/65] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[38/65] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[39/65] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[40/65] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[41/65] Linking CXX static library vision_png.lib
+[42/65] Linking CXX static library vision_pointcloud.lib
+[43/65] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[44/65] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[45/65] Linking CXX static library lib\gtest.lib
+[46/65] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[47/65] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[48/65] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[49/65] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[50/65] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[51/65] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[52/65] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[53/65] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[54/65] Building CXX object CMakeFiles\vision_pose.dir\src\pose\model.cpp.obj
+[55/65] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh.cpp.obj
+[56/65] Building CXX object CMakeFiles\vision_pose.dir\src\pose\metrics.cpp.obj
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(129): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(129): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(129): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\metrics.cpp(37): note: 查看对正在编译的函数 模板 实例化“Eigen::AngleAxis<double>::AngleAxis<Derived>(const Eigen::MatrixBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,4,0,4,4>,3,3,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\metrics.cpp(37): note: 请参阅 "vision_engine::pose::evaluate_pose" 中对 "Eigen::AngleAxis<double>::AngleAxis" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(88): note: 查看对正在编译的函数 模板 实例化“Eigen::AngleAxis<double> &Eigen::AngleAxis<double>::operator =<Derived>(const Eigen::MatrixBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,4,0,4,4>,3,3,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(201): note: 查看对正在编译的函数 模板 实例化“Eigen::AngleAxis<double> &Eigen::AngleAxis<double>::operator =<Eigen::Quaternion<double,0>>(const Eigen::QuaternionBase<Eigen::Quaternion<double,0>> &)”的引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(174): note: 查看对正在编译的 类 模板 实例化“Eigen::VectorBlock<const Eigen::Matrix<double,4,1,0,4,1>,3>”的引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/VectorBlock.h(57): note: 查看对正在编译的 类 模板 实例化“Eigen::Block<const Derived,3,1,false>”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,4,1,0,4,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Block.h(104): note: 查看对正在编译的 类 模板 实例化“Eigen::BlockImpl<XprType,3,1,false,Eigen::internal::traits<Eigen::Matrix<double,4,1,0,4,1>>::StorageKind>”的引用
+        with
+        [
+            XprType=Eigen::Matrix<double,4,1,0,4,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Block.h(155): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::BlockImpl_dense<XprType,3,1,false,true>”的引用
+        with
+        [
+            XprType=Eigen::Matrix<double,4,1,0,4,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Block.h(330): note: 查看对正在编译的 类 模板 实例化“Eigen::MapBase<Eigen::Block<const Derived,3,1,false>,0>”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,4,1,0,4,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/MapBase.h(38): note: 查看对正在编译的 类 模板 实例化“Eigen::MatrixBase<Derived>”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(214): note: 在编译 类 模板 成员函数“double Eigen::MatrixBase<Derived>::stableNorm(void) const”时
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(176): note: 请参阅 "Eigen::AngleAxis<double>::operator =" 中对 "Eigen::MatrixBase<Derived>::stableNorm" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(201): note: 请参阅 "Eigen::AngleAxis<double>::operator =" 中对 "Eigen::AngleAxis<double>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(88): note: 请参阅 "Eigen::AngleAxis<double>::AngleAxis" 中对 "Eigen::AngleAxis<double>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\metrics.cpp(37): note: 请参阅 "vision_engine::pose::evaluate_pose" 中对 "Eigen::AngleAxis<double>::AngleAxis" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(215): note: 查看对正在编译的函数 模板 实例化“double Eigen::internal::stable_norm_impl<Derived>(const VectorType &,void *)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,
+            VectorType=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(97): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::stable_norm_impl_inner_step<VectorType,Eigen::internal::stable_norm_impl::RealScalar>(const VectorType &,RealScalar &,RealScalar &,RealScalar &)”的引用
+        with
+        [
+            VectorType=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,
+            RealScalar=Eigen::internal::stable_norm_impl::RealScalar
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(77): note: 查看对正在编译的函数 模板 实例化“Eigen::Ref<const Eigen::Matrix<Eigen::internal::stable_norm_impl_inner_step::Scalar,-1,1,0,4096,1>,0,Eigen::InnerStride<1>>::Ref<Derived>(const Eigen::DenseBase<Derived> &,Eigen::Block<const Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,-1,1,false> *)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(345): note: 查看对正在编译的函数 模板 实例化“void Eigen::Ref<const Eigen::Matrix<Eigen::internal::stable_norm_impl_inner_step::Scalar,-1,1,0,4096,1>,0,Eigen::InnerStride<1>>::construct<Derived>(const Expression &,Eigen::internal::true_type)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,-1,1,false>,
+            Expression=Eigen::Block<const Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(363): note: 查看对正在编译的函数 模板 实例化“bool Eigen::RefBase<Eigen::Ref<const Eigen::Matrix<Eigen::internal::stable_norm_impl_inner_step::Scalar,-1,1,0,4096,1>,0,Eigen::InnerStride<1>>>::construct<const Expression>(Expression &)”的引用
+        with
+        [
+            Expression=Eigen::Block<const Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(135): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Ref.h(135): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(73): note: 查看对正在编译的函数 模板 实例化“Eigen::Index Eigen::internal::first_default_aligned<Derived>(const Eigen::DenseBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(654): note: 查看对正在编译的函数 模板 实例化“Eigen::Index Eigen::internal::first_aligned<16,Derived>(const Eigen::DenseBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(646): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::first_aligned_impl<16,Derived,false>”的引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(629): note: 在编译 类 模板 成员函数“Eigen::Index Eigen::internal::first_aligned_impl<16,Derived,false>::run(const Derived &)”时
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(646): note: 请参阅 "Eigen::internal::first_aligned" 中对 "Eigen::internal::first_aligned_impl<16,Derived,false>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(654): note: 请参阅 "Eigen::internal::first_default_aligned" 中对 "Eigen::internal::first_aligned" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(73): note: 请参阅 "Eigen::internal::stable_norm_impl_inner_step" 中对 "Eigen::internal::first_default_aligned" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(97): note: 请参阅 "Eigen::internal::stable_norm_impl" 中对 "Eigen::internal::stable_norm_impl_inner_step" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/StableNorm.h(215): note: 请参阅 "Eigen::MatrixBase<Derived>::stableNorm" 中对 "Eigen::internal::stable_norm_impl" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(176): note: 请参阅 "Eigen::AngleAxis<double>::operator =" 中对 "Eigen::MatrixBase<Derived>::stableNorm" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(201): note: 请参阅 "Eigen::AngleAxis<double>::operator =" 中对 "Eigen::AngleAxis<double>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Geometry/AngleAxis.h(88): note: 请参阅 "Eigen::AngleAxis<double>::AngleAxis" 中对 "Eigen::AngleAxis<double>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\metrics.cpp(37): note: 请参阅 "vision_engine::pose::evaluate_pose" 中对 "Eigen::AngleAxis<double>::AngleAxis" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseCoeffsBase.h(631): note: 查看对正在编译的函数 模板 实例化“Index Eigen::internal::first_aligned<16,double,Eigen::EigenBase<Derived>::Index>(const Scalar *,Index)”的引用
+        with
+        [
+            Index=Eigen::EigenBase<Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>>::Index,
+            Derived=Eigen::Block<const Eigen::Matrix<double,4,1,0,4,1>,3,1,false>,
+            Scalar=double
+        ]
+[57/65] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh_ransac.cpp.obj
+[58/65] Linking CXX static library lib\gtest_main.lib
+[59/65] Linking CXX static library vision_bop.lib
+[60/65] Linking CXX executable vision_core_smoke.exe
+[61/65] Linking CXX executable vision_core_tests.exe
+[62/65] Linking CXX executable run_vision_pipeline.exe
+[63/65] Linking CXX executable vision_phase1_tests.exe
+[64/65] Building CXX object CMakeFiles\vision_pose.dir\src\pose\robust_icp.cpp.obj
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(513): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(513): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(513): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 查看对正在编译的函数 模板 实例化“Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT<Derived>(Eigen::EigenBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 查看对正在编译的函数 模板 实例化“Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1> &Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute<Derived>(const Eigen::EigenBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(343): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(343): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(343): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 查看对正在编译的函数 模板 实例化“Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1> &Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute<Derived>(const Eigen::EigenBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 查看对正在编译的函数 模板 实例化“bool Eigen::internal::ldlt_inplace<1>::unblocked<Eigen::Matrix<double,6,6,0,6,6>,Eigen::Transpositions<6,6,int>,Eigen::Matrix<double,6,1,0,6,1>>(MatrixType &,TranspositionType &,Workspace &,Eigen::internal::SignMatrix &)”的引用
+        with
+        [
+            MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            TranspositionType=Eigen::Transpositions<6,6,int>,
+            Workspace=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(184): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(184): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(184): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 查看对正在编译的函数 模板 实例化“Eigen::Matrix<double,6,1,0,6,1> &Eigen::Matrix<double,6,1,0,6,1>::operator =<Derived>(const Eigen::DenseBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 查看对正在编译的函数 模板 实例化“Derived &Eigen::PlainObjectBase<Derived>::_set<Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Derived>>>(const Eigen::DenseBase<Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Derived>>> &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Derived,Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Derived>>>(Dst &,const Src &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,1,0,6,1>,
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Dst,Src,Eigen::internal::assign_op<double,double>>(Dst &,const Src &,const Func &,void *)”的引用
+        with
+        [
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment_no_alias<Dst,Src,Func>(Dst &,const Src &,const Func &)”的引用
+        with
+        [
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>”的引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Solve.h(140): note: 在编译 类 模板 成员函数“void Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run(DstXprType &,const Eigen::Solve<Derived,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>> &,const Eigen::internal::assign_op<double,double> &)”时
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            Derived=Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 请参阅 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 请参阅 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Solve.h(147): note: 查看对正在编译的函数 模板 实例化“void Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl<RhsType,DstXprType>(const RhsType &,DstType &) const”的引用
+        with
+        [
+            RhsType=Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            DstType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(569): note: 查看对正在编译的函数 模板 实例化“void Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed<true,RhsType,DstType>(const RhsType &,DstType &) const”的引用
+        with
+        [
+            RhsType=Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>,
+            DstType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(581): note: 查看对正在编译的函数 模板 实例化“void Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace<Eigen::Matrix<double,6,1,0,6,1>>(const Eigen::MatrixBase<Eigen::Matrix<double,6,1,0,6,1>> &) const”的引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/TriangularMatrix.h(522): note: 查看对正在编译的函数 模板 实例化“void Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace<Eigen::OnTheLeft,Eigen::Matrix<double,6,1,0,6,1>>(const Eigen::MatrixBase<Eigen::Matrix<double,6,1,0,6,1>> &) const”的引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/util/Memory.h(475): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 查看对正在编译的函数 模板 实例化“bool Eigen::internal::ldlt_inplace<1>::unblocked<Eigen::Matrix<double,6,6,0,6,6>,Eigen::Transpositions<6,6,int>,Eigen::Matrix<double,6,1,0,6,1>>(MatrixType &,TranspositionType &,Workspace &,Eigen::internal::SignMatrix &)”的引用
+        with
+        [
+            MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            TranspositionType=Eigen::Transpositions<6,6,int>,
+            Workspace=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(335): note: 查看对正在编译的函数 模板 实例化“void Eigen::DenseBase<Derived>::swap<Derived>(const Eigen::DenseBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseBase.h(424): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Derived,Derived,Eigen::internal::swap_assign_op<double>>(Dst &,const Src &,const Func &,void *)”的引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Dst=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment_no_alias<Dst,Src,Func>(Dst &,const Src &,const Func &)”的引用
+        with
+        [
+            Dst=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>”的引用
+        with
+        [
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(948): note: 在编译 类 模板 成员函数“void Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run(DstXprType &,const SrcXprType &,const Functor &)”时
+        with
+        [
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            SrcXprType=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Functor=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseBase.h(424): note: 请参阅 "Eigen::DenseBase<Derived>::swap" 中对 "Eigen::internal::call_assignment" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(335): note: 请参阅 "Eigen::internal::ldlt_inplace<1>::unblocked" 中对 "Eigen::DenseBase<Derived>::swap" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 中对 "Eigen::internal::ldlt_inplace<1>::unblocked" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(954): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_dense_assignment_loop<DstXprType,SrcXprType,Functor>(DstXprType &,const SrcXprType &,const Functor &)”的引用
+        with
+        [
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            SrcXprType=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Functor=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(785): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,3,0>”的引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(418): note: 在编译 类 模板 成员函数“void Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,3,0>::run(Kernel &)”时
+        with
+        [
+            Kernel=Eigen::internal::call_dense_assignment_loop::Kernel
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(785): note: 请参阅 "Eigen::internal::call_dense_assignment_loop" 中对 "Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,3,0>::run" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(954): note: 请参阅 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 中对 "Eigen::internal::call_dense_assignment_loop" 的第一个引用
+        with
+        [
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>,
+            Func=Eigen::internal::swap_assign_op<double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/DenseBase.h(424): note: 请参阅 "Eigen::DenseBase<Derived>::swap" 中对 "Eigen::internal::call_assignment" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(335): note: 请参阅 "Eigen::internal::ldlt_inplace<1>::unblocked" 中对 "Eigen::DenseBase<Derived>::swap" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,6,1,true>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 中对 "Eigen::internal::ldlt_inplace<1>::unblocked" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(431): note: 查看对正在编译的函数 模板 实例化“Index Eigen::internal::first_aligned<Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,3,0>::run::requestedAlignment,double,Eigen::Index>(const Scalar *,Index)”的引用
+        with
+        [
+            Index=Eigen::Index,
+            Scalar=double
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(123): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(123): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(123): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/TriangularMatrix.h(522): note: 查看对正在编译的函数 模板 实例化“void Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace<Eigen::OnTheLeft,Eigen::Matrix<double,6,1,0,6,1>>(const Eigen::MatrixBase<Eigen::Matrix<double,6,1,0,6,1>> &) const”的引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(182): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::triangular_solver_selector<const Eigen::Matrix<double,6,6,0,6,6>,Eigen::Matrix<double,6,1,0,6,1>,1,5,2,1>”的引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(141): note: 在编译 类 模板 成员函数“void Eigen::internal::triangular_solver_selector<const Eigen::Matrix<double,6,6,0,6,6>,Eigen::Matrix<double,6,1,0,6,1>,1,5,2,1>::run(Lhs &,Rhs &)”时
+        with
+        [
+            Lhs=const Eigen::Matrix<double,6,6,0,6,6>,
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(182): note: 请参阅 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 中对 "Eigen::internal::triangular_solver_selector<const Eigen::Matrix<double,6,6,0,6,6>,Eigen::Matrix<double,6,1,0,6,1>,1,5,2,1>::run" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/TriangularMatrix.h(522): note: 请参阅 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 中对 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(581): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 中对 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(569): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Solve.h(147): note: 请参阅 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 请参阅 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 请参阅 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(142): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::triangular_solver_unroller<Lhs,Rhs,5,0,6,false>”的引用
+        with
+        [
+            Lhs=const Eigen::Matrix<double,6,6,0,6,6>,
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(121): note: 在编译 类 模板 成员函数“void Eigen::internal::triangular_solver_unroller<Lhs,Rhs,5,0,6,false>::run(Lhs &,Rhs &)”时
+        with
+        [
+            Lhs=const Eigen::Matrix<double,6,6,0,6,6>,
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(142): note: 请参阅 "Eigen::internal::triangular_solver_selector<const Eigen::Matrix<double,6,6,0,6,6>,Eigen::Matrix<double,6,1,0,6,1>,1,5,2,1>::run" 中对 "Eigen::internal::triangular_solver_unroller<Lhs,Rhs,5,0,6,false>::run" 的第一个引用
+        with
+        [
+            Lhs=const Eigen::Matrix<double,6,6,0,6,6>,
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(182): note: 请参阅 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 中对 "Eigen::internal::triangular_solver_selector<const Eigen::Matrix<double,6,6,0,6,6>,Eigen::Matrix<double,6,1,0,6,1>,1,5,2,1>::run" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/TriangularMatrix.h(522): note: 请参阅 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 中对 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(581): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 中对 "Eigen::TriangularViewImpl<_MatrixType,5,Eigen::internal::traits<Derived>::StorageKind>::solveInPlace" 的第一个引用
+        with
+        [
+            _MatrixType=Eigen::Matrix<double,6,6,0,6,6>,
+            Derived=Eigen::Matrix<double,6,6,0,6,6>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(569): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Solve.h(147): note: 请参阅 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 请参阅 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 请参阅 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(127): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/SolveTriangular.h(127): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(871): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(871): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(871): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(358): note: 查看对正在编译的函数 模板 实例化“Derived &Eigen::MatrixBase<Derived>::operator =<Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>>(const Eigen::DenseBase<Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>> &)”的引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Assign.h(66): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Derived,Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>>(Dst &,const Src &)”的引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>,
+            Dst=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>,
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Dst,Src,Eigen::internal::assign_op<double,double>>(Dst &,const Src &,const Func &,void *)”的引用
+        with
+        [
+            Dst=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>,
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment_no_alias<Dst,Src,Func>(Dst &,const Src &,const Func &)”的引用
+        with
+        [
+            Dst=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>,
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>”的引用
+        with
+        [
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(948): note: 在编译 类 模板 成员函数“void Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run(DstXprType &,const SrcXprType &,const Functor &)”时
+        with
+        [
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            SrcXprType=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Functor=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Assign.h(66): note: 请参阅 "Eigen::MatrixBase<Derived>::operator =" 中对 "Eigen::internal::call_assignment" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(358): note: 请参阅 "Eigen::internal::ldlt_inplace<1>::unblocked" 中对 "Eigen::MatrixBase<Derived>::operator =" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 中对 "Eigen::internal::ldlt_inplace<1>::unblocked" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(954): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_dense_assignment_loop<DstXprType,SrcXprType,Functor>(DstXprType &,const SrcXprType &,const Functor &)”的引用
+        with
+        [
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            SrcXprType=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Functor=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(774): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::evaluator<SrcXprType>”的引用
+        with
+        [
+            SrcXprType=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(30): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::product_evaluator<Eigen::Product<Derived,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,3,Eigen::DiagonalShape,Eigen::DenseShape,double,double>”的引用
+        with
+        [
+            Derived=Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(903): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::diagonal_product_evaluator_base<Rhs,const Eigen::Block<Derived,-1,1,false>,Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Derived,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,1>”的引用
+        with
+        [
+            Rhs=Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,
+            Derived=Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(869): note: 在编译 类 模板 成员函数“const double Eigen::internal::diagonal_product_evaluator_base<Rhs,const Eigen::Block<Derived,-1,1,false>,Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Derived,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,1>::coeff(Eigen::Index) const”时
+        with
+        [
+            Rhs=Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,
+            Derived=Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(660): note: 请参阅 "Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::call_dense_assignment_loop::DstEvaluatorType,Eigen::internal::call_dense_assignment_loop::SrcEvaluatorType,Functor,0>::assignCoeff" 中对 "Eigen::internal::diagonal_product_evaluator_base<Rhs,const Eigen::Block<Derived,-1,1,false>,Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Derived,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,1>::coeff" 的第一个引用
+        with
+        [
+            Functor=Eigen::internal::assign_op<double,double>
+        ]
+        and
+        [
+            Rhs=Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,
+            Derived=Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(518): note: 请参阅 "Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,1,0>::run" 中对 "Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::call_dense_assignment_loop::DstEvaluatorType,Eigen::internal::call_dense_assignment_loop::SrcEvaluatorType,Functor,0>::assignCoeff" 的第一个引用
+        with
+        [
+            Functor=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(785): note: 请参阅 "Eigen::internal::call_dense_assignment_loop" 中对 "Eigen::internal::dense_assignment_loop<Eigen::internal::call_dense_assignment_loop::Kernel,1,0>::run" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(954): note: 请参阅 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 中对 "Eigen::internal::call_dense_assignment_loop" 的第一个引用
+        with
+        [
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Product<Eigen::DiagonalWrapper<const Eigen::Block<Eigen::Diagonal<Eigen::Matrix<double,6,6,0,6,6>,0>,-1,1,false>>,Eigen::Transpose<const Eigen::Block<Eigen::Matrix<double,6,6,0,6,6>,1,-1,false>>,1>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Assign.h(66): note: 请参阅 "Eigen::MatrixBase<Derived>::operator =" 中对 "Eigen::internal::call_assignment" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(358): note: 请参阅 "Eigen::internal::ldlt_inplace<1>::unblocked" 中对 "Eigen::MatrixBase<Derived>::operator =" 的第一个引用
+        with
+        [
+            Derived=Eigen::Block<Eigen::Matrix<double,6,1,0,6,1>,-1,1,false>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(526): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 中对 "Eigen::internal::ldlt_inplace<1>::unblocked" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(137): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::compute" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(63): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::LDLT" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1128): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1128): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1128): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(610): note: 查看对正在编译的函数 模板 实例化“Eigen::Matrix<double,6,1,0,6,1> &Eigen::Matrix<double,6,1,0,6,1>::operator =<Derived>(const Eigen::DenseBase<Derived> &)”的引用
+        with
+        [
+            Derived=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 查看对正在编译的函数 模板 实例化“Derived &Eigen::PlainObjectBase<Derived>::_set<Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Derived,2>>(const Eigen::DenseBase<Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Derived,2>> &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Derived,Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Derived,2>>(Dst &,const Src &)”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,6,1,0,6,1>,
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment<Dst,Src,Eigen::internal::assign_op<double,double>>(Dst &,const Src &,const Func &,void *)”的引用
+        with
+        [
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::call_assignment_no_alias<Dst,Src,Func>(Dst &,const Src &,const Func &)”的引用
+        with
+        [
+            Dst=Eigen::Matrix<double,6,1,0,6,1>,
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>”的引用
+        with
+        [
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(141): note: 在编译 类 模板 成员函数“void Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run(DstXprType &,const Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Derived,2> &,const Eigen::internal::assign_op<double,double> &)”时
+        with
+        [
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>,
+            Func=Eigen::internal::assign_op<double,double>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            Derived=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Product<Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,Eigen::Matrix<double,6,1,0,6,1>,2>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 请参阅 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 请参阅 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(610): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Cholesky/LDLT.h(569): note: 请参阅 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl_transposed" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Solve.h(147): note: 请参阅 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 中对 "Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>::_solve_impl" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(890): note: 请参阅 "Eigen::internal::call_assignment_no_alias" 中对 "Eigen::internal::Assignment<Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,Src,Func,Eigen::internal::AssignmentKind<Eigen::DenseShape,Eigen::DenseShape>::Kind,void>::run" 的第一个引用
+        with
+        [
+            Src=Eigen::Solve<Eigen::LDLT<Eigen::Matrix<double,6,6,0,6,6>,1>,Eigen::CwiseUnaryOp<Eigen::internal::scalar_opposite_op<double>,const Eigen::Matrix<double,6,1,0,6,1>>>,
+            Func=Eigen::internal::assign_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(858): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment_no_alias" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/AssignEvaluator.h(836): note: 请参阅 "Eigen::internal::call_assignment" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(779): note: 请参阅 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 中对 "Eigen::internal::call_assignment" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(225): note: 请参阅 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,6,1,0,6,1>>::_set" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\src\pose\robust_icp.cpp(66): note: 请参阅 "vision_engine::pose::`anonymous-namespace'::solve_increment" 中对 "Eigen::Matrix<double,6,1,0,6,1>::operator =" 的第一个引用
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(148): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::generic_product_impl<Lhs,Rhs,Eigen::TranspositionsShape,Eigen::DenseShape,3>::evalTo<DstXprType>(Dest &,const Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>> &,const Rhs &)”的引用
+        with
+        [
+            Lhs=Eigen::Transpose<Eigen::TranspositionsBase<Eigen::Transpositions<6,6,int>>>,
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>,
+            DstXprType=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            Dest=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1161): note: 查看对正在编译的函数 模板 实例化“void Eigen::internal::transposition_matrix_product<Rhs,1,true,Eigen::DenseShape>::run<Dest,Eigen::Transpositions<6,6,int>>(Dest &,const TranspositionType &,const ExpressionType &)”的引用
+        with
+        [
+            Rhs=Eigen::Matrix<double,6,1,0,6,1>,
+            Dest=Eigen::internal::call_assignment_no_alias::ActualDstTypeCleaned,
+            TranspositionType=Eigen::Transpositions<6,6,int>,
+            ExpressionType=Eigen::Matrix<double,6,1,0,6,1>
+        ]
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1129): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev\_deps\ve_eigen-src\Eigen\src/Core/ProductEvaluators.h(1129): note: 考虑改用 "if constexpr" 语句
+[65/65] Linking CXX static library vision_pose.lib
+exit=0 wall_ms=31685

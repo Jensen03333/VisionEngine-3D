@@ -1,0 +1,10 @@
+{
+  "split": "test",
+  "frames": 113,
+  "reviewed_frames": 53,
+  "instance_slots": 269,
+  "unmatched": 0,
+  "mean_iou": 0.9992786343499364,
+  "min_iou": 0.9846465328159271,
+  "fraction_iou_over_995": 0.9628252788104089
+}

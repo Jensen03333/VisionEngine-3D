@@ -1,0 +1,11 @@
+{
+  "dataset": "bop-benchmark/tless",
+  "revision": "5fd309a04476a842d93abfb584fba9ee7caecdf1",
+  "files": 2915,
+  "sha256": "82687e143a27cbfaaf5510ce4ac21ebe634d1f1d32649a3b06a6e0737a24350b",
+  "algorithm": "SHA-256 over sorted UTF-8 lines: relative_path + space + file_sha256 + LF",
+  "archives": {
+    "tless_train_primesense.zip": "7262fdf0e9de09cf5d051ca108d860c7c5fd563ee58496751e970458c6897ba1",
+    "tless_test_primesense_bop19.zip": "1a18f6bbfb5ac4ced8529f7a35225adfed88c0f62ef38067933e2b541ef1d00b"
+  }
+}

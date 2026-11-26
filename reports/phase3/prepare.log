@@ -1,0 +1,46 @@
+start=2026-11-26T15:07:41.5984099+08:00 exe=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase3-env\Scripts\python.exe args=python_lab/dataset_tools/prepare_phase3.py --report C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\reports\phase3\split.json
+{
+  "train": {
+    "images": 273,
+    "target_instances": 1249,
+    "by_object": {
+      "19": 208,
+      "20": 259,
+      "22": 234,
+      "23": 319,
+      "24": 229
+    },
+    "polygon_unrepresentable": 1,
+    "polygon_min_iou": 0.46226415094339623,
+    "polygon_mean_iou": 0.9917364036362389
+  },
+  "val": {
+    "images": 63,
+    "target_instances": 250,
+    "by_object": {
+      "19": 50,
+      "20": 50,
+      "22": 50,
+      "23": 50,
+      "24": 50
+    },
+    "polygon_unrepresentable": 0,
+    "polygon_min_iou": 0.421875,
+    "polygon_mean_iou": 0.9949411550795187
+  },
+  "test": {
+    "images": 113,
+    "target_instances": 400,
+    "by_object": {
+      "19": 50,
+      "20": 50,
+      "22": 100,
+      "23": 100,
+      "24": 100
+    },
+    "polygon_unrepresentable": 0,
+    "polygon_min_iou": 0.45161290322580644,
+    "polygon_mean_iou": 0.9939292728094545
+  }
+}
+exit=0 end=2026-11-26T15:07:58.4795171+08:00

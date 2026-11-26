@@ -1,0 +1,50 @@
+timestamp=2026-11-26T13:29:19.4278369+08:00
+source=C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\source relocation\VisionEngine-3D
+before: ninja -n
+ninja: Entering directory `C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\source relocation\VisionEngine-3D\build\release'
+ninja: no work to do.
+touch=include/vision_engine/core/frame_context.hpp sha256=44F69FA4E3303133FE60564DA8DC68FF8E441E8341329F9592A8E064B40956CC
+cmake --build <relocated>/build/release --parallel 2
+[1/6] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/6] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[3/6] Linking CXX static library vision_core.lib
+[4/6] Linking CXX executable vision_core_smoke.exe
+[5/6] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[6/6] Linking CXX executable vision_core_tests.exe
+core_obj_before_utc=2026-11-26T05:27:48.8147397Z core_obj_after_utc=2026-11-26T05:29:20.4930733Z
+after: ninja -n
+ninja: Entering directory `C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\source relocation\VisionEngine-3D\build\release'
+ninja: no work to do.
+Internal ctest changing into directory: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/source relocation/VisionEngine-3D/build/release
+Test project C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/source relocation/VisionEngine-3D/build/release
+      Start  1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew
+ 1/13 Test  #1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew ..........   Passed    0.02 sec
+      Start  2: FrameContext.PreservesStorageAcrossOwnershipHandoff
+ 2/13 Test  #2: FrameContext.PreservesStorageAcrossOwnershipHandoff ..........   Passed    0.02 sec
+      Start  3: FrameContext.PreservesGrayAndRawDepthUnits
+ 3/13 Test  #3: FrameContext.PreservesGrayAndRawDepthUnits ...................   Passed    0.02 sec
+      Start  4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids
+ 4/13 Test  #4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids ....   Passed    0.02 sec
+      Start  5: FrameContext.RejectsEmptyGridAndAddressOverflow
+ 5/13 Test  #5: FrameContext.RejectsEmptyGridAndAddressOverflow ..............   Passed    0.02 sec
+      Start  6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths
+ 6/13 Test  #6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths .......   Passed    0.02 sec
+      Start  7: FrameContext.RejectsNonFinitePrincipalPointAndSkew
+ 7/13 Test  #7: FrameContext.RejectsNonFinitePrincipalPointAndSkew ...........   Passed    0.02 sec
+      Start  8: FrameContext.RejectsInvalidMetricScale
+ 8/13 Test  #8: FrameContext.RejectsInvalidMetricScale .......................   Passed    0.02 sec
+      Start  9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers
+ 9/13 Test  #9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers ...   Passed    0.02 sec
+      Start 10: FrameContext.RejectsUnrecognizedColorEncoding
+10/13 Test #10: FrameContext.RejectsUnrecognizedColorEncoding ................   Passed    0.02 sec
+      Start 11: ScopedProfiler.MonotonicBoundsContainMeasuredWork
+11/13 Test #11: ScopedProfiler.MonotonicBoundsContainMeasuredWork ............   Passed    0.02 sec
+      Start 12: ScopedProfiler.RecordsDuringExceptionUnwind
+12/13 Test #12: ScopedProfiler.RecordsDuringExceptionUnwind ..................   Passed    0.02 sec
+      Start 13: ScopedProfiler.NestedScopesHaveIndependentOutputs
+13/13 Test #13: ScopedProfiler.NestedScopesHaveIndependentOutputs ............   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 13
+
+Total Test time (real) =   0.25 sec
+exit=0

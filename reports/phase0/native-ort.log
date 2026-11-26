@@ -1,0 +1,8 @@
+timestamp=2026-11-26T13:22:07.5063493+08:00
+sdk=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\ort-sdk
+launch=app-local SDK DLL
+loaded_dll=C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\sdk-probe\loader-test\onnxruntime.dll
+native_ort_version=1.22.1 header_API=22
+provider=AzureExecutionProvider
+provider=CPUExecutionProvider
+exit=0

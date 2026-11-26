@@ -1,0 +1,8 @@
+start=2026-11-26T18:04:36.2710647+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase8-release --parallel 2
+[1/4] Building CXX object CMakeFiles\vision_viz.dir\src\viz\diagnostics.cpp.obj
+[2/4] Linking CXX static library vision_viz.lib
+[3/4] Linking CXX executable run_vision_pipeline.exe
+[4/4] Linking CXX executable vision_viz_tests.exe
+exit=0 wall_ms=6363

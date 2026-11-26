@@ -1,0 +1,302 @@
+start=2026-11-26T13:23:39.4903742+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build "C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release" --parallel 2
+[1/11] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\src\core\frame_context.cpp(29): note: 查看对正在编译的 类 模板 实例化“Eigen::Matrix<double,3,3,0,3,3>”的引用
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(179): note: 查看对正在编译的 类 模板 实例化“Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>”的引用
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(175): note: 在编译 类 模板 成员函数“double &Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>::coeffRef(Eigen::Index,Eigen::Index)”时
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CommaInitializer.h(78): note: 请参阅 "Eigen::CommaInitializer<Derived>::operator ," 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>::coeffRef" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\src\core\frame_context.cpp(33): note: 请参阅 "vision_engine::CameraIntrinsics::matrix" 中对 "Eigen::CommaInitializer<Derived>::operator ," 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+[2/11] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[3/11] Linking CXX static library vision_core.lib
+[4/11] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[5/11] Linking CXX static library lib\gtest.lib
+[6/11] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[7/11] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[8/11] Linking CXX static library lib\gtest_main.lib
+[9/11] Linking CXX executable vision_core_smoke.exe
+[10/11] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(177): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(31): note: 查看对正在编译的 类 模板 实例化“Eigen::Matrix<double,3,3,0,3,3>”的引用
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Matrix.h(179): note: 查看对正在编译的 类 模板 实例化“Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>”的引用
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/PlainObjectBase.h(175): note: 在编译 类 模板 成员函数“double &Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>::coeffRef(Eigen::Index,Eigen::Index)”时
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CommaInitializer.h(78): note: 请参阅 "Eigen::CommaInitializer<Derived>::operator ," 中对 "Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>::coeffRef" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(34): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::CommaInitializer<Derived>::operator ," 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(461): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(461): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(461): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 查看对正在编译的函数 模板 实例化“bool Eigen::DenseBase<Derived>::isApprox<Derived>(const Eigen::DenseBase<Derived> &,const double &) const”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::DenseBase<Derived>::isApprox" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(108): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::isApprox_selector<Derived,Derived,false>”的引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(23): note: 在编译 类 模板 成员函数“bool Eigen::internal::isApprox_selector<Derived,Derived,false>::run(const Derived &,const OtherDerived &,const double &)”时
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>,
+            OtherDerived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(108): note: 请参阅 "Eigen::DenseBase<Derived>::isApprox" 中对 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::DenseBase<Derived>::isApprox" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(27): note: 查看对正在编译的 类 模板 实例化“Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Derived>”的引用
+        with
+        [
+            Derived=Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CwiseUnaryOp.h(55): note: 查看对正在编译的 类 模板 实例化“Eigen::CwiseUnaryOpImpl<UnaryOp,XprType,Eigen::Dense>”的引用
+        with
+        [
+            UnaryOp=Eigen::internal::scalar_abs2_op<double>,
+            XprType=Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CwiseUnaryOp.h(95): note: 查看对正在编译的 类 模板 实例化“Eigen::MatrixBase<Derived>”的引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/MatrixBase.h(49): note: 查看对正在编译的 类 模板 实例化“Eigen::DenseBase<Derived>”的引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(460): note: 在编译 类 模板 成员函数“double Eigen::DenseBase<Derived>::sum(void) const”时
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(27): note: 请参阅 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 中对 "Eigen::DenseBase<Derived>::sum" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+        and
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(108): note: 请参阅 "Eigen::DenseBase<Derived>::isApprox" 中对 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::DenseBase<Derived>::isApprox" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(343): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(343): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(343): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(460): note: 在编译 类 模板 成员函数“double Eigen::DenseBase<Derived>::sum(void) const”时
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(27): note: 请参阅 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 中对 "Eigen::DenseBase<Derived>::sum" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+        and
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(108): note: 请参阅 "Eigen::DenseBase<Derived>::isApprox" 中对 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::DenseBase<Derived>::isApprox" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(463): note: 查看对正在编译的函数 模板 实例化“double Eigen::DenseBase<Derived>::redux<Eigen::internal::scalar_sum_op<double,double>>(const Func &) const”的引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>,
+            Func=Eigen::internal::scalar_sum_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(418): note: 查看对正在编译的函数 模板 实例化“double Eigen::internal::redux_impl<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,3,2>::run<Derived>(const Evaluator &,const Func &,const XprType &)”的引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>,
+            Evaluator=Eigen::DenseBase<Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>>::redux::ThisEvaluator,
+            Func=Eigen::internal::scalar_sum_op<double,double>,
+            XprType=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::CwiseBinaryOp<Eigen::internal::scalar_difference_op<double,double>,const Eigen::Matrix<double,3,3,0,3,3>,const Eigen::Matrix<double,3,3,0,3,3>>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(345): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(345): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(204): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(204): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(204): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/util/XprHelper.h(457): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::plain_object_eval<T,Eigen::internal::traits<T>::StorageKind>”的引用
+        with
+        [
+            T=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/util/XprHelper.h(372): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::evaluator<T>”的引用
+        with
+        [
+            T=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(274): note: 查看对正在编译的 类 模板 实例化“Eigen::internal::evaluator<Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>>”的引用
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(202): note: 在编译 类 模板 成员函数“const double &Eigen::internal::evaluator<Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>>::coeff(Eigen::Index,Eigen::Index) const”时
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(583): note: 请参阅 "Eigen::internal::unary_evaluator<T,Eigen::internal::IndexBased,double>::coeff" 中对 "Eigen::internal::evaluator<Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>>::coeff" 的第一个引用
+        with
+        [
+            T=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(381): note: 请参阅 "Eigen::internal::redux_evaluator<Derived>::coeffByOuterInner" 中对 "Eigen::internal::unary_evaluator<T,Eigen::internal::IndexBased,double>::coeff" 的第一个引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+        and
+        [
+            T=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(128): note: 请参阅 "Eigen::internal::redux_novec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,8,1>::run" 中对 "Eigen::internal::redux_evaluator<Derived>::coeffByOuterInner" 的第一个引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(346): note: 请参阅 "Eigen::internal::redux_impl<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,3,2>::run" 中对 "Eigen::internal::redux_novec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,8,1>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(418): note: 请参阅 "Eigen::DenseBase<Derived>::redux" 中对 "Eigen::internal::redux_impl<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,3,2>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(463): note: 请参阅 "Eigen::DenseBase<Derived>::sum" 中对 "Eigen::DenseBase<Derived>::redux" 的第一个引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(27): note: 请参阅 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 中对 "Eigen::DenseBase<Derived>::sum" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+        and
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Fuzzy.h(108): note: 请参阅 "Eigen::DenseBase<Derived>::isApprox" 中对 "Eigen::internal::isApprox_selector<Derived,Derived,false>::run" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D\tests\frame_context_test.cpp(35): note: 请参阅 "`anonymous-namespace'::CameraIntrinsics_ReproducesPixelMatrixIncludingSkew_Test::TestBody" 中对 "Eigen::DenseBase<Derived>::isApprox" 的第一个引用
+        with
+        [
+            Derived=Eigen::Matrix<double,3,3,0,3,3>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(235): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(235): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(235): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(418): note: 查看对正在编译的函数 模板 实例化“double Eigen::internal::redux_impl<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,3,2>::run<Derived>(const Evaluator &,const Func &,const XprType &)”的引用
+        with
+        [
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>,
+            Evaluator=Eigen::DenseBase<Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>>::redux::ThisEvaluator,
+            Func=Eigen::internal::scalar_sum_op<double,double>,
+            XprType=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(344): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::redux_vec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,0,4>::run<__m128d>(const Evaluator &,const Func &)”的引用
+        with
+        [
+            PacketType=__m128d,
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>,
+            Evaluator=Eigen::DenseBase<Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>>::redux::ThisEvaluator,
+            Func=Eigen::internal::scalar_sum_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(158): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::redux_vec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,0,2>::run<__m128d>(const Evaluator &,const Func &)”的引用
+        with
+        [
+            PacketType=__m128d,
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>,
+            Evaluator=Eigen::DenseBase<Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>>::redux::ThisEvaluator,
+            Func=Eigen::internal::scalar_sum_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(158): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::redux_vec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,0,1>::run<__m128d>(const Evaluator &,const Func &)”的引用
+        with
+        [
+            PacketType=__m128d,
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>,
+            Evaluator=Eigen::DenseBase<Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>>::redux::ThisEvaluator,
+            Func=Eigen::internal::scalar_sum_op<double,double>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(177): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::redux_evaluator<Derived>::packetByOuterInner<Eigen::internal::redux_vec_unroller<Eigen::internal::scalar_sum_op<double,double>,Eigen::DenseBase<Derived>::redux::ThisEvaluator,0,1>::run::index,__m128d>(Eigen::Index,Eigen::Index) const”的引用
+        with
+        [
+            PacketType=__m128d,
+            Derived=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/Redux.h(386): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::unary_evaluator<T,Eigen::internal::IndexBased,double>::packet<0,__m128d>(Eigen::Index,Eigen::Index) const”的引用
+        with
+        [
+            PacketType=__m128d,
+            T=Eigen::CwiseUnaryOp<Eigen::internal::scalar_abs2_op<double>,const Eigen::Matrix<double,3,3,0,3,3>>
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(596): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::evaluator<Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>>::packet<0,__m128d>(Eigen::Index,Eigen::Index) const”的引用
+        with
+        [
+            PacketType=__m128d
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/GenericPacketMath.h(966): warning C4127: 条件表达式是常量
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/GenericPacketMath.h(966): note: 考虑改用 "if constexpr" 语句
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/GenericPacketMath.h(966): note: 模板实例化上下文(最早的实例化上下文)为
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(596): note: 查看对正在编译的函数 模板 实例化“PacketType Eigen::internal::evaluator<Eigen::PlainObjectBase<Eigen::Matrix<double,3,3,0,3,3>>>::packet<0,__m128d>(Eigen::Index,Eigen::Index) const”的引用
+        with
+        [
+            PacketType=__m128d
+        ]
+C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release\_deps\ve_eigen-src\Eigen\src/Core/CoreEvaluators.h(236): note: 查看对正在编译的函数 模板 实例化“Packet Eigen::internal::ploadt<__m128d,0>(const Eigen::internal::unpacket_traits<Eigen::internal::Packet2d>::type *)”的引用
+        with
+        [
+            Packet=__m128d
+        ]
+[11/11] Linking CXX executable vision_core_tests.exe
+exit=0 wall_ms=5869

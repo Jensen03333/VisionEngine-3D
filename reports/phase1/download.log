@@ -1,0 +1,8 @@
+tless_test_primesense_bop19.zip: 4,603,965 bytes transferred
+tless_models.zip: 1,044,924 bytes transferred
+FILES 36 BYTES 4908372
+obj_000019.ply b'ply\nformat ascii 1.0\nelement vertex 2348\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 4692\nproperty list uchar int vertex_indices\n'
+obj_000020.ply b'ply\nformat ascii 1.0\nelement vertex 2348\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 4692\nproperty list uchar int vertex_indices\n'
+obj_000022.ply b'ply\nformat ascii 1.0\nelement vertex 10599\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 21210\nproperty list uchar int vertex_indices\n'
+obj_000023.ply b'ply\nformat ascii 1.0\nelement vertex 2947\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 5890\nproperty list uchar int vertex_indices\n'
+obj_000024.ply b'ply\nformat ascii 1.0\nelement vertex 10973\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nelement face 21946\nproperty list uchar int vertex_indices\n'

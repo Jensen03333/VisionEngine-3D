@@ -1,0 +1,40 @@
+start=2026-11-26T15:05:13.6275202+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=-S C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D -B C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase3-final -G Ninja -DCMAKE_CXX_COMPILER=cl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DBUILD_TESTING=ON -DVE_BUILD_CALIBRATION=ON -DOpenCV_DIR=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake -DVE_USE_SYSTEM_DEPS=OFF -DVE_ARCHIVE_DIR=
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- The C compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- Dependency yaml-cpp-0.8.0.tar.gz: bundled local archive
+-- Dependency lodepng-7b2893e.tar.gz: bundled local archive
+-- OpenCV ARCH: x64
+-- OpenCV RUNTIME: vc16
+-- OpenCV STATIC: OFF
+-- Found OpenCV: C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library (found suitable version "4.10.0", minimum required is "4") found components: core imgproc calib3d imgcodecs
+-- Found OpenCV 4.10.0 in C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library/cmake/x64/vc16/lib
+-- You might need to add C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake\x64\vc16\bin to your PATH to be able to run your applications.
+-- vision_calib | OpenCV 4.10.0 | C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (10.1s)
+-- Generating done (0.3s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase3-final
+exit=0 wall_ms=10551

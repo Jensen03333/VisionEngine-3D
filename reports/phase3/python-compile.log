@@ -1,0 +1,1 @@
+python -s -m py_compile python_lab/dataset_tools/fetch_phase3.py python_lab/dataset_tools/prepare_phase3.py python_lab/train_seg/train.py python_lab/train_seg/evaluate.py python_lab/train_seg/verify_phase3.py python_lab/export_onnx/export_phase3.py tests/test_phase3.py exit=0

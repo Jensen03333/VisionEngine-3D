@@ -1,0 +1,31 @@
+{
+  "mask_iou_threshold": 0.995,
+  "required_fraction_over_threshold": 0.995,
+  "unmatched_iou": 0,
+  "backends": {
+    "cpu": {
+      "native_parity_passed": true,
+      "same_precision_gate_passed": true,
+      "original_fp32_gate_passed": true
+    },
+    "cuda-fp32": {
+      "native_parity_passed": true,
+      "same_precision_gate_passed": true,
+      "original_fp32_gate_passed": true
+    },
+    "cuda-fp16": {
+      "native_parity_passed": true,
+      "same_precision_gate_passed": false,
+      "original_fp32_gate_passed": false
+    },
+    "cuda-fp16-checked": {
+      "val": true,
+      "test": true
+    }
+  },
+  "failed": [
+    "cuda-fp16/same_precision_gate_passed",
+    "cuda-fp16/original_fp32_gate_passed"
+  ],
+  "passed": false
+}

@@ -1,0 +1,5 @@
+start=2026-11-26T16:38:15.0552535+08:00 jobs=2 host=x64 target=x64
+executable=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase4-strict-audit\vision_core_smoke.exe
+args=
+fixture=synthetic-2x2-gray8-depth16 sequence=1 samples=4 same_storage=true frame_publish_us=1.700
+exit=0 wall_ms=51

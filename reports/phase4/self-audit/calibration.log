@@ -1,0 +1,3 @@
+ort=1.20.0 backend=cuda-fp32 init_ms=358.348 warmup=0 measured=63
+ort=1.20.0 backend=cuda-fp16 init_ms=287.899 warmup=0 measured=63
+63 validation frames: score radius 0.02392578125, edge radius 0.5 network pixels

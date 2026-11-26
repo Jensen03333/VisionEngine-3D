@@ -1,0 +1,22 @@
+start=2026-11-26T14:31:23.1528094+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase1-release --parallel 2
+[1/18] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[2/18] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/18] Linking CXX static library vision_core.lib
+[4/18] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[5/18] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[6/18] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[7/18] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[8/18] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[9/18] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[10/18] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[11/18] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[12/18] Linking CXX executable vision_core_smoke.exe
+[13/18] Linking CXX static library vision_pointcloud.lib
+[14/18] Linking CXX executable vision_core_tests.exe
+[15/18] Linking CXX static library vision_bop.lib
+[16/18] Linking CXX executable run_vision_pipeline.exe
+[17/18] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[18/18] Linking CXX executable vision_phase1_tests.exe
+exit=0 wall_ms=8685

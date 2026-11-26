@@ -1,0 +1,14 @@
+test_adjacent_frames_and_held_out_copy_paste_are_rejected (test_phase3.Phase3Tests) ... ok
+test_coco_perfect_and_empty_predictions_on_rle (test_phase3.Phase3Tests) ... ok
+test_complete_groups_with_matching_numeric_ids_are_distinct (test_phase3.Phase3Tests) ... ok
+test_confidence_order_class_and_one_to_one_assignment (test_phase3.Phase3Tests) ... ok
+test_duplicate_rgb_across_independent_scene_names_is_rejected (test_phase3.Phase3Tests) ... ok
+test_hole_disconnected_island_and_one_pixel_truth (test_phase3.Phase3Tests) ... ok
+test_negative_frames_affect_precision_and_validation_threshold (test_phase3.Phase3Tests) ... ok
+test_neighbor_spill_and_occluded_miss_match_independent_coco_counts (test_phase3.Phase3Tests) ... ok
+test_original_pixels_and_reported_visibility_survive_bop_area_discrepancy (test_phase3.Phase3Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.017s
+
+OK

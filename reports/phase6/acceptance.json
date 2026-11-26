@@ -1,0 +1,6089 @@
+{
+  "passed": true,
+  "pcl_version": "1.14.1",
+  "official_masks": {
+    "fpfh": {
+      "total": 21,
+      "timed": 21,
+      "poses": 11,
+      "passed": 6,
+      "status": {
+        "no_consensus": 8,
+        "consensus": 11,
+        "insufficient_overlap": 2
+      },
+      "translation_mm": {
+        "median": 17.267443099866984,
+        "max": 44.518954004973565
+      },
+      "rotation_deg": {
+        "median": 121.18935100008444,
+        "max": 179.986157458082
+      },
+      "distance_mm": {
+        "median": 10.03751507533734,
+        "max": 48.334357796051115
+      },
+      "ms": {
+        "mean": 20.459709523809526,
+        "p95": 52.9465
+      }
+    },
+    "fpfh+point": {
+      "total": 21,
+      "timed": 11,
+      "poses": 6,
+      "passed": 4,
+      "status": {
+        "no_coarse_pose": 10,
+        "iteration_limit": 5,
+        "converged": 6
+      },
+      "translation_mm": {
+        "median": 17.738080324573712,
+        "max": 46.38405909785144
+      },
+      "rotation_deg": {
+        "median": 152.0288770890279,
+        "max": 179.07506493311624
+      },
+      "distance_mm": {
+        "median": 8.158489073868946,
+        "max": 15.386514566526396
+      },
+      "ms": {
+        "mean": 179.9854727272727,
+        "p95": 214.78875
+      },
+      "registration_ms_per_instance": {
+        "mean": 114.73781428571428,
+        "p95": 245.09239999999997
+      },
+      "registration_ms_by_frame": {
+        "2": 655.4557,
+        "253": 1258.868,
+        "493": 495.1704
+      },
+      "mean_registration_ms_per_frame": 803.1646999999999
+    },
+    "fpfh+pcl": {
+      "total": 21,
+      "timed": 11,
+      "poses": 11,
+      "passed": 5,
+      "status": {
+        "no_coarse_pose": 10,
+        "converged": 11
+      },
+      "translation_mm": {
+        "median": 21.597357956998586,
+        "max": 46.19523452190518
+      },
+      "rotation_deg": {
+        "median": 131.62562291194737,
+        "max": 179.64969602020108
+      },
+      "distance_mm": {
+        "median": 12.133084425341758,
+        "max": 49.85714987934395
+      },
+      "ms": {
+        "mean": 260.0248818181818,
+        "p95": 326.90895
+      },
+      "registration_ms_per_instance": {
+        "mean": 156.66321904761904,
+        "p95": 364.22729999999996
+      },
+      "registration_ms_by_frame": {
+        "2": 906.6913000000001,
+        "253": 1775.9583,
+        "493": 607.2779999999999
+      },
+      "mean_registration_ms_per_frame": 1096.6425333333334
+    },
+    "fpfh+robust": {
+      "total": 21,
+      "timed": 11,
+      "poses": 10,
+      "passed": 7,
+      "status": {
+        "no_coarse_pose": 10,
+        "iteration_limit": 1,
+        "converged": 10
+      },
+      "translation_mm": {
+        "median": 17.530495335418625,
+        "max": 40.77525708648889
+      },
+      "rotation_deg": {
+        "median": 151.1518942438684,
+        "max": 178.93578841895476
+      },
+      "distance_mm": {
+        "median": 7.473916413421334,
+        "max": 51.08398362946516
+      },
+      "ms": {
+        "mean": 89.38797272727271,
+        "p95": 134.82
+      },
+      "registration_ms_per_instance": {
+        "mean": 67.28198095238095,
+        "p95": 156.4756
+      },
+      "registration_ms_by_frame": {
+        "2": 450.8625,
+        "253": 677.9502,
+        "493": 284.1089
+      },
+      "mean_registration_ms_per_frame": 470.97386666666665
+    },
+    "fpfh+pcl_strict": {
+      "total": 21,
+      "timed": 11,
+      "poses": 3,
+      "passed": 3,
+      "status": {
+        "no_coarse_pose": 10,
+        "iteration_limit": 8,
+        "converged": 3
+      },
+      "translation_mm": {
+        "median": 2.4633067848374033,
+        "max": 14.021597438889787
+      },
+      "rotation_deg": {
+        "median": 131.62562291194737,
+        "max": 178.5624519891774
+      },
+      "distance_mm": {
+        "median": 2.2729702217931016,
+        "max": 6.6705868843210325
+      },
+      "ms": {
+        "mean": 260.0248818181818,
+        "p95": 326.90895
+      },
+      "registration_ms_per_instance": {
+        "mean": 156.66321904761904,
+        "p95": 364.22729999999996
+      },
+      "registration_ms_by_frame": {
+        "2": 906.6913000000001,
+        "253": 1775.9583,
+        "493": 607.2779999999999
+      },
+      "mean_registration_ms_per_frame": 1096.6425333333334
+    },
+    "ppf": {
+      "total": 21,
+      "timed": 21,
+      "poses": 19,
+      "passed": 13,
+      "status": {
+        "consensus": 19,
+        "insufficient_overlap": 2
+      },
+      "translation_mm": {
+        "median": 6.952832147997683,
+        "max": 40.856572658337974
+      },
+      "rotation_deg": {
+        "median": 174.76141956296848,
+        "max": 179.83072653579953
+      },
+      "distance_mm": {
+        "median": 5.396711825778553,
+        "max": 64.16442275660987
+      },
+      "ms": {
+        "mean": 15.442266666666667,
+        "p95": 25.183
+      }
+    },
+    "ppf+point": {
+      "total": 21,
+      "timed": 19,
+      "poses": 11,
+      "passed": 9,
+      "status": {
+        "iteration_limit": 8,
+        "converged": 11,
+        "no_coarse_pose": 2
+      },
+      "translation_mm": {
+        "median": 3.4350662003327455,
+        "max": 38.48714058114917
+      },
+      "rotation_deg": {
+        "median": 178.39844567778522,
+        "max": 179.51498207233814
+      },
+      "distance_mm": {
+        "median": 2.823150720181786,
+        "max": 63.7419620905644
+      },
+      "ms": {
+        "mean": 138.7154052631579,
+        "p95": 212.96726999999998
+      },
+      "registration_ms_per_instance": {
+        "mean": 140.94668095238097,
+        "p95": 233.0723
+      },
+      "registration_ms_by_frame": {
+        "2": 955.3891,
+        "253": 1187.0636000000002,
+        "493": 817.4276
+      },
+      "mean_registration_ms_per_frame": 986.6267666666668
+    },
+    "ppf+pcl": {
+      "total": 21,
+      "timed": 19,
+      "poses": 19,
+      "passed": 12,
+      "status": {
+        "converged": 19,
+        "no_coarse_pose": 2
+      },
+      "translation_mm": {
+        "median": 12.480025589627592,
+        "max": 48.6973050701125
+      },
+      "rotation_deg": {
+        "median": 173.62659590891,
+        "max": 179.5752236729022
+      },
+      "distance_mm": {
+        "median": 6.411292760837318,
+        "max": 63.749741058321376
+      },
+      "ms": {
+        "mean": 235.4072842105263,
+        "p95": 312.29373999999996
+      },
+      "registration_ms_per_instance": {
+        "mean": 228.42980952380952,
+        "p95": 333.3291
+      },
+      "registration_ms_by_frame": {
+        "2": 1664.088,
+        "253": 1894.2459000000001,
+        "493": 1238.6921
+      },
+      "mean_registration_ms_per_frame": 1599.0086666666666
+    },
+    "ppf+robust": {
+      "total": 21,
+      "timed": 19,
+      "poses": 16,
+      "passed": 12,
+      "status": {
+        "iteration_limit": 1,
+        "converged": 16,
+        "insufficient_overlap": 2,
+        "no_coarse_pose": 2
+      },
+      "translation_mm": {
+        "median": 5.594273511010622,
+        "max": 48.18132551109477
+      },
+      "rotation_deg": {
+        "median": 163.054620066127,
+        "max": 179.57598218082455
+      },
+      "distance_mm": {
+        "median": 5.797533898740154,
+        "max": 63.241388515024646
+      },
+      "ms": {
+        "mean": 79.93924736842105,
+        "p95": 133.88833999999994
+      },
+      "registration_ms_per_instance": {
+        "mean": 87.76825238095236,
+        "p95": 152.2316
+      },
+      "registration_ms_by_frame": {
+        "2": 688.8604999999999,
+        "253": 630.0643,
+        "493": 524.2085000000001
+      },
+      "mean_registration_ms_per_frame": 614.3777666666666
+    },
+    "ppf+pcl_strict": {
+      "total": 21,
+      "timed": 19,
+      "poses": 4,
+      "passed": 3,
+      "status": {
+        "iteration_limit": 15,
+        "converged": 4,
+        "no_coarse_pose": 2
+      },
+      "translation_mm": {
+        "median": 1.8246093860111183,
+        "max": 18.245531211039616
+      },
+      "rotation_deg": {
+        "median": 90.76920748241865,
+        "max": 179.5752236729022
+      },
+      "distance_mm": {
+        "median": 1.7989847529082232,
+        "max": 62.270081120572826
+      },
+      "ms": {
+        "mean": 235.4072842105263,
+        "p95": 312.29373999999996
+      },
+      "registration_ms_per_instance": {
+        "mean": 228.42980952380952,
+        "p95": 333.3291
+      },
+      "registration_ms_by_frame": {
+        "2": 1664.088,
+        "253": 1894.2459000000001,
+        "493": 1238.6921
+      },
+      "mean_registration_ms_per_frame": 1599.0086666666666
+    }
+  },
+  "by_symmetry": {
+    "asymmetric": {
+      "fpfh": {
+        "total": 6,
+        "timed": 6,
+        "poses": 2,
+        "passed": 0,
+        "status": {
+          "no_consensus": 4,
+          "consensus": 2
+        },
+        "translation_mm": {
+          "median": 17.81468446448695,
+          "max": 19.30095494314638
+        },
+        "rotation_deg": {
+          "median": 66.77338397514427,
+          "max": 121.18935100008444
+        },
+        "distance_mm": {
+          "median": 33.89179105507912,
+          "max": 48.334357796051115
+        },
+        "ms": {
+          "mean": 12.004983333333334,
+          "p95": 21.27965
+        }
+      },
+      "fpfh+point": {
+        "total": 6,
+        "timed": 2,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 4,
+          "iteration_limit": 2
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 193.57774999999998,
+          "p95": 204.060455
+        },
+        "registration_ms_per_instance": {
+          "mean": 76.5309,
+          "p95": 220.37265000000002
+        },
+        "registration_ms_by_frame": {
+          "2": 14.1708,
+          "253": 234.58960000000002,
+          "493": 210.425
+        },
+        "mean_registration_ms_per_frame": 153.0618
+      },
+      "fpfh+pcl": {
+        "total": 6,
+        "timed": 2,
+        "poses": 2,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 4,
+          "converged": 2
+        },
+        "translation_mm": {
+          "median": 22.365653545389517,
+          "max": 23.659060155976643
+        },
+        "rotation_deg": {
+          "median": 79.18109913266021,
+          "max": 143.31236119414163
+        },
+        "distance_mm": {
+          "median": 37.04522803596618,
+          "max": 49.85714987934395
+        },
+        "ms": {
+          "mean": 240.6411,
+          "p95": 250.38162
+        },
+        "registration_ms_per_instance": {
+          "mean": 92.21868333333333,
+          "p95": 262.129825
+        },
+        "registration_ms_by_frame": {
+          "2": 14.1708,
+          "253": 259.1827,
+          "493": 279.9586
+        },
+        "mean_registration_ms_per_frame": 184.43736666666666
+      },
+      "fpfh+robust": {
+        "total": 6,
+        "timed": 2,
+        "poses": 2,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 4,
+          "converged": 2
+        },
+        "translation_mm": {
+          "median": 13.8034268187176,
+          "max": 22.597378480564668
+        },
+        "rotation_deg": {
+          "median": 68.73295372640872,
+          "max": 126.78669336015561
+        },
+        "distance_mm": {
+          "median": 28.09509958771895,
+          "max": 51.08398362946516
+        },
+        "ms": {
+          "mean": 100.16059999999999,
+          "p95": 107.60999
+        },
+        "registration_ms_per_instance": {
+          "mean": 45.39185,
+          "p95": 120.37647499999999
+        },
+        "registration_ms_by_frame": {
+          "2": 14.1708,
+          "253": 121.24789999999999,
+          "493": 136.93239999999997
+        },
+        "mean_registration_ms_per_frame": 90.7837
+      },
+      "fpfh+pcl_strict": {
+        "total": 6,
+        "timed": 2,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 4,
+          "iteration_limit": 2
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 240.6411,
+          "p95": 250.38162
+        },
+        "registration_ms_per_instance": {
+          "mean": 92.21868333333333,
+          "p95": 262.129825
+        },
+        "registration_ms_by_frame": {
+          "2": 14.1708,
+          "253": 259.1827,
+          "493": 279.9586
+        },
+        "mean_registration_ms_per_frame": 184.43736666666666
+      },
+      "ppf": {
+        "total": 6,
+        "timed": 6,
+        "poses": 6,
+        "passed": 1,
+        "status": {
+          "consensus": 6
+        },
+        "translation_mm": {
+          "median": 16.9651675192736,
+          "max": 40.856572658337974
+        },
+        "rotation_deg": {
+          "median": 129.94492371363526,
+          "max": 179.82041042421392
+        },
+        "distance_mm": {
+          "median": 46.601134361469086,
+          "max": 64.16442275660987
+        },
+        "ms": {
+          "mean": 13.757683333333333,
+          "p95": 22.869225
+        }
+      },
+      "ppf+point": {
+        "total": 6,
+        "timed": 6,
+        "poses": 2,
+        "passed": 0,
+        "status": {
+          "converged": 2,
+          "iteration_limit": 4
+        },
+        "translation_mm": {
+          "median": 28.384121649510412,
+          "max": 38.48714058114917
+        },
+        "rotation_deg": {
+          "median": 179.5140683335946,
+          "max": 179.51498207233814
+        },
+        "distance_mm": {
+          "median": 63.00822680881623,
+          "max": 63.7419620905644
+        },
+        "ms": {
+          "mean": 142.96013333333335,
+          "p95": 211.226875
+        },
+        "registration_ms_per_instance": {
+          "mean": 156.71781666666666,
+          "p95": 234.09609999999998
+        },
+        "registration_ms_by_frame": {
+          "2": 224.6206,
+          "253": 388.4433,
+          "493": 327.243
+        },
+        "mean_registration_ms_per_frame": 313.4356333333333
+      },
+      "ppf+pcl": {
+        "total": 6,
+        "timed": 6,
+        "poses": 6,
+        "passed": 0,
+        "status": {
+          "converged": 6
+        },
+        "translation_mm": {
+          "median": 21.159421031611505,
+          "max": 38.439485014161825
+        },
+        "rotation_deg": {
+          "median": 136.94051942102408,
+          "max": 179.5752236729022
+        },
+        "distance_mm": {
+          "median": 47.99556407578194,
+          "max": 63.749741058321376
+        },
+        "ms": {
+          "mean": 233.8295666666667,
+          "p95": 283.6922
+        },
+        "registration_ms_per_instance": {
+          "mean": 247.58725,
+          "p95": 296.815025
+        },
+        "registration_ms_by_frame": {
+          "2": 449.7555,
+          "253": 482.1794,
+          "493": 553.5886
+        },
+        "mean_registration_ms_per_frame": 495.1745
+      },
+      "ppf+robust": {
+        "total": 6,
+        "timed": 6,
+        "poses": 4,
+        "passed": 1,
+        "status": {
+          "insufficient_overlap": 2,
+          "converged": 4
+        },
+        "translation_mm": {
+          "median": 13.933132167639558,
+          "max": 25.994754202946446
+        },
+        "rotation_deg": {
+          "median": 133.13570399832048,
+          "max": 179.4531492932466
+        },
+        "distance_mm": {
+          "median": 46.18024974614073,
+          "max": 63.241388515024646
+        },
+        "ms": {
+          "mean": 75.33363333333334,
+          "p95": 108.94030000000001
+        },
+        "registration_ms_per_instance": {
+          "mean": 89.09131666666667,
+          "p95": 131.809525
+        },
+        "registration_ms_by_frame": {
+          "2": 140.5896,
+          "253": 211.0053,
+          "493": 182.95299999999997
+        },
+        "mean_registration_ms_per_frame": 178.18263333333334
+      },
+      "ppf+pcl_strict": {
+        "total": 6,
+        "timed": 6,
+        "poses": 1,
+        "passed": 0,
+        "status": {
+          "iteration_limit": 5,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 18.245531211039616,
+          "max": 18.245531211039616
+        },
+        "rotation_deg": {
+          "median": 179.5752236729022,
+          "max": 179.5752236729022
+        },
+        "distance_mm": {
+          "median": 62.270081120572826,
+          "max": 62.270081120572826
+        },
+        "ms": {
+          "mean": 233.8295666666667,
+          "p95": 283.6922
+        },
+        "registration_ms_per_instance": {
+          "mean": 247.58725,
+          "p95": 296.815025
+        },
+        "registration_ms_by_frame": {
+          "2": 449.7555,
+          "253": 482.1794,
+          "493": 553.5886
+        },
+        "mean_registration_ms_per_frame": 495.1745
+      }
+    },
+    "discrete_symmetric": {
+      "fpfh": {
+        "total": 12,
+        "timed": 12,
+        "poses": 8,
+        "passed": 5,
+        "status": {
+          "no_consensus": 3,
+          "consensus": 8,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 19.1708721842924,
+          "max": 44.518954004973565
+        },
+        "rotation_deg": {
+          "median": 156.40154289358196,
+          "max": 179.986157458082
+        },
+        "distance_mm": {
+          "median": 9.978537821051017,
+          "max": 15.746052539282699
+        },
+        "ms": {
+          "mean": 28.582591666666662,
+          "p95": 57.13019499999999
+        }
+      },
+      "fpfh+point": {
+        "total": 12,
+        "timed": 8,
+        "poses": 5,
+        "passed": 3,
+        "status": {
+          "no_coarse_pose": 4,
+          "iteration_limit": 3,
+          "converged": 5
+        },
+        "translation_mm": {
+          "median": 21.58182102315512,
+          "max": 46.38405909785144
+        },
+        "rotation_deg": {
+          "median": 172.48546494844277,
+          "max": 179.07506493311624
+        },
+        "distance_mm": {
+          "median": 9.664515400454942,
+          "max": 15.386514566526396
+        },
+        "ms": {
+          "mean": 186.0775625,
+          "p95": 215.921865
+        },
+        "registration_ms_per_instance": {
+          "mean": 152.6343,
+          "p95": 257.76570499999997
+        },
+        "registration_ms_by_frame": {
+          "2": 635.8399,
+          "253": 911.0271,
+          "493": 284.74459999999993
+        },
+        "mean_registration_ms_per_frame": 610.5372
+      },
+      "fpfh+pcl": {
+        "total": 12,
+        "timed": 8,
+        "poses": 8,
+        "passed": 4,
+        "status": {
+          "no_coarse_pose": 4,
+          "converged": 8
+        },
+        "translation_mm": {
+          "median": 28.474329589886743,
+          "max": 46.19523452190518
+        },
+        "rotation_deg": {
+          "median": 146.8840687277877,
+          "max": 179.64969602020108
+        },
+        "distance_mm": {
+          "median": 10.900887223103695,
+          "max": 15.336850832308022
+        },
+        "ms": {
+          "mean": 278.721,
+          "p95": 327.338145
+        },
+        "registration_ms_per_instance": {
+          "mean": 214.3965916666667,
+          "p95": 370.61617499999994
+        },
+        "registration_ms_by_frame": {
+          "2": 887.0754999999999,
+          "253": 1358.365,
+          "493": 327.31859999999995
+        },
+        "mean_registration_ms_per_frame": 857.5863666666665
+      },
+      "fpfh+robust": {
+        "total": 12,
+        "timed": 8,
+        "poses": 7,
+        "passed": 5,
+        "status": {
+          "no_coarse_pose": 4,
+          "iteration_limit": 1,
+          "converged": 7
+        },
+        "translation_mm": {
+          "median": 22.506883693684973,
+          "max": 40.77525708648889
+        },
+        "rotation_deg": {
+          "median": 178.58779604661666,
+          "max": 178.93578841895476
+        },
+        "distance_mm": {
+          "median": 8.67700148879898,
+          "max": 14.062671847343369
+        },
+        "ms": {
+          "mean": 89.6413,
+          "p95": 140.75235999999995
+        },
+        "registration_ms_per_instance": {
+          "mean": 88.34345833333333,
+          "p95": 167.35637499999996
+        },
+        "registration_ms_by_frame": {
+          "2": 431.24670000000003,
+          "253": 481.69910000000004,
+          "493": 147.1757
+        },
+        "mean_registration_ms_per_frame": 353.3738333333334
+      },
+      "fpfh+pcl_strict": {
+        "total": 12,
+        "timed": 8,
+        "poses": 2,
+        "passed": 2,
+        "status": {
+          "no_coarse_pose": 4,
+          "iteration_limit": 6,
+          "converged": 2
+        },
+        "translation_mm": {
+          "median": 2.2567629933012223,
+          "max": 2.4633067848374033
+        },
+        "rotation_deg": {
+          "median": 89.87699936246494,
+          "max": 178.5624519891774
+        },
+        "distance_mm": {
+          "median": 1.944630901758225,
+          "max": 2.2729702217931016
+        },
+        "ms": {
+          "mean": 278.721,
+          "p95": 327.338145
+        },
+        "registration_ms_per_instance": {
+          "mean": 214.3965916666667,
+          "p95": 370.61617499999994
+        },
+        "registration_ms_by_frame": {
+          "2": 887.0754999999999,
+          "253": 1358.365,
+          "493": 327.31859999999995
+        },
+        "mean_registration_ms_per_frame": 857.5863666666665
+      },
+      "ppf": {
+        "total": 12,
+        "timed": 12,
+        "poses": 11,
+        "passed": 10,
+        "status": {
+          "consensus": 11,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 5.521441550437812,
+          "max": 36.110122995775875
+        },
+        "rotation_deg": {
+          "median": 177.27610086032323,
+          "max": 179.83072653579953
+        },
+        "distance_mm": {
+          "median": 4.5408089515056425,
+          "max": 20.594630242506657
+        },
+        "ms": {
+          "mean": 18.152833333333334,
+          "p95": 25.417955
+        }
+      },
+      "ppf+point": {
+        "total": 12,
+        "timed": 11,
+        "poses": 8,
+        "passed": 8,
+        "status": {
+          "iteration_limit": 3,
+          "converged": 8,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 3.292327961390818,
+          "max": 35.72938425255552
+        },
+        "rotation_deg": {
+          "median": 177.91293792828012,
+          "max": 179.36888835285453
+        },
+        "distance_mm": {
+          "median": 2.564394402555393,
+          "max": 8.858128343079933
+        },
+        "ms": {
+          "mean": 143.40120000000002,
+          "p95": 201.7661
+        },
+        "registration_ms_per_instance": {
+          "mean": 149.60393333333334,
+          "p95": 221.39415
+        },
+        "registration_ms_by_frame": {
+          "2": 613.8286,
+          "253": 691.2344,
+          "493": 490.18420000000003
+        },
+        "mean_registration_ms_per_frame": 598.4157333333334
+      },
+      "ppf+pcl": {
+        "total": 12,
+        "timed": 11,
+        "poses": 11,
+        "passed": 10,
+        "status": {
+          "converged": 11,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 3.3297382222298806,
+          "max": 48.6973050701125
+        },
+        "rotation_deg": {
+          "median": 177.45641503926214,
+          "max": 179.3874083931862
+        },
+        "distance_mm": {
+          "median": 2.8226831888171415,
+          "max": 26.86049565933326
+        },
+        "ms": {
+          "mean": 251.94141818181822,
+          "p95": 314.0227
+        },
+        "registration_ms_per_instance": {
+          "mean": 249.09913333333336,
+          "p95": 336.869205
+        },
+        "registration_ms_by_frame": {
+          "2": 1069.7878999999998,
+          "253": 1234.2986,
+          "493": 685.1031
+        },
+        "mean_registration_ms_per_frame": 996.3965333333332
+      },
+      "ppf+robust": {
+        "total": 12,
+        "timed": 11,
+        "poses": 10,
+        "passed": 9,
+        "status": {
+          "iteration_limit": 1,
+          "converged": 10,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 3.513111690814945,
+          "max": 48.18132551109477
+        },
+        "rotation_deg": {
+          "median": 177.84516126047424,
+          "max": 179.57598218082455
+        },
+        "distance_mm": {
+          "median": 2.804180513225416,
+          "max": 26.644169403159204
+        },
+        "ms": {
+          "mean": 78.2958909090909,
+          "p95": 139.0265
+        },
+        "registration_ms_per_instance": {
+          "mean": 89.92406666666666,
+          "p95": 155.943515
+        },
+        "registration_ms_by_frame": {
+          "2": 437.7594,
+          "253": 300.0743,
+          "493": 341.2551
+        },
+        "mean_registration_ms_per_frame": 359.69626666666665
+      },
+      "ppf+pcl_strict": {
+        "total": 12,
+        "timed": 11,
+        "poses": 3,
+        "passed": 3,
+        "status": {
+          "iteration_limit": 8,
+          "converged": 3,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 1.4523308141585811,
+          "max": 2.1968879578636558
+        },
+        "rotation_deg": {
+          "median": 2.1510065716511058,
+          "max": 179.3874083931862
+        },
+        "distance_mm": {
+          "median": 1.5505488792472548,
+          "max": 2.0474206265691914
+        },
+        "ms": {
+          "mean": 251.94141818181822,
+          "p95": 314.0227
+        },
+        "registration_ms_per_instance": {
+          "mean": 249.09913333333336,
+          "p95": 336.869205
+        },
+        "registration_ms_by_frame": {
+          "2": 1069.7878999999998,
+          "253": 1234.2986,
+          "493": 685.1031
+        },
+        "mean_registration_ms_per_frame": 996.3965333333332
+      }
+    },
+    "continuous_symmetric": {
+      "fpfh": {
+        "total": 3,
+        "timed": 3,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_consensus": 1,
+          "consensus": 1,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 13.902348349442113,
+          "max": 13.902348349442113
+        },
+        "rotation_deg": {
+          "median": 94.40645204160607,
+          "max": 94.40645204160607
+        },
+        "distance_mm": {
+          "median": 6.303558292610617,
+          "max": 6.303558292610617
+        },
+        "ms": {
+          "mean": 4.877633333333334,
+          "p95": 8.812890000000001
+        }
+      },
+      "fpfh+point": {
+        "total": 3,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 2,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 13.894339625992306,
+          "max": 13.894339625992306
+        },
+        "rotation_deg": {
+          "median": 131.57228922961303,
+          "max": 131.57228922961303
+        },
+        "distance_mm": {
+          "median": 6.652462747282949,
+          "max": 6.652462747282949
+        },
+        "ms": {
+          "mean": 104.0642,
+          "p95": 104.0642
+        },
+        "registration_ms_per_instance": {
+          "mean": 39.5657,
+          "p95": 102.47066999999998
+        },
+        "registration_ms_by_frame": {
+          "2": 5.445,
+          "253": 113.2513,
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 39.5657
+      },
+      "fpfh+pcl": {
+        "total": 3,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 2,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 14.021597438889787,
+          "max": 14.021597438889787
+        },
+        "rotation_deg": {
+          "median": 131.62562291194737,
+          "max": 131.62562291194737
+        },
+        "distance_mm": {
+          "median": 6.6705868843210325,
+          "max": 6.6705868843210325
+        },
+        "ms": {
+          "mean": 149.2235,
+          "p95": 149.2235
+        },
+        "registration_ms_per_instance": {
+          "mean": 54.61879999999999,
+          "p95": 143.11404
+        },
+        "registration_ms_by_frame": {
+          "2": 5.445,
+          "253": 158.4106,
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 54.61879999999999
+      },
+      "fpfh+robust": {
+        "total": 3,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 2,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 12.554106977152275,
+          "max": 12.554106977152275
+        },
+        "rotation_deg": {
+          "median": 117.0021789369585,
+          "max": 117.0021789369585
+        },
+        "distance_mm": {
+          "median": 6.2708313380436875,
+          "max": 6.2708313380436875
+        },
+        "ms": {
+          "mean": 65.8161,
+          "p95": 65.8161
+        },
+        "registration_ms_per_instance": {
+          "mean": 26.816333333333336,
+          "p95": 68.04738
+        },
+        "registration_ms_by_frame": {
+          "2": 5.445,
+          "253": 75.0032,
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 26.816333333333336
+      },
+      "fpfh+pcl_strict": {
+        "total": 3,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 2,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 14.021597438889787,
+          "max": 14.021597438889787
+        },
+        "rotation_deg": {
+          "median": 131.62562291194737,
+          "max": 131.62562291194737
+        },
+        "distance_mm": {
+          "median": 6.6705868843210325,
+          "max": 6.6705868843210325
+        },
+        "ms": {
+          "mean": 149.2235,
+          "p95": 149.2235
+        },
+        "registration_ms_per_instance": {
+          "mean": 54.61879999999999,
+          "p95": 143.11404
+        },
+        "registration_ms_by_frame": {
+          "2": 5.445,
+          "253": 158.4106,
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 54.61879999999999
+      },
+      "ppf": {
+        "total": 3,
+        "timed": 3,
+        "poses": 2,
+        "passed": 2,
+        "status": {
+          "consensus": 2,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 12.687137888085626,
+          "max": 14.467127362728972
+        },
+        "rotation_deg": {
+          "median": 128.98559307586856,
+          "max": 156.59927209237006
+        },
+        "distance_mm": {
+          "median": 5.788205679476102,
+          "max": 6.554484301551694
+        },
+        "ms": {
+          "mean": 7.969166666666666,
+          "p95": 15.559589999999998
+        }
+      },
+      "ppf+point": {
+        "total": 3,
+        "timed": 2,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "iteration_limit": 1,
+          "converged": 1,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 14.790960766317438,
+          "max": 14.790960766317438
+        },
+        "rotation_deg": {
+          "median": 141.62359581184828,
+          "max": 141.62359581184828
+        },
+        "distance_mm": {
+          "median": 4.906272604463881,
+          "max": 4.906272604463881
+        },
+        "ms": {
+          "mean": 100.20935,
+          "p95": 108.565445
+        },
+        "registration_ms_per_instance": {
+          "mean": 74.7754,
+          "p95": 115.9845
+        },
+        "registration_ms_by_frame": {
+          "2": 116.9399,
+          "253": 107.3859,
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 74.7754
+      },
+      "ppf+pcl": {
+        "total": 3,
+        "timed": 2,
+        "poses": 2,
+        "passed": 2,
+        "status": {
+          "converged": 2,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 13.655458572803454,
+          "max": 14.830891555979315
+        },
+        "rotation_deg": {
+          "median": 145.1790613226509,
+          "max": 148.76588118657097
+        },
+        "distance_mm": {
+          "median": 5.665670316283585,
+          "max": 6.411292760837318
+        },
+        "ms": {
+          "mean": 149.2027,
+          "p95": 160.09638999999999
+        },
+        "registration_ms_per_instance": {
+          "mean": 107.43763333333334,
+          "p95": 174.44556999999998
+        },
+        "registration_ms_by_frame": {
+          "2": 144.5446,
+          "253": 177.76789999999997,
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 107.43763333333334
+      },
+      "ppf+robust": {
+        "total": 3,
+        "timed": 2,
+        "poses": 2,
+        "passed": 2,
+        "status": {
+          "converged": 2,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 22.401171323486256,
+          "max": 31.663171953876265
+        },
+        "rotation_deg": {
+          "median": 107.4916672074672,
+          "max": 148.75579166589205
+        },
+        "distance_mm": {
+          "median": 6.974048707685052,
+          "max": 7.470563296752041
+        },
+        "ms": {
+          "mean": 102.79455,
+          "p95": 103.038405
+        },
+        "registration_ms_per_instance": {
+          "mean": 76.49886666666667,
+          "p95": 118.13738000000001
+        },
+        "registration_ms_by_frame": {
+          "2": 110.5115,
+          "253": 118.9847,
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 76.49886666666667
+      },
+      "ppf+pcl_strict": {
+        "total": 3,
+        "timed": 2,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "iteration_limit": 2,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 149.2027,
+          "p95": 160.09638999999999
+        },
+        "registration_ms_per_instance": {
+          "mean": 107.43763333333334,
+          "p95": 174.44556999999998
+        },
+        "registration_ms_by_frame": {
+          "2": 144.5446,
+          "253": 177.76789999999997,
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 107.43763333333334
+      }
+    }
+  },
+  "by_visibility": {
+    "heavy": {
+      "fpfh": {
+        "total": 1,
+        "timed": 1,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "insufficient_overlap": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 0.0008,
+          "p95": 0.0008
+        }
+      },
+      "fpfh+point": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0008,
+          "p95": 0.0008
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 0.0008
+      },
+      "fpfh+pcl": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0008,
+          "p95": 0.0008
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 0.0008
+      },
+      "fpfh+robust": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0008,
+          "p95": 0.0008
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 0.0008
+      },
+      "fpfh+pcl_strict": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0008,
+          "p95": 0.0008
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0008
+        },
+        "mean_registration_ms_per_frame": 0.0008
+      },
+      "ppf": {
+        "total": 1,
+        "timed": 1,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "insufficient_overlap": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 0.0004,
+          "p95": 0.0004
+        }
+      },
+      "ppf+point": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0004,
+          "p95": 0.0004
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 0.0004
+      },
+      "ppf+pcl": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0004,
+          "p95": 0.0004
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 0.0004
+      },
+      "ppf+robust": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0004,
+          "p95": 0.0004
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 0.0004
+      },
+      "ppf+pcl_strict": {
+        "total": 1,
+        "timed": 0,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": null,
+        "registration_ms_per_instance": {
+          "mean": 0.0004,
+          "p95": 0.0004
+        },
+        "registration_ms_by_frame": {
+          "493": 0.0004
+        },
+        "mean_registration_ms_per_frame": 0.0004
+      }
+    },
+    "partial": {
+      "fpfh": {
+        "total": 4,
+        "timed": 4,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_consensus": 2,
+          "consensus": 1,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 13.902348349442113,
+          "max": 13.902348349442113
+        },
+        "rotation_deg": {
+          "median": 94.40645204160607,
+          "max": 94.40645204160607
+        },
+        "distance_mm": {
+          "median": 6.303558292610617,
+          "max": 6.303558292610617
+        },
+        "ms": {
+          "mean": 4.7139750000000005,
+          "p95": 8.70098
+        }
+      },
+      "fpfh+point": {
+        "total": 4,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 3,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 13.894339625992306,
+          "max": 13.894339625992306
+        },
+        "rotation_deg": {
+          "median": 131.57228922961303,
+          "max": 131.57228922961303
+        },
+        "distance_mm": {
+          "median": 6.652462747282949,
+          "max": 6.652462747282949
+        },
+        "ms": {
+          "mean": 104.0642,
+          "p95": 104.0642
+        },
+        "registration_ms_per_instance": {
+          "mean": 30.730024999999998,
+          "p95": 97.15554999999996
+        },
+        "registration_ms_by_frame": {
+          "2": 3.7214,
+          "253": 119.1976,
+          "493": 0.0011
+        },
+        "mean_registration_ms_per_frame": 40.973366666666664
+      },
+      "fpfh+pcl": {
+        "total": 4,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 3,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 14.021597438889787,
+          "max": 14.021597438889787
+        },
+        "rotation_deg": {
+          "median": 131.62562291194737,
+          "max": 131.62562291194737
+        },
+        "distance_mm": {
+          "median": 6.6705868843210325,
+          "max": 6.6705868843210325
+        },
+        "ms": {
+          "mean": 149.2235,
+          "p95": 149.2235
+        },
+        "registration_ms_per_instance": {
+          "mean": 42.01985,
+          "p95": 135.54095499999994
+        },
+        "registration_ms_by_frame": {
+          "2": 3.7214,
+          "253": 164.3569,
+          "493": 0.0011
+        },
+        "mean_registration_ms_per_frame": 56.026466666666664
+      },
+      "fpfh+robust": {
+        "total": 4,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 3,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 12.554106977152275,
+          "max": 12.554106977152275
+        },
+        "rotation_deg": {
+          "median": 117.0021789369585,
+          "max": 117.0021789369585
+        },
+        "distance_mm": {
+          "median": 6.2708313380436875,
+          "max": 6.2708313380436875
+        },
+        "ms": {
+          "mean": 65.8161,
+          "p95": 65.8161
+        },
+        "registration_ms_per_instance": {
+          "mean": 21.168,
+          "p95": 64.64466499999997
+        },
+        "registration_ms_by_frame": {
+          "2": 3.7214,
+          "253": 80.9495,
+          "493": 0.0011
+        },
+        "mean_registration_ms_per_frame": 28.224
+      },
+      "fpfh+pcl_strict": {
+        "total": 4,
+        "timed": 1,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "no_coarse_pose": 3,
+          "converged": 1
+        },
+        "translation_mm": {
+          "median": 14.021597438889787,
+          "max": 14.021597438889787
+        },
+        "rotation_deg": {
+          "median": 131.62562291194737,
+          "max": 131.62562291194737
+        },
+        "distance_mm": {
+          "median": 6.6705868843210325,
+          "max": 6.6705868843210325
+        },
+        "ms": {
+          "mean": 149.2235,
+          "p95": 149.2235
+        },
+        "registration_ms_per_instance": {
+          "mean": 42.01985,
+          "p95": 135.54095499999994
+        },
+        "registration_ms_by_frame": {
+          "2": 3.7214,
+          "253": 164.3569,
+          "493": 0.0011
+        },
+        "mean_registration_ms_per_frame": 56.026466666666664
+      },
+      "ppf": {
+        "total": 4,
+        "timed": 4,
+        "poses": 3,
+        "passed": 1,
+        "status": {
+          "consensus": 3,
+          "insufficient_overlap": 1
+        },
+        "translation_mm": {
+          "median": 14.467127362728972,
+          "max": 40.856572658337974
+        },
+        "rotation_deg": {
+          "median": 156.59927209237006,
+          "max": 179.5556808398092
+        },
+        "distance_mm": {
+          "median": 14.981008840728053,
+          "max": 64.16442275660987
+        },
+        "ms": {
+          "mean": 7.653725,
+          "p95": 15.160629999999996
+        }
+      },
+      "ppf+point": {
+        "total": 4,
+        "timed": 3,
+        "poses": 2,
+        "passed": 1,
+        "status": {
+          "converged": 2,
+          "iteration_limit": 1,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 26.639050673733305,
+          "max": 38.48714058114917
+        },
+        "rotation_deg": {
+          "median": 160.56837520334966,
+          "max": 179.51315459485107
+        },
+        "distance_mm": {
+          "median": 34.32411734751414,
+          "max": 63.7419620905644
+        },
+        "ms": {
+          "mean": 100.56920000000001,
+          "p95": 126.30722000000002
+        },
+        "registration_ms_per_instance": {
+          "mean": 83.08062500000001,
+          "p95": 133.4333
+        },
+        "registration_ms_by_frame": {
+          "2": 86.9058,
+          "253": 245.41580000000005,
+          "493": 0.0009
+        },
+        "mean_registration_ms_per_frame": 110.77416666666669
+      },
+      "ppf+pcl": {
+        "total": 4,
+        "timed": 3,
+        "poses": 3,
+        "passed": 1,
+        "status": {
+          "converged": 3,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 14.830891555979315,
+          "max": 38.439485014161825
+        },
+        "rotation_deg": {
+          "median": 141.59224145873083,
+          "max": 179.20276687306225
+        },
+        "distance_mm": {
+          "median": 29.047290729633602,
+          "max": 63.749741058321376
+        },
+        "ms": {
+          "mean": 164.88879999999997,
+          "p95": 184.36219
+        },
+        "registration_ms_per_instance": {
+          "mean": 131.320325,
+          "p95": 192.173105
+        },
+        "registration_ms_by_frame": {
+          "2": 152.79730000000004,
+          "253": 372.4831,
+          "493": 0.0009
+        },
+        "mean_registration_ms_per_frame": 175.09376666666665
+      },
+      "ppf+robust": {
+        "total": 4,
+        "timed": 3,
+        "poses": 1,
+        "passed": 1,
+        "status": {
+          "insufficient_overlap": 2,
+          "converged": 1,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": {
+          "median": 31.663171953876265,
+          "max": 31.663171953876265
+        },
+        "rotation_deg": {
+          "median": 66.22754274904234,
+          "max": 66.22754274904234
+        },
+        "distance_mm": {
+          "median": 7.470563296752041,
+          "max": 7.470563296752041
+        },
+        "ms": {
+          "mean": 70.73803333333333,
+          "p95": 98.95523
+        },
+        "registration_ms_per_instance": {
+          "mean": 60.70725,
+          "p95": 112.33167499999999
+        },
+        "registration_ms_by_frame": {
+          "2": 49.2122,
+          "253": 193.6159,
+          "493": 0.0009
+        },
+        "mean_registration_ms_per_frame": 80.943
+      },
+      "ppf+pcl_strict": {
+        "total": 4,
+        "timed": 3,
+        "poses": 0,
+        "passed": 0,
+        "status": {
+          "iteration_limit": 3,
+          "no_coarse_pose": 1
+        },
+        "translation_mm": null,
+        "rotation_deg": null,
+        "distance_mm": null,
+        "ms": {
+          "mean": 164.88879999999997,
+          "p95": 184.36219
+        },
+        "registration_ms_per_instance": {
+          "mean": 131.320325,
+          "p95": 192.173105
+        },
+        "registration_ms_by_frame": {
+          "2": 152.79730000000004,
+          "253": 372.4831,
+          "493": 0.0009
+        },
+        "mean_registration_ms_per_frame": 175.09376666666665
+      }
+    },
+    "clear": {
+      "fpfh": {
+        "total": 16,
+        "timed": 16,
+        "poses": 10,
+        "passed": 5,
+        "status": {
+          "no_consensus": 6,
+          "consensus": 10
+        },
+        "translation_mm": {
+          "median": 18.28419902150668,
+          "max": 44.518954004973565
+        },
+        "rotation_deg": {
+          "median": 134.7577736348777,
+          "max": 179.986157458082
+        },
+        "distance_mm": {
+          "median": 10.189899991047357,
+          "max": 48.334357796051115
+        },
+        "ms": {
+          "mean": 25.674825,
+          "p95": 55.270775
+        }
+      },
+      "fpfh+point": {
+        "total": 16,
+        "timed": 10,
+        "poses": 5,
+        "passed": 3,
+        "status": {
+          "no_coarse_pose": 6,
+          "iteration_limit": 5,
+          "converged": 5
+        },
+        "translation_mm": {
+          "median": 21.58182102315512,
+          "max": 46.38405909785144
+        },
+        "rotation_deg": {
+          "median": 172.48546494844277,
+          "max": 179.07506493311624
+        },
+        "distance_mm": {
+          "median": 9.664515400454942,
+          "max": 15.386514566526396
+        },
+        "ms": {
+          "mean": 187.5776,
+          "p95": 215.16645499999998
+        },
+        "registration_ms_per_instance": {
+          "mean": 142.910825,
+          "p95": 252.13312499999998
+        },
+        "registration_ms_by_frame": {
+          "2": 651.7343,
+          "253": 1139.6704,
+          "493": 495.16849999999994
+        },
+        "mean_registration_ms_per_frame": 762.1910666666666
+      },
+      "fpfh+pcl": {
+        "total": 16,
+        "timed": 10,
+        "poses": 10,
+        "passed": 4,
+        "status": {
+          "no_coarse_pose": 6,
+          "converged": 10
+        },
+        "translation_mm": {
+          "median": 22.628209056487613,
+          "max": 46.19523452190518
+        },
+        "rotation_deg": {
+          "median": 132.19504955863405,
+          "max": 179.64969602020108
+        },
+        "distance_mm": {
+          "median": 12.557371299112283,
+          "max": 49.85714987934395
+        },
+        "ms": {
+          "mean": 271.10502,
+          "p95": 327.052015
+        },
+        "registration_ms_per_instance": {
+          "mean": 195.11546249999998,
+          "p95": 367.77667499999995
+        },
+        "registration_ms_by_frame": {
+          "2": 902.9699000000002,
+          "253": 1611.6014,
+          "493": 607.2760999999999
+        },
+        "mean_registration_ms_per_frame": 1040.6158
+      },
+      "fpfh+robust": {
+        "total": 16,
+        "timed": 10,
+        "poses": 9,
+        "passed": 6,
+        "status": {
+          "no_coarse_pose": 6,
+          "iteration_limit": 1,
+          "converged": 9
+        },
+        "translation_mm": {
+          "median": 22.506883693684973,
+          "max": 40.77525708648889
+        },
+        "rotation_deg": {
+          "median": 175.5170951275812,
+          "max": 178.93578841895476
+        },
+        "distance_mm": {
+          "median": 8.67700148879898,
+          "max": 51.08398362946516
+        },
+        "ms": {
+          "mean": 91.74515999999998,
+          "p95": 137.45822999999993
+        },
+        "registration_ms_per_instance": {
+          "mean": 83.01554999999999,
+          "p95": 162.52047499999998
+        },
+        "registration_ms_by_frame": {
+          "2": 447.1411,
+          "253": 597.0006999999999,
+          "493": 284.10699999999997
+        },
+        "mean_registration_ms_per_frame": 442.74959999999993
+      },
+      "fpfh+pcl_strict": {
+        "total": 16,
+        "timed": 10,
+        "poses": 2,
+        "passed": 2,
+        "status": {
+          "no_coarse_pose": 6,
+          "iteration_limit": 8,
+          "converged": 2
+        },
+        "translation_mm": {
+          "median": 2.2567629933012223,
+          "max": 2.4633067848374033
+        },
+        "rotation_deg": {
+          "median": 89.87699936246494,
+          "max": 178.5624519891774
+        },
+        "distance_mm": {
+          "median": 1.944630901758225,
+          "max": 2.2729702217931016
+        },
+        "ms": {
+          "mean": 271.10502,
+          "p95": 327.052015
+        },
+        "registration_ms_per_instance": {
+          "mean": 195.11546249999998,
+          "p95": 367.77667499999995
+        },
+        "registration_ms_by_frame": {
+          "2": 902.9699000000002,
+          "253": 1611.6014,
+          "493": 607.2760999999999
+        },
+        "mean_registration_ms_per_frame": 1040.6158
+      },
+      "ppf": {
+        "total": 16,
+        "timed": 16,
+        "poses": 16,
+        "passed": 12,
+        "status": {
+          "consensus": 16
+        },
+        "translation_mm": {
+          "median": 5.880805557201073,
+          "max": 36.110122995775875
+        },
+        "rotation_deg": {
+          "median": 175.0646981006132,
+          "max": 179.83072653579953
+        },
+        "distance_mm": {
+          "median": 4.993983084138276,
+          "max": 63.4610524240137
+        },
+        "ms": {
+          "mean": 18.35451875,
+          "p95": 25.36575
+        }
+      },
+      "ppf+point": {
+        "total": 16,
+        "timed": 16,
+        "poses": 9,
+        "passed": 8,
+        "status": {
+          "iteration_limit": 7,
+          "converged": 9
+        },
+        "translation_mm": {
+          "median": 3.2931659911851856,
+          "max": 35.72938425255552
+        },
+        "rotation_deg": {
+          "median": 178.39844567778522,
+          "max": 179.51498207233814
+        },
+        "distance_mm": {
+          "median": 2.7467205999560966,
+          "max": 62.27449152706807
+        },
+        "ms": {
+          "mean": 145.86781875,
+          "p95": 215.011125
+        },
+        "registration_ms_per_instance": {
+          "mean": 164.2223375,
+          "p95": 237.407575
+        },
+        "registration_ms_by_frame": {
+          "2": 868.4833,
+          "253": 941.6478000000001,
+          "493": 817.4263
+        },
+        "mean_registration_ms_per_frame": 875.8524666666667
+      },
+      "ppf+pcl": {
+        "total": 16,
+        "timed": 16,
+        "poses": 16,
+        "passed": 11,
+        "status": {
+          "converged": 16
+        },
+        "translation_mm": {
+          "median": 6.428388677264909,
+          "max": 48.6973050701125
+        },
+        "rotation_deg": {
+          "median": 175.3405397164972,
+          "max": 179.5752236729022
+        },
+        "distance_mm": {
+          "median": 5.740324464988992,
+          "max": 62.270081120572826
+        },
+        "ms": {
+          "mean": 248.6295,
+          "p95": 312.9421
+        },
+        "registration_ms_per_instance": {
+          "mean": 266.98401875,
+          "p95": 335.295825
+        },
+        "registration_ms_by_frame": {
+          "2": 1511.2906999999998,
+          "253": 1521.7628,
+          "493": 1238.6908
+        },
+        "mean_registration_ms_per_frame": 1423.9147666666668
+      },
+      "ppf+robust": {
+        "total": 16,
+        "timed": 16,
+        "poses": 15,
+        "passed": 11,
+        "status": {
+          "iteration_limit": 1,
+          "converged": 15
+        },
+        "translation_mm": {
+          "median": 5.418105325825547,
+          "max": 48.18132551109477
+        },
+        "rotation_deg": {
+          "median": 177.35344846636195,
+          "max": 179.57598218082455
+        },
+        "distance_mm": {
+          "median": 5.1175336788622445,
+          "max": 63.241388515024646
+        },
+        "ms": {
+          "mean": 81.664475,
+          "p95": 135.81515
+        },
+        "registration_ms_per_instance": {
+          "mean": 100.01899375,
+          "p95": 154.29377499999998
+        },
+        "registration_ms_by_frame": {
+          "2": 639.6483,
+          "253": 436.4484,
+          "493": 524.2072000000001
+        },
+        "mean_registration_ms_per_frame": 533.4346333333334
+      },
+      "ppf+pcl_strict": {
+        "total": 16,
+        "timed": 16,
+        "poses": 4,
+        "passed": 3,
+        "status": {
+          "iteration_limit": 12,
+          "converged": 4
+        },
+        "translation_mm": {
+          "median": 1.8246093860111183,
+          "max": 18.245531211039616
+        },
+        "rotation_deg": {
+          "median": 90.76920748241865,
+          "max": 179.5752236729022
+        },
+        "distance_mm": {
+          "median": 1.7989847529082232,
+          "max": 62.270081120572826
+        },
+        "ms": {
+          "mean": 248.6295,
+          "p95": 312.9421
+        },
+        "registration_ms_per_instance": {
+          "mean": 266.98401875,
+          "p95": 335.295825
+        },
+        "registration_ms_by_frame": {
+          "2": 1511.2906999999998,
+          "253": 1521.7628,
+          "493": 1238.6908
+        },
+        "mean_registration_ms_per_frame": 1423.9147666666668
+      }
+    }
+  },
+  "controlled": {
+    "fpfh": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 27,
+      "status": {
+        "consensus": 27
+      },
+      "translation_mm": {
+        "median": 0.9413473983327634,
+        "max": 1.5311307808931558
+      },
+      "rotation_deg": {
+        "median": 2.1536472734765773,
+        "max": 4.070896628140118
+      },
+      "distance_mm": {
+        "median": 1.3353080294817297,
+        "max": 2.4029129134385583
+      },
+      "ms": {
+        "mean": 161.63590370370366,
+        "p95": 236.71985
+      }
+    },
+    "fpfh+point": {
+      "total": 27,
+      "timed": 27,
+      "poses": 17,
+      "passed": 9,
+      "status": {
+        "converged": 17,
+        "iteration_limit": 10
+      },
+      "translation_mm": {
+        "median": 0.15652965644694494,
+        "max": 25.989699977676434
+      },
+      "rotation_deg": {
+        "median": 0.22273916683305603,
+        "max": 32.88684572351936
+      },
+      "distance_mm": {
+        "median": 0.1398499774006918,
+        "max": 26.618823869588695
+      },
+      "ms": {
+        "mean": 207.3919888888889,
+        "p95": 352.76727999999997
+      },
+      "registration_ms_per_instance": {
+        "mean": 369.02789259259254,
+        "p95": 512.8915499999999
+      }
+    },
+    "fpfh+pcl": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 9,
+      "status": {
+        "converged": 27
+      },
+      "translation_mm": {
+        "median": 15.912176232694627,
+        "max": 26.117385957070887
+      },
+      "rotation_deg": {
+        "median": 22.01269925101876,
+        "max": 33.07066839467194
+      },
+      "distance_mm": {
+        "median": 16.819144137120343,
+        "max": 26.624151657420892
+      },
+      "ms": {
+        "mean": 179.21148148148148,
+        "p95": 228.73322
+      },
+      "registration_ms_per_instance": {
+        "mean": 340.8473851851852,
+        "p95": 386.60907
+      }
+    },
+    "fpfh+robust": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 27,
+      "status": {
+        "converged": 27
+      },
+      "translation_mm": {
+        "median": 0.03369870239287193,
+        "max": 0.1421360305315056
+      },
+      "rotation_deg": {
+        "median": 0.050442092651065085,
+        "max": 0.29435662481289343
+      },
+      "distance_mm": {
+        "median": 0.04452586436345751,
+        "max": 0.19970084234511445
+      },
+      "ms": {
+        "mean": 25.462192592592597,
+        "p95": 32.36841
+      },
+      "registration_ms_per_instance": {
+        "mean": 187.09809629629632,
+        "p95": 266.92778
+      }
+    },
+    "fpfh+pcl_strict": {
+      "total": 27,
+      "timed": 27,
+      "poses": 11,
+      "passed": 9,
+      "status": {
+        "converged": 11,
+        "iteration_limit": 16
+      },
+      "translation_mm": {
+        "median": 0.05220443377861249,
+        "max": 17.77059653298605
+      },
+      "rotation_deg": {
+        "median": 0.10024218791511796,
+        "max": 33.07066839467194
+      },
+      "distance_mm": {
+        "median": 0.06366142840052139,
+        "max": 21.057137954953063
+      },
+      "ms": {
+        "mean": 179.21148148148148,
+        "p95": 228.73322
+      },
+      "registration_ms_per_instance": {
+        "mean": 340.8473851851852,
+        "p95": 386.60907
+      }
+    },
+    "ppf": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 27,
+      "status": {
+        "consensus": 27
+      },
+      "translation_mm": {
+        "median": 1.0587127292440006,
+        "max": 2.7212584067177428
+      },
+      "rotation_deg": {
+        "median": 2.0365814526784747,
+        "max": 6.203977288993853
+      },
+      "distance_mm": {
+        "median": 1.3093094536750807,
+        "max": 3.2996923961979143
+      },
+      "ms": {
+        "mean": 27.320892592592593,
+        "p95": 32.443670000000004
+      }
+    },
+    "ppf+point": {
+      "total": 27,
+      "timed": 27,
+      "poses": 14,
+      "passed": 9,
+      "status": {
+        "converged": 14,
+        "iteration_limit": 13
+      },
+      "translation_mm": {
+        "median": 0.08555652862024546,
+        "max": 18.01643696356308
+      },
+      "rotation_deg": {
+        "median": 0.1472938499163432,
+        "max": 33.22274985784065
+      },
+      "distance_mm": {
+        "median": 0.09263049544948687,
+        "max": 21.155716481642393
+      },
+      "ms": {
+        "mean": 210.12734074074075,
+        "p95": 342.49975
+      },
+      "registration_ms_per_instance": {
+        "mean": 237.44823333333335,
+        "p95": 369.11215000000004
+      }
+    },
+    "ppf+pcl": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 9,
+      "status": {
+        "converged": 27
+      },
+      "translation_mm": {
+        "median": 15.102641238960066,
+        "max": 26.681883376389315
+      },
+      "rotation_deg": {
+        "median": 21.606388986156126,
+        "max": 43.4930203126345
+      },
+      "distance_mm": {
+        "median": 16.681055263272473,
+        "max": 28.80913454025267
+      },
+      "ms": {
+        "mean": 180.64202962962966,
+        "p95": 224.60781
+      },
+      "registration_ms_per_instance": {
+        "mean": 207.96292222222223,
+        "p95": 252.85958
+      }
+    },
+    "ppf+robust": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 27,
+      "status": {
+        "converged": 27
+      },
+      "translation_mm": {
+        "median": 0.03351611485439005,
+        "max": 0.14213603053161558
+      },
+      "rotation_deg": {
+        "median": 0.050442090656826956,
+        "max": 0.29610594748929847
+      },
+      "distance_mm": {
+        "median": 0.044525864406367396,
+        "max": 0.1997008423453109
+      },
+      "ms": {
+        "mean": 26.644988888888886,
+        "p95": 48.014929999999985
+      },
+      "registration_ms_per_instance": {
+        "mean": 53.96588148148148,
+        "p95": 75.65049999999998
+      }
+    },
+    "ppf+pcl_strict": {
+      "total": 27,
+      "timed": 27,
+      "poses": 11,
+      "passed": 9,
+      "status": {
+        "converged": 11,
+        "iteration_limit": 16
+      },
+      "translation_mm": {
+        "median": 0.04974127726600576,
+        "max": 18.026808342206813
+      },
+      "rotation_deg": {
+        "median": 0.09069723152800727,
+        "max": 33.156267628583095
+      },
+      "distance_mm": {
+        "median": 0.05697524029387945,
+        "max": 21.187607597902794
+      },
+      "ms": {
+        "mean": 180.64202962962966,
+        "p95": 224.60781
+      },
+      "registration_ms_per_instance": {
+        "mean": 207.96292222222223,
+        "p95": 252.85958
+      }
+    },
+    "from_perturbation": {
+      "point": {
+        "total": 27,
+        "timed": 27,
+        "poses": 16,
+        "passed": 9,
+        "status": {
+          "converged": 16,
+          "iteration_limit": 11
+        },
+        "translation_mm": {
+          "median": 0.13625876702274944,
+          "max": 26.342666009775453
+        },
+        "rotation_deg": {
+          "median": 0.13763776328139038,
+          "max": 33.16909043300675
+        },
+        "distance_mm": {
+          "median": 0.1286711712353898,
+          "max": 27.028939322783113
+        },
+        "ms": {
+          "mean": 204.84076296296297,
+          "p95": 331.78119
+        }
+      },
+      "pcl": {
+        "total": 27,
+        "timed": 27,
+        "poses": 27,
+        "passed": 9,
+        "status": {
+          "converged": 27
+        },
+        "translation_mm": {
+          "median": 16.420861072284733,
+          "max": 26.116927884489034
+        },
+        "rotation_deg": {
+          "median": 21.987292756405537,
+          "max": 33.65265269289505
+        },
+        "distance_mm": {
+          "median": 16.70475780587392,
+          "max": 26.94010141202015
+        },
+        "ms": {
+          "mean": 175.7184037037037,
+          "p95": 224.32929000000001
+        }
+      },
+      "robust": {
+        "total": 27,
+        "timed": 27,
+        "poses": 27,
+        "passed": 27,
+        "status": {
+          "converged": 27
+        },
+        "translation_mm": {
+          "median": 0.033749428773447436,
+          "max": 0.14213603053142276
+        },
+        "rotation_deg": {
+          "median": 0.04941212454906922,
+          "max": 0.2944265049022859
+        },
+        "distance_mm": {
+          "median": 0.043474052784956294,
+          "max": 0.19970084234494856
+        },
+        "ms": {
+          "mean": 25.944677777777777,
+          "p95": 32.94992
+        }
+      },
+      "pcl_strict": {
+        "total": 27,
+        "timed": 27,
+        "poses": 13,
+        "passed": 9,
+        "status": {
+          "converged": 13,
+          "iteration_limit": 14
+        },
+        "translation_mm": {
+          "median": 0.052738818970089155,
+          "max": 17.67455243400708
+        },
+        "rotation_deg": {
+          "median": 0.10025308522624582,
+          "max": 32.91706187924866
+        },
+        "distance_mm": {
+          "median": 0.06366074365666756,
+          "max": 20.99401692685123
+        },
+        "ms": {
+          "mean": 175.7184037037037,
+          "p95": 224.32929000000001
+        }
+      }
+    }
+  },
+  "conditions": [
+    {
+      "cut_percent": 0,
+      "noise_z_mm": 0.0,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9862430961171095,
+            "max": 0.9958117834903684
+          },
+          "rotation_deg": {
+            "median": 1.4238365927296082,
+            "max": 2.0087347855233806
+          },
+          "distance_mm": {
+            "median": 0.9249760783695836,
+            "max": 1.142525343994072
+          },
+          "ms": {
+            "mean": 225.63796666666667,
+            "p95": 232.38238
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.053998857023964016,
+            "max": 0.06109898053181842
+          },
+          "rotation_deg": {
+            "median": 0.04539431776269445,
+            "max": 0.15796544877897561
+          },
+          "distance_mm": {
+            "median": 0.055603902205160746,
+            "max": 0.06645280111856336
+          },
+          "ms": {
+            "mean": 59.391600000000004,
+            "p95": 64.81415
+          },
+          "registration_ms_per_instance": {
+            "mean": 285.02956666666665,
+            "p95": 297.19653
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04398890313772405,
+            "max": 0.053652989077145385
+          },
+          "rotation_deg": {
+            "median": 0.0763979796684134,
+            "max": 0.10024218791511796
+          },
+          "distance_mm": {
+            "median": 0.049498878031274444,
+            "max": 0.06366142840052139
+          },
+          "ms": {
+            "mean": 108.67643333333332,
+            "p95": 120.87664000000001
+          },
+          "registration_ms_per_instance": {
+            "mean": 334.3144,
+            "p95": 347.56446
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.0033024510596520677,
+            "max": 0.010472895089651546
+          },
+          "rotation_deg": {
+            "median": 0.020015524324262454,
+            "max": 0.022934523827644996
+          },
+          "distance_mm": {
+            "median": 0.009068200606187293,
+            "max": 0.0182166977595815
+          },
+          "ms": {
+            "mean": 21.17143333333333,
+            "p95": 24.66744
+          },
+          "registration_ms_per_instance": {
+            "mean": 246.8094,
+            "p95": 256.53781000000004
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04398890313772405,
+            "max": 0.053652989077145385
+          },
+          "rotation_deg": {
+            "median": 0.0763979796684134,
+            "max": 0.10024218791511796
+          },
+          "distance_mm": {
+            "median": 0.049498878031274444,
+            "max": 0.06366142840052139
+          },
+          "ms": {
+            "mean": 108.67643333333332,
+            "p95": 120.87664000000001
+          },
+          "registration_ms_per_instance": {
+            "mean": 334.3144,
+            "p95": 347.56446
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.7394082340371474,
+            "max": 1.0326271234260191
+          },
+          "rotation_deg": {
+            "median": 2.1576292286256185,
+            "max": 4.5700679915752165
+          },
+          "distance_mm": {
+            "median": 1.150027543719149,
+            "max": 2.035901192380853
+          },
+          "ms": {
+            "mean": 29.149266666666666,
+            "p95": 32.44341
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.06131764090935794,
+            "max": 0.06817860061528798
+          },
+          "rotation_deg": {
+            "median": 0.03716028815110561,
+            "max": 0.15817594275549074
+          },
+          "distance_mm": {
+            "median": 0.06445949720601386,
+            "max": 0.0668525597758553
+          },
+          "ms": {
+            "mean": 57.86973333333333,
+            "p95": 69.73001
+          },
+          "registration_ms_per_instance": {
+            "mean": 87.019,
+            "p95": 102.17342
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04402738861203242,
+            "max": 0.0536583917288364
+          },
+          "rotation_deg": {
+            "median": 0.07641126695409091,
+            "max": 0.10024628050462399
+          },
+          "distance_mm": {
+            "median": 0.04950531468962483,
+            "max": 0.06365389930385297
+          },
+          "ms": {
+            "mean": 108.0252,
+            "p95": 116.59808
+          },
+          "registration_ms_per_instance": {
+            "mean": 137.1744666666667,
+            "p95": 146.65117
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.003308203460278737,
+            "max": 0.010486966149217571
+          },
+          "rotation_deg": {
+            "median": 0.01996400141510867,
+            "max": 0.022704681498734558
+          },
+          "distance_mm": {
+            "median": 0.009035835315902244,
+            "max": 0.018136299787233738
+          },
+          "ms": {
+            "mean": 21.669466666666665,
+            "p95": 24.5733
+          },
+          "registration_ms_per_instance": {
+            "mean": 50.818733333333334,
+            "p95": 56.536410000000004
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04402738861203242,
+            "max": 0.0536583917288364
+          },
+          "rotation_deg": {
+            "median": 0.07641126695409091,
+            "max": 0.10024628050462399
+          },
+          "distance_mm": {
+            "median": 0.04950531468962483,
+            "max": 0.06365389930385297
+          },
+          "ms": {
+            "mean": 108.0252,
+            "p95": 116.59808
+          },
+          "registration_ms_per_instance": {
+            "mean": 137.1744666666667,
+            "p95": 146.65117
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.03628989136344014,
+              "max": 0.058551771437419464
+            },
+            "rotation_deg": {
+              "median": 0.05853136449622292,
+              "max": 0.08900289535241056
+            },
+            "distance_mm": {
+              "median": 0.04531377116924858,
+              "max": 0.0609307726641285
+            },
+            "ms": {
+              "mean": 63.16656666666666,
+              "p95": 74.33336
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.044001654313469696,
+              "max": 0.05386512423527105
+            },
+            "rotation_deg": {
+              "median": 0.0764127151114602,
+              "max": 0.10025308522624582
+            },
+            "distance_mm": {
+              "median": 0.049655782403872056,
+              "max": 0.06366074365666756
+            },
+            "ms": {
+              "mean": 109.75356666666669,
+              "p95": 125.81055
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.003309415898949067,
+              "max": 0.010944737407672194
+            },
+            "rotation_deg": {
+              "median": 0.019965506987317652,
+              "max": 0.022953989963225264
+            },
+            "distance_mm": {
+              "median": 0.0090362144796545,
+              "max": 0.018555685226070897
+            },
+            "ms": {
+              "mean": 22.92526666666667,
+              "p95": 24.9342
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.044001654313469696,
+              "max": 0.05386512423527105
+            },
+            "rotation_deg": {
+              "median": 0.0764127151114602,
+              "max": 0.10025308522624582
+            },
+            "distance_mm": {
+              "median": 0.049655782403872056,
+              "max": 0.06366074365666756
+            },
+            "ms": {
+              "mean": 109.75356666666669,
+              "p95": 125.81055
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 0,
+      "noise_z_mm": 0.35,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.4162859697011453,
+            "max": 1.1369245891087993
+          },
+          "rotation_deg": {
+            "median": 2.4783070527091784,
+            "max": 3.0178808308975644
+          },
+          "distance_mm": {
+            "median": 1.3520824398199045,
+            "max": 1.6839644356012744
+          },
+          "ms": {
+            "mean": 230.90536666666665,
+            "p95": 248.017
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03316259775197807,
+            "max": 0.08767300029571551
+          },
+          "rotation_deg": {
+            "median": 0.10822591237294071,
+            "max": 0.11386551876007389
+          },
+          "distance_mm": {
+            "median": 0.04757789697041551,
+            "max": 0.09141869183132799
+          },
+          "ms": {
+            "mean": 60.40053333333333,
+            "p95": 64.24735
+          },
+          "registration_ms_per_instance": {
+            "mean": 291.3059,
+            "p95": 312.26435
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03147469350104262,
+            "max": 0.05220443377861249
+          },
+          "rotation_deg": {
+            "median": 0.04118166666973924,
+            "max": 0.08595391274746636
+          },
+          "distance_mm": {
+            "median": 0.05336220864051744,
+            "max": 0.05589483115666033
+          },
+          "ms": {
+            "mean": 109.29473333333333,
+            "p95": 115.38324
+          },
+          "registration_ms_per_instance": {
+            "mean": 340.20009999999996,
+            "p95": 348.20782
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.00952773530897533,
+            "max": 0.012789253198590214
+          },
+          "rotation_deg": {
+            "median": 0.025673107319283555,
+            "max": 0.050442092651065085
+          },
+          "distance_mm": {
+            "median": 0.014810268337811261,
+            "max": 0.022395891009991568
+          },
+          "ms": {
+            "mean": 23.189466666666664,
+            "p95": 25.37812
+          },
+          "registration_ms_per_instance": {
+            "mean": 254.09483333333333,
+            "p95": 273.39512
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03147469350104262,
+            "max": 0.05220443377861249
+          },
+          "rotation_deg": {
+            "median": 0.04118166666973924,
+            "max": 0.08595391274746636
+          },
+          "distance_mm": {
+            "median": 0.05336220864051744,
+            "max": 0.05589483115666033
+          },
+          "ms": {
+            "mean": 109.29473333333333,
+            "p95": 115.38324
+          },
+          "registration_ms_per_instance": {
+            "mean": 340.20009999999996,
+            "p95": 348.20782
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.9241854361168698,
+            "max": 2.2985989703316325
+          },
+          "rotation_deg": {
+            "median": 1.2702250995800801,
+            "max": 2.152665926457709
+          },
+          "distance_mm": {
+            "median": 2.026760877691265,
+            "max": 2.216850028826412
+          },
+          "ms": {
+            "mean": 29.884833333333333,
+            "p95": 32.62659
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03857578795437235,
+            "max": 0.10293445662520292
+          },
+          "rotation_deg": {
+            "median": 0.13641175707719566,
+            "max": 0.16654046337277034
+          },
+          "distance_mm": {
+            "median": 0.07306084136708388,
+            "max": 0.11220014953188985
+          },
+          "ms": {
+            "mean": 56.993966666666665,
+            "p95": 64.92969000000001
+          },
+          "registration_ms_per_instance": {
+            "mean": 86.8788,
+            "p95": 92.14286000000001
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03147480674998117,
+            "max": 0.05256512745421655
+          },
+          "rotation_deg": {
+            "median": 0.04736602723131815,
+            "max": 0.08595370414754636
+          },
+          "distance_mm": {
+            "median": 0.0533596796236956,
+            "max": 0.05567255480322308
+          },
+          "ms": {
+            "mean": 108.34083333333332,
+            "p95": 134.35558
+          },
+          "registration_ms_per_instance": {
+            "mean": 138.22566666666668,
+            "p95": 164.44625
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.010630144657601792,
+            "max": 0.012789252144638366
+          },
+          "rotation_deg": {
+            "median": 0.024326542126442873,
+            "max": 0.050442090656826956
+          },
+          "distance_mm": {
+            "median": 0.014164380957462053,
+            "max": 0.022395890698600866
+          },
+          "ms": {
+            "mean": 22.684966666666668,
+            "p95": 24.0199
+          },
+          "registration_ms_per_instance": {
+            "mean": 52.569799999999994,
+            "p95": 54.23665
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03147480674998117,
+            "max": 0.05256512745421655
+          },
+          "rotation_deg": {
+            "median": 0.04736602723131815,
+            "max": 0.08595370414754636
+          },
+          "distance_mm": {
+            "median": 0.0533596796236956,
+            "max": 0.05567255480322308
+          },
+          "ms": {
+            "mean": 108.34083333333332,
+            "p95": 134.35558
+          },
+          "registration_ms_per_instance": {
+            "mean": 138.22566666666668,
+            "p95": 164.44625
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.028989625857899715,
+              "max": 0.10515571519438013
+            },
+            "rotation_deg": {
+              "median": 0.11070598786767373,
+              "max": 0.15417805488091807
+            },
+            "distance_mm": {
+              "median": 0.06764907564485945,
+              "max": 0.10556148139802271
+            },
+            "ms": {
+              "mean": 59.7232,
+              "p95": 65.97355
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.030980324044272377,
+              "max": 0.052738818970089155
+            },
+            "rotation_deg": {
+              "median": 0.04747305280596428,
+              "max": 0.08521774201971483
+            },
+            "distance_mm": {
+              "median": 0.05283208469962188,
+              "max": 0.05584340737022305
+            },
+            "ms": {
+              "mean": 98.01653333333333,
+              "p95": 122.59070999999999
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.009387636743045614,
+              "max": 0.012938734498572971
+            },
+            "rotation_deg": {
+              "median": 0.02404400136198763,
+              "max": 0.05094445033403154
+            },
+            "distance_mm": {
+              "median": 0.013873632414775934,
+              "max": 0.02260981898397468
+            },
+            "ms": {
+              "mean": 22.619500000000002,
+              "p95": 24.62194
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.030980324044272377,
+              "max": 0.052738818970089155
+            },
+            "rotation_deg": {
+              "median": 0.04747305280596428,
+              "max": 0.08521774201971483
+            },
+            "distance_mm": {
+              "median": 0.05283208469962188,
+              "max": 0.05584340737022305
+            },
+            "ms": {
+              "mean": 98.01653333333333,
+              "p95": 122.59070999999999
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 0,
+      "noise_z_mm": 0.8,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9711846984430305,
+            "max": 0.9991331201479842
+          },
+          "rotation_deg": {
+            "median": 1.7510247745266954,
+            "max": 2.9001698635384567
+          },
+          "distance_mm": {
+            "median": 1.2368217170911153,
+            "max": 1.8802003752124037
+          },
+          "ms": {
+            "mean": 227.30853333333334,
+            "p95": 236.63391000000001
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.07562573017773572,
+            "max": 0.15652965644694494
+          },
+          "rotation_deg": {
+            "median": 0.12580908828589613,
+            "max": 0.22273916683305603
+          },
+          "distance_mm": {
+            "median": 0.0927044649983758,
+            "max": 0.1398499774006918
+          },
+          "ms": {
+            "mean": 62.59106666666667,
+            "p95": 67.26538
+          },
+          "registration_ms_per_instance": {
+            "mean": 289.8996,
+            "p95": 294.24649000000005
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.061831991882873444,
+            "max": 0.07263245467708518
+          },
+          "rotation_deg": {
+            "median": 0.13229070197369736,
+            "max": 0.16132370303194551
+          },
+          "distance_mm": {
+            "median": 0.07902611607594508,
+            "max": 0.08670593014833904
+          },
+          "ms": {
+            "mean": 119.30426666666666,
+            "p95": 144.14637000000002
+          },
+          "registration_ms_per_instance": {
+            "mean": 346.61280000000005,
+            "p95": 367.57223000000005
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.022210457488689564,
+            "max": 0.028378990671756612
+          },
+          "rotation_deg": {
+            "median": 0.0458653798234489,
+            "max": 0.04963242596244162
+          },
+          "distance_mm": {
+            "median": 0.031892612930493044,
+            "max": 0.034459219874716784
+          },
+          "ms": {
+            "mean": 27.595266666666664,
+            "p95": 31.72517
+          },
+          "registration_ms_per_instance": {
+            "mean": 254.90379999999996,
+            "p95": 268.34911
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.061831991882873444,
+            "max": 0.07263245467708518
+          },
+          "rotation_deg": {
+            "median": 0.13229070197369736,
+            "max": 0.16132370303194551
+          },
+          "distance_mm": {
+            "median": 0.07902611607594508,
+            "max": 0.08670593014833904
+          },
+          "ms": {
+            "mean": 119.30426666666666,
+            "p95": 144.14637000000002
+          },
+          "registration_ms_per_instance": {
+            "mean": 346.61280000000005,
+            "p95": 367.57223000000005
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.6412139227291136,
+            "max": 2.7212584067177428
+          },
+          "rotation_deg": {
+            "median": 2.952451345435318,
+            "max": 6.203977288993853
+          },
+          "distance_mm": {
+            "median": 1.6994510731303247,
+            "max": 3.2996923961979143
+          },
+          "ms": {
+            "mean": 30.110833333333332,
+            "p95": 31.53777
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.06158127047494362,
+            "max": 0.12046664460566199
+          },
+          "rotation_deg": {
+            "median": 0.10451361420364147,
+            "max": 0.10556526626037656
+          },
+          "distance_mm": {
+            "median": 0.07228423209297317,
+            "max": 0.11436883509011861
+          },
+          "ms": {
+            "mean": 76.10383333333334,
+            "p95": 80.76350000000001
+          },
+          "registration_ms_per_instance": {
+            "mean": 106.21466666666667,
+            "p95": 110.62663
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04974127726600576,
+            "max": 0.07382072559839682
+          },
+          "rotation_deg": {
+            "median": 0.1036306815716748,
+            "max": 0.13571592586152445
+          },
+          "distance_mm": {
+            "median": 0.06107055609188014,
+            "max": 0.0876503770227239
+          },
+          "ms": {
+            "mean": 131.1593333333333,
+            "p95": 151.64215
+          },
+          "registration_ms_per_instance": {
+            "mean": 161.27016666666665,
+            "p95": 183.10769999999997
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.028886895448469826,
+            "max": 0.030254353839838547
+          },
+          "rotation_deg": {
+            "median": 0.04027742829230077,
+            "max": 0.0504288980721981
+          },
+          "distance_mm": {
+            "median": 0.032337205238186034,
+            "max": 0.03638129069718075
+          },
+          "ms": {
+            "mean": 26.3961,
+            "p95": 30.77556
+          },
+          "registration_ms_per_instance": {
+            "mean": 56.506933333333336,
+            "p95": 59.988710000000005
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.04974127726600576,
+            "max": 0.07382072559839682
+          },
+          "rotation_deg": {
+            "median": 0.1036306815716748,
+            "max": 0.13571592586152445
+          },
+          "distance_mm": {
+            "median": 0.06107055609188014,
+            "max": 0.0876503770227239
+          },
+          "ms": {
+            "mean": 131.1593333333333,
+            "p95": 151.64215
+          },
+          "registration_ms_per_instance": {
+            "mean": 161.27016666666665,
+            "p95": 183.10769999999997
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.061581270474929124,
+              "max": 0.16736181885111875
+            },
+            "rotation_deg": {
+              "median": 0.10181115879365256,
+              "max": 0.1210974716818627
+            },
+            "distance_mm": {
+              "median": 0.06621156522397846,
+              "max": 0.15178086107275685
+            },
+            "ms": {
+              "mean": 74.35606666666666,
+              "p95": 87.95936999999999
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.04947388555227962,
+              "max": 0.07273271217746022
+            },
+            "rotation_deg": {
+              "median": 0.13215444211738409,
+              "max": 0.133071300774197
+            },
+            "distance_mm": {
+              "median": 0.0708694202566955,
+              "max": 0.08681791761553789
+            },
+            "ms": {
+              "mean": 130.2694,
+              "p95": 145.47738
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.022633632619818902,
+              "max": 0.030657609432671085
+            },
+            "rotation_deg": {
+              "median": 0.0400571015978676,
+              "max": 0.0454017568995445
+            },
+            "distance_mm": {
+              "median": 0.03198847481134822,
+              "max": 0.03265226184663292
+            },
+            "ms": {
+              "mean": 27.945833333333336,
+              "p95": 31.64038
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.04947388555227962,
+              "max": 0.07273271217746022
+            },
+            "rotation_deg": {
+              "median": 0.13215444211738409,
+              "max": 0.133071300774197
+            },
+            "distance_mm": {
+              "median": 0.0708694202566955,
+              "max": 0.08681791761553789
+            },
+            "ms": {
+              "mean": 130.2694,
+              "p95": 145.47738
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 35,
+      "noise_z_mm": 0.0,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.7533317440526281,
+            "max": 1.1798094893806672
+          },
+          "rotation_deg": {
+            "median": 2.984564251097022,
+            "max": 3.6736407428112954
+          },
+          "distance_mm": {
+            "median": 1.3353080294817297,
+            "max": 2.22778649759873
+          },
+          "ms": {
+            "mean": 163.1809,
+            "p95": 167.33243000000002
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 16.85701647974816,
+            "max": 17.702264041524927
+          },
+          "rotation_deg": {
+            "median": 28.773001176645288,
+            "max": 32.88684572351936
+          },
+          "distance_mm": {
+            "median": 19.387033146493444,
+            "max": 21.021479513968597
+          },
+          "ms": {
+            "mean": 267.6203,
+            "p95": 349.62419
+          },
+          "registration_ms_per_instance": {
+            "mean": 430.80120000000005,
+            "p95": 511.49708999999996
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 15.912176232694627,
+            "max": 17.74666059723811
+          },
+          "rotation_deg": {
+            "median": 24.40917692197353,
+            "max": 32.866130412208726
+          },
+          "distance_mm": {
+            "median": 17.61630874700716,
+            "max": 21.03193947418623
+          },
+          "ms": {
+            "mean": 219.82780000000002,
+            "p95": 226.23173000000003
+          },
+          "registration_ms_per_instance": {
+            "mean": 383.00870000000003,
+            "p95": 388.946
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.029353382476895826,
+            "max": 0.03369870239287193
+          },
+          "rotation_deg": {
+            "median": 0.039583450597249534,
+            "max": 0.06885072535415974
+          },
+          "distance_mm": {
+            "median": 0.038156694422905896,
+            "max": 0.043835374419614145
+          },
+          "ms": {
+            "mean": 24.552166666666665,
+            "p95": 27.00233
+          },
+          "registration_ms_per_instance": {
+            "mean": 187.73306666666667,
+            "p95": 194.33476000000002
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 219.82780000000002,
+            "p95": 226.23173000000003
+          },
+          "registration_ms_per_instance": {
+            "mean": 383.00870000000003,
+            "p95": 388.946
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.6892689502350182,
+            "max": 1.8324424372678452
+          },
+          "rotation_deg": {
+            "median": 2.665690483140981,
+            "max": 5.8481510584280185
+          },
+          "distance_mm": {
+            "median": 1.698699589133048,
+            "max": 2.67243216645859
+          },
+          "ms": {
+            "mean": 28.541866666666664,
+            "p95": 29.565749999999998
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 16.423651293113323,
+            "max": 17.655774899717716
+          },
+          "rotation_deg": {
+            "median": 28.45240304114644,
+            "max": 33.22274985784065
+          },
+          "distance_mm": {
+            "median": 19.021050138261888,
+            "max": 21.082183481977218
+          },
+          "ms": {
+            "mean": 271.6849,
+            "p95": 353.8823
+          },
+          "registration_ms_per_instance": {
+            "mean": 300.22676666666666,
+            "p95": 381.91411999999997
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 15.102641238960066,
+            "max": 17.7754948888141
+          },
+          "rotation_deg": {
+            "median": 23.57330801575828,
+            "max": 33.16622371733401
+          },
+          "distance_mm": {
+            "median": 16.86908627095032,
+            "max": 21.126268159001476
+          },
+          "ms": {
+            "mean": 215.5857,
+            "p95": 223.96332999999998
+          },
+          "registration_ms_per_instance": {
+            "mean": 244.12756666666667,
+            "p95": 253.5076
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.028711915837501253,
+            "max": 0.03351611485439005
+          },
+          "rotation_deg": {
+            "median": 0.039761195097943756,
+            "max": 0.06911123862237727
+          },
+          "distance_mm": {
+            "median": 0.03815793741653826,
+            "max": 0.04335369843914465
+          },
+          "ms": {
+            "mean": 22.222066666666667,
+            "p95": 23.66866
+          },
+          "registration_ms_per_instance": {
+            "mean": 50.763933333333334,
+            "p95": 51.89001
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 215.5857,
+            "p95": 223.96332999999998
+          },
+          "registration_ms_per_instance": {
+            "mean": 244.12756666666667,
+            "p95": 253.5076
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 2,
+            "passed": 0,
+            "status": {
+              "converged": 2,
+              "iteration_limit": 1
+            },
+            "translation_mm": {
+              "median": 16.813901388149695,
+              "max": 17.58040872305943
+            },
+            "rotation_deg": {
+              "median": 28.784202308050187,
+              "max": 32.9006918832309
+            },
+            "distance_mm": {
+              "median": 19.366186455927185,
+              "max": 20.950370998079674
+            },
+            "ms": {
+              "mean": 247.47019999999998,
+              "p95": 322.50822
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 16.090278915023898,
+              "max": 17.67455243400708
+            },
+            "rotation_deg": {
+              "median": 24.706168875376033,
+              "max": 32.91706187924866
+            },
+            "distance_mm": {
+              "median": 17.813240013138767,
+              "max": 20.99401692685123
+            },
+            "ms": {
+              "mean": 192.13406666666666,
+              "p95": 210.18
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.028719318718541855,
+              "max": 0.033749428773447436
+            },
+            "rotation_deg": {
+              "median": 0.03925901929026799,
+              "max": 0.06935074709667872
+            },
+            "distance_mm": {
+              "median": 0.03818136189062666,
+              "max": 0.043474052784956294
+            },
+            "ms": {
+              "mean": 24.5471,
+              "p95": 26.00721
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 2,
+            "passed": 0,
+            "status": {
+              "converged": 2,
+              "iteration_limit": 1
+            },
+            "translation_mm": {
+              "median": 16.88241567451549,
+              "max": 17.67455243400708
+            },
+            "rotation_deg": {
+              "median": 28.811615377312343,
+              "max": 32.91706187924866
+            },
+            "distance_mm": {
+              "median": 19.403628469995,
+              "max": 20.99401692685123
+            },
+            "ms": {
+              "mean": 192.13406666666666,
+              "p95": 210.18
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 35,
+      "noise_z_mm": 0.35,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9413473983327634,
+            "max": 0.9993307411369262
+          },
+          "rotation_deg": {
+            "median": 2.0960468595397095,
+            "max": 2.908180437682485
+          },
+          "distance_mm": {
+            "median": 1.384744202309336,
+            "max": 1.4354292412784575
+          },
+          "ms": {
+            "mean": 157.65470000000002,
+            "p95": 168.21723
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 16.784257320656145,
+            "max": 17.643737430025045
+          },
+          "rotation_deg": {
+            "median": 28.49987049337057,
+            "max": 32.83937368676601
+          },
+          "distance_mm": {
+            "median": 19.228365831938365,
+            "max": 20.932744748881735
+          },
+          "ms": {
+            "mean": 251.9704,
+            "p95": 327.62667
+          },
+          "registration_ms_per_instance": {
+            "mean": 409.62510000000003,
+            "p95": 495.41038999999995
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 15.786491119113029,
+            "max": 17.77059653298605
+          },
+          "rotation_deg": {
+            "median": 23.993521443908254,
+            "max": 33.07066839467194
+          },
+          "distance_mm": {
+            "median": 17.388654003407076,
+            "max": 21.057137954953063
+          },
+          "ms": {
+            "mean": 203.60966666666664,
+            "p95": 216.9417
+          },
+          "registration_ms_per_instance": {
+            "mean": 361.2643666666667,
+            "p95": 383.57982000000004
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.025283161495357146,
+            "max": 0.03716259388913806
+          },
+          "rotation_deg": {
+            "median": 0.05681589638597097,
+            "max": 0.10041199296054984
+          },
+          "distance_mm": {
+            "median": 0.04452586436345751,
+            "max": 0.0560640360835218
+          },
+          "ms": {
+            "mean": 27.907966666666663,
+            "p95": 30.339239999999997
+          },
+          "registration_ms_per_instance": {
+            "mean": 185.56266666666667,
+            "p95": 197.05358999999999
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 1,
+          "passed": 0,
+          "status": {
+            "converged": 1,
+            "iteration_limit": 2
+          },
+          "translation_mm": {
+            "median": 17.77059653298605,
+            "max": 17.77059653298605
+          },
+          "rotation_deg": {
+            "median": 33.07066839467194,
+            "max": 33.07066839467194
+          },
+          "distance_mm": {
+            "median": 21.057137954953063,
+            "max": 21.057137954953063
+          },
+          "ms": {
+            "mean": 203.60966666666664,
+            "p95": 216.9417
+          },
+          "registration_ms_per_instance": {
+            "mean": 361.2643666666667,
+            "p95": 383.57982000000004
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.6570131618586846,
+            "max": 1.2382604899018081
+          },
+          "rotation_deg": {
+            "median": 1.9442885802851095,
+            "max": 2.8233570048043597
+          },
+          "distance_mm": {
+            "median": 1.187937517369285,
+            "max": 1.2646083592019202
+          },
+          "ms": {
+            "mean": 27.670833333333334,
+            "p95": 29.52627
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 16.785493661991715,
+            "max": 17.554665446720332
+          },
+          "rotation_deg": {
+            "median": 28.371707774788177,
+            "max": 32.36687053555094
+          },
+          "distance_mm": {
+            "median": 19.186329714376907,
+            "max": 20.739046562760432
+          },
+          "ms": {
+            "mean": 239.7885,
+            "p95": 321.74072
+          },
+          "registration_ms_per_instance": {
+            "mean": 267.4593333333333,
+            "p95": 350.01956
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 15.786439735616629,
+            "max": 17.58500921767322
+          },
+          "rotation_deg": {
+            "median": 23.99365187277738,
+            "max": 32.52809396446679
+          },
+          "distance_mm": {
+            "median": 17.388607298866376,
+            "max": 20.811801411915795
+          },
+          "ms": {
+            "mean": 194.64373333333333,
+            "p95": 216.13451
+          },
+          "registration_ms_per_instance": {
+            "mean": 222.31456666666665,
+            "p95": 241.24727
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.02528316147870459,
+            "max": 0.037162594007515384
+          },
+          "rotation_deg": {
+            "median": 0.05607878146979898,
+            "max": 0.10041199284503842
+          },
+          "distance_mm": {
+            "median": 0.044525864406367396,
+            "max": 0.056064036023963204
+          },
+          "ms": {
+            "mean": 26.898933333333332,
+            "p95": 28.712349999999997
+          },
+          "registration_ms_per_instance": {
+            "mean": 54.56976666666666,
+            "p95": 57.96942
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 1,
+          "passed": 0,
+          "status": {
+            "converged": 1,
+            "iteration_limit": 2
+          },
+          "translation_mm": {
+            "median": 17.58500921767322,
+            "max": 17.58500921767322
+          },
+          "rotation_deg": {
+            "median": 32.52809396446679,
+            "max": 32.52809396446679
+          },
+          "distance_mm": {
+            "median": 20.811801411915795,
+            "max": 20.811801411915795
+          },
+          "ms": {
+            "mean": 194.64373333333333,
+            "p95": 216.13451
+          },
+          "registration_ms_per_instance": {
+            "mean": 222.31456666666665,
+            "p95": 241.24727
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 2,
+            "passed": 0,
+            "status": {
+              "converged": 2,
+              "iteration_limit": 1
+            },
+            "translation_mm": {
+              "median": 16.948490533944828,
+              "max": 17.554665446720406
+            },
+            "rotation_deg": {
+              "median": 28.681512540977952,
+              "max": 32.3668705355509
+            },
+            "distance_mm": {
+              "median": 19.376442955559916,
+              "max": 20.739046562760404
+            },
+            "ms": {
+              "mean": 229.91916666666665,
+              "p95": 317.58147999999994
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 16.420861072284733,
+              "max": 17.577368240807463
+            },
+            "rotation_deg": {
+              "median": 25.103974899825094,
+              "max": 32.465886404762735
+            },
+            "distance_mm": {
+              "median": 18.090625015844477,
+              "max": 20.783353837604142
+            },
+            "ms": {
+              "mean": 182.67726666666667,
+              "p95": 212.35249
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.025283161473681526,
+              "max": 0.035398272875272155
+            },
+            "rotation_deg": {
+              "median": 0.05607878169251587,
+              "max": 0.10041199281306994
+            },
+            "distance_mm": {
+              "median": 0.04202870189385384,
+              "max": 0.05606403600731105
+            },
+            "ms": {
+              "mean": 27.409533333333332,
+              "p95": 30.898480000000003
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 2,
+            "passed": 0,
+            "status": {
+              "converged": 2,
+              "iteration_limit": 1
+            },
+            "translation_mm": {
+              "median": 16.999114656546098,
+              "max": 17.577368240807463
+            },
+            "rotation_deg": {
+              "median": 28.784930652293916,
+              "max": 32.465886404762735
+            },
+            "distance_mm": {
+              "median": 19.43698942672431,
+              "max": 20.783353837604142
+            },
+            "ms": {
+              "mean": 182.67726666666667,
+              "p95": 212.35249
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 35,
+      "noise_z_mm": 0.8,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9282241572802619,
+            "max": 1.3182175818567334
+          },
+          "rotation_deg": {
+            "median": 2.428922105122666,
+            "max": 2.9784095321442083
+          },
+          "distance_mm": {
+            "median": 1.272262170859609,
+            "max": 1.9874471703863632
+          },
+          "ms": {
+            "mean": 156.1453,
+            "p95": 157.42168999999998
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 17.29635699113777,
+            "max": 18.113465702635718
+          },
+          "rotation_deg": {
+            "median": 27.98616480908126,
+            "max": 31.528402749403988
+          },
+          "distance_mm": {
+            "median": 19.350537438583274,
+            "max": 20.7716031049734
+          },
+          "ms": {
+            "mean": 286.66726666666665,
+            "p95": 356.66245
+          },
+          "registration_ms_per_instance": {
+            "mean": 442.81256666666667,
+            "p95": 512.7904599999999
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 16.569721538736115,
+            "max": 18.135356031591765
+          },
+          "rotation_deg": {
+            "median": 24.456427507078608,
+            "max": 31.551630932219048
+          },
+          "distance_mm": {
+            "median": 17.941516095119255,
+            "max": 20.792326621389314
+          },
+          "ms": {
+            "mean": 205.24783333333332,
+            "p95": 228.91946
+          },
+          "registration_ms_per_instance": {
+            "mean": 361.3931333333333,
+            "p95": 385.04747
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.08156698244675267,
+            "max": 0.0852527166562151
+          },
+          "rotation_deg": {
+            "median": 0.15690509464254387,
+            "max": 0.29435662481289343
+          },
+          "distance_mm": {
+            "median": 0.09686068120609884,
+            "max": 0.16979667360806594
+          },
+          "ms": {
+            "mean": 31.998433333333335,
+            "p95": 34.06238
+          },
+          "registration_ms_per_instance": {
+            "mean": 188.14373333333333,
+            "p95": 191.48407
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 1,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 2,
+            "converged": 1
+          },
+          "translation_mm": {
+            "median": 16.569721538736115,
+            "max": 16.569721538736115
+          },
+          "rotation_deg": {
+            "median": 24.456427507078608,
+            "max": 24.456427507078608
+          },
+          "distance_mm": {
+            "median": 17.941516095119255,
+            "max": 17.941516095119255
+          },
+          "ms": {
+            "mean": 205.24783333333332,
+            "p95": 228.91946
+          },
+          "registration_ms_per_instance": {
+            "mean": 361.3931333333333,
+            "p95": 385.04747
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.7559946888317198,
+            "max": 1.0587127292440006
+          },
+          "rotation_deg": {
+            "median": 2.106709816803497,
+            "max": 2.9613449513678214
+          },
+          "distance_mm": {
+            "median": 1.0715460700716348,
+            "max": 1.9139670155582815
+          },
+          "ms": {
+            "mean": 26.895333333333337,
+            "p95": 29.64072
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 1,
+          "passed": 0,
+          "status": {
+            "converged": 1,
+            "iteration_limit": 2
+          },
+          "translation_mm": {
+            "median": 18.01643696356308,
+            "max": 18.01643696356308
+          },
+          "rotation_deg": {
+            "median": 33.06491770979418,
+            "max": 33.06491770979418
+          },
+          "distance_mm": {
+            "median": 21.155716481642393,
+            "max": 21.155716481642393
+          },
+          "ms": {
+            "mean": 310.1512333333333,
+            "p95": 345.14998
+          },
+          "registration_ms_per_instance": {
+            "mean": 337.0465666666667,
+            "p95": 370.79392000000007
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 14.338571715411302,
+            "max": 18.026808342206813
+          },
+          "rotation_deg": {
+            "median": 21.69589850623141,
+            "max": 33.156267628583095
+          },
+          "distance_mm": {
+            "median": 15.586010593016086,
+            "max": 21.187607597902794
+          },
+          "ms": {
+            "mean": 212.49619999999996,
+            "p95": 221.17217
+          },
+          "registration_ms_per_instance": {
+            "mean": 239.39153333333334,
+            "p95": 247.33544999999998
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.08392876976074047,
+            "max": 0.08544392398741514
+          },
+          "rotation_deg": {
+            "median": 0.15587598856202847,
+            "max": 0.29610594748929847
+          },
+          "distance_mm": {
+            "median": 0.09883420049333509,
+            "max": 0.17067423506927937
+          },
+          "ms": {
+            "mean": 46.9385,
+            "p95": 57.12029
+          },
+          "registration_ms_per_instance": {
+            "mean": 73.83383333333333,
+            "p95": 84.70987
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 1,
+          "passed": 0,
+          "status": {
+            "converged": 1,
+            "iteration_limit": 2
+          },
+          "translation_mm": {
+            "median": 18.026808342206813,
+            "max": 18.026808342206813
+          },
+          "rotation_deg": {
+            "median": 33.156267628583095,
+            "max": 33.156267628583095
+          },
+          "distance_mm": {
+            "median": 21.187607597902794,
+            "max": 21.187607597902794
+          },
+          "ms": {
+            "mean": 212.49619999999996,
+            "p95": 221.17217
+          },
+          "registration_ms_per_instance": {
+            "mean": 239.39153333333334,
+            "p95": 247.33544999999998
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 2,
+            "passed": 0,
+            "status": {
+              "converged": 2,
+              "iteration_limit": 1
+            },
+            "translation_mm": {
+              "median": 16.965640921582384,
+              "max": 18.057281922070878
+            },
+            "rotation_deg": {
+              "median": 28.931470466262184,
+              "max": 33.16909043300675
+            },
+            "distance_mm": {
+              "median": 19.004182210244853,
+              "max": 21.230406086277632
+            },
+            "ms": {
+              "mean": 302.9927666666667,
+              "p95": 332.22157000000004
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 17.277862049918703,
+              "max": 18.094177520723015
+            },
+            "rotation_deg": {
+              "median": 25.442719215001905,
+              "max": 33.190313998203386
+            },
+            "distance_mm": {
+              "median": 18.655306681339564,
+              "max": 21.25557756037194
+            },
+            "ms": {
+              "mean": 217.4804,
+              "p95": 230.66923000000003
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.08256816118381671,
+              "max": 0.08592384511279334
+            },
+            "rotation_deg": {
+              "median": 0.15716602887634337,
+              "max": 0.2944265049022859
+            },
+            "distance_mm": {
+              "median": 0.09765758430817509,
+              "max": 0.17005274245356028
+            },
+            "ms": {
+              "mean": 33.15880000000001,
+              "p95": 34.5914
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 217.4804,
+              "p95": 230.66923000000003
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 60,
+      "noise_z_mm": 0.0,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.2359685908124718,
+            "max": 1.5311307808931558
+          },
+          "rotation_deg": {
+            "median": 2.967882374416752,
+            "max": 3.1931846691589705
+          },
+          "distance_mm": {
+            "median": 2.0690234678203363,
+            "max": 2.298494093114635
+          },
+          "ms": {
+            "mean": 97.9129,
+            "p95": 101.42716
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 2,
+          "passed": 0,
+          "status": {
+            "converged": 2,
+            "iteration_limit": 1
+          },
+          "translation_mm": {
+            "median": 21.40131475630837,
+            "max": 25.989699977676434
+          },
+          "rotation_deg": {
+            "median": 17.688206677445002,
+            "max": 32.22704589493578
+          },
+          "distance_mm": {
+            "median": 21.663578966556663,
+            "max": 26.618823869588695
+          },
+          "ms": {
+            "mean": 280.61903333333333,
+            "p95": 284.31698
+          },
+          "registration_ms_per_instance": {
+            "mean": 378.53193333333337,
+            "p95": 385.53839999999997
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 25.768102485657515,
+            "max": 25.99341018195159
+          },
+          "rotation_deg": {
+            "median": 31.974758585244878,
+            "max": 32.22717657797213
+          },
+          "distance_mm": {
+            "median": 25.996651047706646,
+            "max": 26.624151657420892
+          },
+          "ms": {
+            "mean": 210.8175666666667,
+            "p95": 215.58801000000003
+          },
+          "registration_ms_per_instance": {
+            "mean": 308.7304666666667,
+            "p95": 310.78406
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.03482104403291562,
+            "max": 0.0389303803977225
+          },
+          "rotation_deg": {
+            "median": 0.051942345359133675,
+            "max": 0.054220618292190104
+          },
+          "distance_mm": {
+            "median": 0.05332282561829261,
+            "max": 0.053817643725680576
+          },
+          "ms": {
+            "mean": 21.101133333333333,
+            "p95": 24.26811
+          },
+          "registration_ms_per_instance": {
+            "mean": 119.01403333333333,
+            "p95": 125.69527
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 210.8175666666667,
+            "p95": 215.58801000000003
+          },
+          "registration_ms_per_instance": {
+            "mean": 308.7304666666667,
+            "p95": 310.78406
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9557986569669492,
+            "max": 1.1344984169942236
+          },
+          "rotation_deg": {
+            "median": 1.586301034864082,
+            "max": 2.0365814526784747
+          },
+          "distance_mm": {
+            "median": 1.3676567215165658,
+            "max": 1.5067276562543523
+          },
+          "ms": {
+            "mean": 23.960733333333334,
+            "p95": 25.826639999999998
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 290.2959333333333,
+            "p95": 300.00730999999996
+          },
+          "registration_ms_per_instance": {
+            "mean": 314.25666666666666,
+            "p95": 320.95009999999996
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 26.048649277928927,
+            "max": 26.13375943014145
+          },
+          "rotation_deg": {
+            "median": 32.148843811205424,
+            "max": 38.531602343972665
+          },
+          "distance_mm": {
+            "median": 26.64238276535658,
+            "max": 27.316488226372577
+          },
+          "ms": {
+            "mean": 217.1618,
+            "p95": 219.11537
+          },
+          "registration_ms_per_instance": {
+            "mean": 241.12253333333334,
+            "p95": 244.91716000000002
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.034867290972374704,
+            "max": 0.03891958423680596
+          },
+          "rotation_deg": {
+            "median": 0.05124031587105133,
+            "max": 0.054220618796338396
+          },
+          "distance_mm": {
+            "median": 0.05312959187936474,
+            "max": 0.05381764275022228
+          },
+          "ms": {
+            "mean": 20.9932,
+            "p95": 24.33532
+          },
+          "registration_ms_per_instance": {
+            "mean": 44.95393333333334,
+            "p95": 50.07321
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 217.1618,
+            "p95": 219.11537
+          },
+          "registration_ms_per_instance": {
+            "mean": 241.12253333333334,
+            "p95": 244.91716000000002
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 290.13556666666665,
+              "p95": 294.7789
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 25.88106165448946,
+              "max": 26.03510899734702
+            },
+            "rotation_deg": {
+              "median": 32.10555910682947,
+              "max": 32.15591540909675
+            },
+            "distance_mm": {
+              "median": 26.088666236255555,
+              "max": 26.632486799392407
+            },
+            "ms": {
+              "mean": 215.8443,
+              "p95": 220.27322
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.03486731732543045,
+              "max": 0.03888287682385939
+            },
+            "rotation_deg": {
+              "median": 0.051237742440686955,
+              "max": 0.05344638795417939
+            },
+            "distance_mm": {
+              "median": 0.05312821195575432,
+              "max": 0.05363246906878931
+            },
+            "ms": {
+              "mean": 22.2617,
+              "p95": 24.65102
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 215.8443,
+              "p95": 220.27322
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 60,
+      "noise_z_mm": 0.35,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.7906356939031046,
+            "max": 0.7955969189288417
+          },
+          "rotation_deg": {
+            "median": 3.9181147338617115,
+            "max": 4.070896628140118
+          },
+          "distance_mm": {
+            "median": 2.180681560329849,
+            "max": 2.4029129134385583
+          },
+          "ms": {
+            "mean": 98.63656666666667,
+            "p95": 101.92627
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 291.5824,
+            "p95": 295.35124
+          },
+          "registration_ms_per_instance": {
+            "mean": 390.21896666666674,
+            "p95": 396.01567
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 25.680369490847255,
+            "max": 26.117385957070887
+          },
+          "rotation_deg": {
+            "median": 31.66810270130004,
+            "max": 31.926228743347504
+          },
+          "distance_mm": {
+            "median": 26.051459416912564,
+            "max": 26.367329730208358
+          },
+          "ms": {
+            "mean": 218.28396666666666,
+            "p95": 223.51165
+          },
+          "registration_ms_per_instance": {
+            "mean": 316.9205333333333,
+            "p95": 324.17608
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.06717406905534618,
+            "max": 0.07135265885371088
+          },
+          "rotation_deg": {
+            "median": 0.07719881969831635,
+            "max": 0.08565752483670032
+          },
+          "distance_mm": {
+            "median": 0.08759322128730243,
+            "max": 0.09582070577811706
+          },
+          "ms": {
+            "mean": 21.9474,
+            "p95": 24.49065
+          },
+          "registration_ms_per_instance": {
+            "mean": 120.58396666666665,
+            "p95": 125.15508
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 218.28396666666666,
+            "p95": 223.51165
+          },
+          "registration_ms_per_instance": {
+            "mean": 316.9205333333333,
+            "p95": 324.17608
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.2886879929988087,
+            "max": 1.3188239685843492
+          },
+          "rotation_deg": {
+            "median": 2.3064954451850035,
+            "max": 4.267778104508552
+          },
+          "distance_mm": {
+            "median": 1.2436012963873009,
+            "max": 2.600050889064585
+          },
+          "ms": {
+            "mean": 24.9447,
+            "p95": 28.72059
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 287.2207,
+            "p95": 288.31949999999995
+          },
+          "registration_ms_per_instance": {
+            "mean": 312.16540000000003,
+            "p95": 314.17287
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 26.18780390292698,
+            "max": 26.681883376389315
+          },
+          "rotation_deg": {
+            "median": 32.77150295662616,
+            "max": 43.4930203126345
+          },
+          "distance_mm": {
+            "median": 26.847087708420602,
+            "max": 28.80913454025267
+          },
+          "ms": {
+            "mean": 214.22400000000002,
+            "p95": 217.02241
+          },
+          "registration_ms_per_instance": {
+            "mean": 239.16870000000003,
+            "p95": 245.74300000000002
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.06717406905281133,
+            "max": 0.07135265885376935
+          },
+          "rotation_deg": {
+            "median": 0.0774027760697841,
+            "max": 0.08565752483647515
+          },
+          "distance_mm": {
+            "median": 0.08778139510428751,
+            "max": 0.09582070577823691
+          },
+          "ms": {
+            "mean": 21.7767,
+            "p95": 23.37975
+          },
+          "registration_ms_per_instance": {
+            "mean": 46.721399999999996,
+            "p95": 51.869749999999996
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 214.22400000000002,
+            "p95": 217.02241
+          },
+          "registration_ms_per_instance": {
+            "mean": 239.16870000000003,
+            "p95": 245.74300000000002
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 1,
+            "passed": 0,
+            "status": {
+              "converged": 1,
+              "iteration_limit": 2
+            },
+            "translation_mm": {
+              "median": 26.342666009775453,
+              "max": 26.342666009775453
+            },
+            "rotation_deg": {
+              "median": 32.886861972901016,
+              "max": 32.886861972901016
+            },
+            "distance_mm": {
+              "median": 27.028939322783113,
+              "max": 27.028939322783113
+            },
+            "ms": {
+              "mean": 281.5444333333333,
+              "p95": 284.23309
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 26.004031210121443,
+              "max": 26.079489210150818
+            },
+            "rotation_deg": {
+              "median": 31.967337807690328,
+              "max": 32.40744852433361
+            },
+            "distance_mm": {
+              "median": 26.216680425177152,
+              "max": 26.704940426905317
+            },
+            "ms": {
+              "mean": 218.95203333333333,
+              "p95": 224.94205000000002
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.0671740689412888,
+              "max": 0.0713522198973252
+            },
+            "rotation_deg": {
+              "median": 0.0774027765925044,
+              "max": 0.08565730661661287
+            },
+            "distance_mm": {
+              "median": 0.08778139503683882,
+              "max": 0.09582008820492882
+            },
+            "ms": {
+              "mean": 22.8216,
+              "p95": 24.01681
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 218.95203333333333,
+              "p95": 224.94205000000002
+            }
+          }
+        }
+      }
+    },
+    {
+      "cut_percent": 60,
+      "noise_z_mm": 0.8,
+      "arms": {
+        "fpfh": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 1.3642361407978962,
+            "max": 1.526466300556688
+          },
+          "rotation_deg": {
+            "median": 2.1536472734765773,
+            "max": 3.0346541865023426
+          },
+          "distance_mm": {
+            "median": 1.4803648749914895,
+            "max": 1.9384332197525795
+          },
+          "ms": {
+            "mean": 97.34089999999999,
+            "p95": 99.43263999999999
+          }
+        },
+        "fpfh+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 305.68530000000004,
+            "p95": 313.36722
+          },
+          "registration_ms_per_instance": {
+            "mean": 403.02619999999996,
+            "p95": 407.8846
+          }
+        },
+        "fpfh+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 25.751719533066037,
+            "max": 26.00812268252525
+          },
+          "rotation_deg": {
+            "median": 31.169453482413605,
+            "max": 31.947249055186717
+          },
+          "distance_mm": {
+            "median": 26.165822586779363,
+            "max": 26.233964888061397
+          },
+          "ms": {
+            "mean": 217.84106666666665,
+            "p95": 228.11631
+          },
+          "registration_ms_per_instance": {
+            "mean": 315.1819666666667,
+            "p95": 322.63369
+          }
+        },
+        "fpfh+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.13809633070658664,
+            "max": 0.1421360305315056
+          },
+          "rotation_deg": {
+            "median": 0.18296593477328724,
+            "max": 0.23622394245334838
+          },
+          "distance_mm": {
+            "median": 0.17117811580248452,
+            "max": 0.19970084234511445
+          },
+          "ms": {
+            "mean": 29.696466666666666,
+            "p95": 30.49031
+          },
+          "registration_ms_per_instance": {
+            "mean": 127.03736666666667,
+            "p95": 129.38484
+          }
+        },
+        "fpfh+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 217.84106666666665,
+            "p95": 228.11631
+          },
+          "registration_ms_per_instance": {
+            "mean": 315.1819666666667,
+            "p95": 322.63369
+          }
+        },
+        "ppf": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "consensus": 3
+          },
+          "translation_mm": {
+            "median": 0.9728924643253265,
+            "max": 1.6148525144118302
+          },
+          "rotation_deg": {
+            "median": 1.753125881427976,
+            "max": 1.904428158259978
+          },
+          "distance_mm": {
+            "median": 1.1065643244385965,
+            "max": 2.0839051737218575
+          },
+          "ms": {
+            "mean": 24.729633333333336,
+            "p95": 27.4342
+          }
+        },
+        "ppf+point": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 301.03726666666665,
+            "p95": 309.49099
+          },
+          "registration_ms_per_instance": {
+            "mean": 325.7669,
+            "p95": 335.84664000000004
+          }
+        },
+        "ppf+pcl": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 0,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 25.75618745307914,
+            "max": 25.96406785646427
+          },
+          "rotation_deg": {
+            "median": 31.239132197507402,
+            "max": 31.93070592668018
+          },
+          "distance_mm": {
+            "median": 26.09738348411051,
+            "max": 26.265902090734052
+          },
+          "ms": {
+            "mean": 224.14146666666667,
+            "p95": 226.74095
+          },
+          "registration_ms_per_instance": {
+            "mean": 248.87109999999998,
+            "p95": 253.78446
+          }
+        },
+        "ppf+robust": {
+          "total": 3,
+          "timed": 3,
+          "poses": 3,
+          "passed": 3,
+          "status": {
+            "converged": 3
+          },
+          "translation_mm": {
+            "median": 0.13733692209837933,
+            "max": 0.14213603053161558
+          },
+          "rotation_deg": {
+            "median": 0.18147905283472168,
+            "max": 0.23622394245374456
+          },
+          "distance_mm": {
+            "median": 0.17008911237971744,
+            "max": 0.1997008423453109
+          },
+          "ms": {
+            "mean": 30.224966666666663,
+            "p95": 31.723459999999996
+          },
+          "registration_ms_per_instance": {
+            "mean": 54.9546,
+            "p95": 58.768299999999996
+          }
+        },
+        "ppf+pcl_strict": {
+          "total": 3,
+          "timed": 3,
+          "poses": 0,
+          "passed": 0,
+          "status": {
+            "iteration_limit": 3
+          },
+          "translation_mm": null,
+          "rotation_deg": null,
+          "distance_mm": null,
+          "ms": {
+            "mean": 224.14146666666667,
+            "p95": 226.74095
+          },
+          "registration_ms_per_instance": {
+            "mean": 248.87109999999998,
+            "p95": 253.78446
+          }
+        },
+        "from_perturbation": {
+          "point": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 294.2589,
+              "p95": 301.44801
+            }
+          },
+          "pcl": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 0,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 26.011491815035374,
+              "max": 26.116927884489034
+            },
+            "rotation_deg": {
+              "median": 31.828704525462022,
+              "max": 33.65265269289505
+            },
+            "distance_mm": {
+              "median": 26.18519396330544,
+              "max": 26.94010141202015
+            },
+            "ms": {
+              "mean": 216.3380666666667,
+              "p95": 217.33892
+            }
+          },
+          "robust": {
+            "total": 3,
+            "timed": 3,
+            "poses": 3,
+            "passed": 3,
+            "status": {
+              "converged": 3
+            },
+            "translation_mm": {
+              "median": 0.13720642974254504,
+              "max": 0.14213603053142276
+            },
+            "rotation_deg": {
+              "median": 0.1826440100117103,
+              "max": 0.23622394245299097
+            },
+            "distance_mm": {
+              "median": 0.1701577453346317,
+              "max": 0.19970084234494856
+            },
+            "ms": {
+              "mean": 29.812766666666665,
+              "p95": 31.75882
+            }
+          },
+          "pcl_strict": {
+            "total": 3,
+            "timed": 3,
+            "poses": 0,
+            "passed": 0,
+            "status": {
+              "iteration_limit": 3
+            },
+            "translation_mm": null,
+            "rotation_deg": null,
+            "distance_mm": null,
+            "ms": {
+              "mean": 216.3380666666667,
+              "p95": 217.33892
+            }
+          }
+        }
+      }
+    }
+  ],
+  "predicted_masks": {
+    "ground_truth": 21,
+    "predictions": 8,
+    "converged": 6,
+    "paired": 6,
+    "passed": 5,
+    "matching": "same-class one-to-one, confidence order, mask IoU >= 0.5",
+    "matches": [
+      {
+        "frame": 2,
+        "prediction": 0,
+        "gt_index": 4,
+        "object_id": 23,
+        "iou": 0.8347808791354505,
+        "error": {
+          "metric": "ADD-S",
+          "translation_mm": 3.699757042612842,
+          "rotation_deg": 178.1527705648181,
+          "distance_mm": 3.9458412761670667,
+          "below_0_1d": true
+        }
+      },
+      {
+        "frame": 2,
+        "prediction": 1,
+        "gt_index": 5,
+        "object_id": 23,
+        "iou": 0.8518796558295316,
+        "error": {
+          "metric": "ADD-S",
+          "translation_mm": 1.441962214023987,
+          "rotation_deg": 179.04597725887524,
+          "distance_mm": 1.9646208423408604,
+          "below_0_1d": true
+        }
+      },
+      {
+        "frame": 2,
+        "prediction": 2,
+        "gt_index": 0,
+        "object_id": 19,
+        "iou": 0.7608157491453496,
+        "error": {
+          "metric": "ADD-S",
+          "translation_mm": 3.279439267412753,
+          "rotation_deg": 179.1973157628278,
+          "distance_mm": 2.6660083854165713,
+          "below_0_1d": true
+        }
+      },
+      {
+        "frame": 253,
+        "prediction": 0,
+        "gt_index": 5,
+        "object_id": 23,
+        "iou": 0.8418319169027384,
+        "error": {
+          "metric": "ADD-S",
+          "translation_mm": 2.7971350948351175,
+          "rotation_deg": 178.56202438229502,
+          "distance_mm": 2.415685828488522,
+          "below_0_1d": true
+        }
+      },
+      {
+        "frame": 253,
+        "prediction": 1,
+        "gt_index": 4,
+        "object_id": 23,
+        "iou": 0.8187430888315518,
+        "error": {
+          "metric": "ADD-S",
+          "translation_mm": 1.3308716434878252,
+          "rotation_deg": 1.7368440768794953,
+          "distance_mm": 1.360957263613303,
+          "below_0_1d": true
+        }
+      },
+      {
+        "frame": 493,
+        "prediction": 0,
+        "gt_index": 4,
+        "object_id": 23,
+        "iou": 0.84109714986209,
+        "error": null
+      }
+    ]
+  },
+  "maximum_independent_difference": {
+    "translation_mm": 4.320312996242137e-10,
+    "rotation_deg": 4.2808778744074516e-10,
+    "distance_mm": 1.624433920710544e-10
+  },
+  "rendering": "assets/phase6/tless_registration.png"
+}

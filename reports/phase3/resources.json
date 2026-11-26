@@ -1,0 +1,13 @@
+{
+  "budget_bytes": 3200000000,
+  "nvml_baseline_bytes": 1579339776,
+  "device_capacity_bytes": 4294967296,
+  "nvml_peak_bytes": 2522472448,
+  "torch_peak_allocated_bytes": 702110208,
+  "torch_peak_reserved_bytes": 750780416,
+  "samples": 2087,
+  "sample_interval_s": 0.1,
+  "host_min_available_bytes": 3028692992,
+  "host_process_peak_rss_bytes": 2567581696,
+  "elapsed_s": 224.19052229999943
+}

@@ -1,0 +1,12 @@
+start=2026-11-26T13:25:19.4950655+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=-S C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\outputs\VisionEngine-3D -B "C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release" -G Ninja -DCMAKE_CXX_COMPILER=cl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DBUILD_TESTING=ON -DVE_USE_SYSTEM_DEPS=OFF -DVE_ARCHIVE_DIR=
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (1.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/Codex/2026-11-26/files-pasted-by-the-user-c/work/builds/Acceptance Release
+exit=0 wall_ms=1158

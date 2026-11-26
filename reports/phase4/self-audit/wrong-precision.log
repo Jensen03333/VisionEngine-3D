@@ -1,0 +1,2 @@
+exit=1
+run_seg_benchmark: Incompatible graph tensor: images

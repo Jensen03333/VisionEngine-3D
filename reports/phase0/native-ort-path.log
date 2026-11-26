@@ -1,0 +1,8 @@
+timestamp=2026-11-26T13:22:07.2947965+08:00
+sdk=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\ort-sdk
+launch=SDK lib first on PATH; no app-local DLL
+loaded_dll=C:\WINDOWS\SYSTEM32\onnxruntime.dll
+native_ort_version=1.17.1 header_API=22
+The requested API version [22] is not available, only API versions [1, 17] are supported in this build. Current ORT Version is: 1.17.1
+Header and loaded DLL have incompatible API versions
+exit=2

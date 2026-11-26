@@ -1,0 +1,31 @@
+start=2026-11-26T13:32:52.1944971+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=-S C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D -B C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\release -G Ninja -DCMAKE_CXX_COMPILER=cl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DBUILD_TESTING=ON -DVE_USE_SYSTEM_DEPS=OFF -DVE_ARCHIVE_DIR=
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- The C compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (6.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/release
+exit=0 wall_ms=6838

@@ -1,0 +1,1 @@
+ort=1.20.0 backend=cuda-fp16 init_ms=311.853 warmup=6 measured=113

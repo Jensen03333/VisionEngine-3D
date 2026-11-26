@@ -1,0 +1,78 @@
+start=2026-11-26T16:14:28.4818074+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase4-signoff --parallel 2
+[1/74] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/74] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\binary.cpp.obj
+[4/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\convert.cpp.obj
+[5/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\directives.cpp.obj
+[6/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emit.cpp.obj
+[7/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\depthguard.cpp.obj
+[8/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitfromevents.cpp.obj
+[9/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitter.cpp.obj
+[10/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterstate.cpp.obj
+[11/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterutils.cpp.obj
+[12/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exceptions.cpp.obj
+[13/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exp.cpp.obj
+[14/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\memory.cpp.obj
+[15/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node.cpp.obj
+[16/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node_data.cpp.obj
+[17/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodebuilder.cpp.obj
+[18/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\null.cpp.obj
+[19/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodeevents.cpp.obj
+[20/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\ostream_wrapper.cpp.obj
+[21/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parse.cpp.obj
+[22/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parser.cpp.obj
+[23/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\regex_yaml.cpp.obj
+[24/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanscalar.cpp.obj
+[25/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanner.cpp.obj
+[26/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantag.cpp.obj
+[27/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantoken.cpp.obj
+[28/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\simplekey.cpp.obj
+[29/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\singledocparser.cpp.obj
+[30/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\stream.cpp.obj
+[31/74] Linking CXX static library vision_core.lib
+[32/74] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\tag.cpp.obj
+[33/74] Linking CXX static library vision_yaml.lib
+[34/74] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[35/74] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[36/74] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[37/74] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[38/74] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[39/74] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[40/74] Generating ort-deploy.stamp
+[41/74] Linking CXX static library vision_png.lib
+[42/74] Linking CXX static library vision_pointcloud.lib
+[43/74] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[44/74] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[45/74] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[46/74] Building CXX object CMakeFiles\vision_calib.dir\src\calib\camera.cpp.obj
+[47/74] Building CXX object CMakeFiles\vision_calib.dir\src\calib\refinement.cpp.obj
+[48/74] Linking CXX static library lib\gtest.lib
+[49/74] Building CXX object CMakeFiles\vision_calib.dir\src\calib\handeye.cpp.obj
+[50/74] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[51/74] Building CXX object CMakeFiles\vision_infer.dir\src\infer\segmentation.cpp.obj
+[52/74] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[53/74] Building CXX object CMakeFiles\vision_infer.dir\src\infer\ort_seg_engine.cpp.obj
+[54/74] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[55/74] Linking CXX static library vision_bop.lib
+[56/74] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[57/74] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[58/74] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[59/74] Linking CXX static library vision_calib.lib
+[60/74] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[61/74] Building CXX object CMakeFiles\run_handeye_calib.dir\apps\run_handeye_calib.cpp.obj
+[62/74] Linking CXX static library vision_infer.lib
+[63/74] Building CXX object CMakeFiles\run_seg_benchmark.dir\apps\run_seg_benchmark.cpp.obj
+[64/74] Building CXX object CMakeFiles\vision_calib_tests.dir\tests\calibration_test.cpp.obj
+[65/74] Linking CXX static library lib\gtest_main.lib
+[66/74] Linking CXX executable vision_core_smoke.exe
+[67/74] Linking CXX executable vision_core_tests.exe
+[68/74] Linking CXX executable run_vision_pipeline.exe
+[69/74] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\segmentation_test.cpp.obj
+[70/74] Linking CXX executable vision_phase1_tests.exe
+[71/74] Linking CXX executable run_handeye_calib.exe
+[72/74] Linking CXX executable vision_calib_tests.exe
+[73/74] Linking CXX executable run_seg_benchmark.exe
+[74/74] Linking CXX executable vision_infer_tests.exe
+exit=0 wall_ms=39111

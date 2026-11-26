@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "sha256_files": 36,
+  "models": 5,
+  "max_cad_aabb_error_m": 4.0000000001150227e-07,
+  "frames": [
+    {
+      "frame": 2,
+      "elevation_deg": 75,
+      "checked_raw_points": 386684,
+      "checked_clean_points": 23408,
+      "max_projection_difference_m": 0.0,
+      "exact_rgb": true,
+      "max_normal_length_error": 4.4942560561977984e-08,
+      "plane_angle_to_world_up_deg": 1.0702103071980322,
+      "distance_to_world_origin_mm": 0.21346907866626186,
+      "instances": 7,
+      "empty": []
+    },
+    {
+      "frame": 253,
+      "elevation_deg": 45,
+      "checked_raw_points": 344563,
+      "checked_clean_points": 24189,
+      "max_projection_difference_m": 0.0,
+      "exact_rgb": true,
+      "max_normal_length_error": 4.7125219948540575e-08,
+      "plane_angle_to_world_up_deg": 0.5941319645509213,
+      "distance_to_world_origin_mm": 0.4337886073767505,
+      "instances": 7,
+      "empty": []
+    },
+    {
+      "frame": 493,
+      "elevation_deg": 15,
+      "checked_raw_points": 87130,
+      "checked_clean_points": 9683,
+      "max_projection_difference_m": 0.0,
+      "exact_rgb": true,
+      "max_normal_length_error": 4.510808326863014e-08,
+      "plane_angle_to_world_up_deg": null,
+      "distance_to_world_origin_mm": null,
+      "instances": 7,
+      "empty": [
+        {
+          "gt_index": 5,
+          "object_id": 23,
+          "status": "no_usable_depth",
+          "mask_pixels": 2494,
+          "measured_depth_pixels": 391,
+          "min_measured_depth_m": 1.3138999938964844
+        },
+        {
+          "gt_index": 6,
+          "object_id": 24,
+          "status": "no_usable_depth",
+          "mask_pixels": 32,
+          "measured_depth_pixels": 32,
+          "min_measured_depth_m": 2.579400062561035
+        }
+      ]
+    }
+  ]
+}

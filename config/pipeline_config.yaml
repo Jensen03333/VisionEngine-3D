@@ -1,0 +1,79 @@
+# All distances are metres in the optical camera frame.
+depth:
+  min_m: 0.30
+  max_m: 1.30
+  jump_m: 0.015
+  min_support: 2
+  bilateral_radius: 2
+  sigma_spatial_px: 1.25
+  sigma_range_m: 0.004
+workspace:
+  min: [-0.32, -0.26, 0.35]
+  max: [0.32, 0.26, 1.15]
+voxel_m: 0.0025
+erosion_radius: 1
+outlier_radius_m: 0.008
+min_neighbors: 4
+normal_k: 18
+normal_radius_m: 0.012
+plane:
+  threshold_m: 0.003
+  min_fraction: 0.25
+  min_inliers: 100
+  max_tilt_deg: 50
+  prior_normal: [0.0, -0.55, -0.835]
+  iterations: 220
+  seed: 1729
+pose:
+  surface_samples: 10000
+  ppf:
+    voxel_m: 0.004
+    distance_step_m: 0.004
+    angle_bins: 30
+    model_budget: 600
+    scene_budget: 600
+    references: 48
+    workers: 2
+    parallel_workers: 4
+    cluster_translation_m: 0.012
+    cluster_rotation_deg: 25
+    correspondence_m: 0.007
+    normal_cosine: 0.5
+    min_fitness: 0.08
+    min_scene_coverage: 0.25
+  fpfh:
+    voxel_m: 0.004
+    feature_radius_m: 0.018
+    max_neighbors: 64
+    correspondence_m: 0.007
+    normal_cosine: 0.5
+    edge_ratio: 0.85
+    min_fitness: 0.10
+    trials: 5000
+    seed: 1729
+  icp:
+    kernel: huber
+    normal_cosine: 0.5
+    min_fitness: 0.06
+    min_inliers: 12
+    translation_tolerance_m: 0.000015
+    rotation_tolerance_rad: 0.0005
+    scales:
+      - {voxel_m: 0.005, correspondence_m: 0.016, kernel_m: 0.006, max_iterations: 40}
+      - {voxel_m: 0.003, correspondence_m: 0.009, kernel_m: 0.003, max_iterations: 35}
+      - {voxel_m: 0.0015, correspondence_m: 0.004, kernel_m: 0.0012, max_iterations: 35}
+grasp:
+  finger_m: 0.006
+  pad_depth_m: 0.012
+  finger_length_m: 0.060
+  tip_beyond_tcp_m: 0.005
+  palm_m: 0.015
+  opening_extra_m: 0.012
+  max_opening_m: 0.110
+  approach_m: 0.060
+  guard_m: 0.001
+  clearance_cap_m: 0.020
+  height_origin_m: 0.0
+  height_range_m: 0.150
+  symmetry_steps: 12
+  weights: [0.35, 0.15, 0.30, 0.20]

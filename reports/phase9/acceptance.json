@@ -1,0 +1,341 @@
+{
+  "master_sha256": "0940188aec80d496eaba14b41ec163b5963362f1d518cb3fb7a97a226e796460",
+  "inputs": [
+    {
+      "file": "tless_yolo11s_seg_2e7e8253cf6f.pt",
+      "sha256": "2e7e8253cf6f33f6383b75f55870c1e95cb250386d5b7e47f4109d1cdc0c8bd6"
+    },
+    {
+      "file": "tless_yolo11s_seg_fp32_3683087f4ba1.onnx",
+      "sha256": "3683087f4ba1c68e82fbc3a89e46f1627605c9bfdd0171b6bebb63b855d33ab8"
+    },
+    {
+      "file": "tless_yolo11s_seg_fp16_979e5e0668ce.onnx",
+      "sha256": "979e5e0668ce330738330b4a60fcef48826bf0e2a04caca4488f0fa6c95145d1"
+    }
+  ],
+  "phase_gates": {
+    "6": {
+      "tests": 88,
+      "passed": 88,
+      "seconds": 4.87
+    },
+    "7": {
+      "tests": 96,
+      "passed": 96,
+      "seconds": 5.3
+    },
+    "8": {
+      "tests": 98,
+      "passed": 98,
+      "seconds": 4.88
+    },
+    "9": {
+      "tests": 100,
+      "passed": 100,
+      "seconds": 4.79
+    }
+  },
+  "clean_builds": {
+    "reference-build": {
+      "ninja_steps": 92,
+      "compiler_warnings": 0,
+      "exit_code": 0,
+      "ctest": {
+        "tests": 80,
+        "passed": 80,
+        "seconds": 2.14
+      }
+    },
+    "release-build": {
+      "ninja_steps": 112,
+      "compiler_warnings": 0,
+      "exit_code": 0,
+      "ctest": {
+        "tests": 100,
+        "passed": 100,
+        "seconds": 4.79
+      }
+    }
+  },
+  "python_unittests_passed": 13,
+  "workbench_desktop_smoke_exit": 0,
+  "pose": {
+    "official_ppf_robust": {
+      "total": 21,
+      "timed": 19,
+      "poses": 16,
+      "passed": 12,
+      "status": {
+        "iteration_limit": 1,
+        "converged": 16,
+        "insufficient_overlap": 2,
+        "no_coarse_pose": 2
+      },
+      "translation_mm": {
+        "median": 5.59427351101062,
+        "max": 48.18132551109475
+      },
+      "rotation_deg": {
+        "median": 163.05462006612694,
+        "max": 179.57598218082455
+      },
+      "distance_mm": {
+        "median": 5.7975338987401726,
+        "max": 63.241388515024646
+      },
+      "ms": {
+        "mean": 14.227789473684211,
+        "p95": 20.28045
+      },
+      "registration_ms_per_instance": {
+        "mean": 20.62268571428572,
+        "p95": 29.703500000000002
+      },
+      "registration_ms_by_frame": {
+        "2": 150.797,
+        "253": 157.73960000000002,
+        "493": 124.53980000000001
+      },
+      "mean_registration_ms_per_frame": 144.3588
+    },
+    "official_fpfh_pcl": {
+      "total": 21,
+      "timed": 11,
+      "poses": 11,
+      "passed": 5,
+      "status": {
+        "no_coarse_pose": 10,
+        "converged": 11
+      },
+      "translation_mm": {
+        "median": 21.597357956998586,
+        "max": 46.19523452190518
+      },
+      "rotation_deg": {
+        "median": 131.62562291194737,
+        "max": 179.64969602020108
+      },
+      "distance_mm": {
+        "median": 12.133084425341758,
+        "max": 49.85714987934395
+      },
+      "ms": {
+        "mean": 255.20541818181817,
+        "p95": 334.08475
+      },
+      "registration_ms_per_instance": {
+        "mean": 150.14395714285715,
+        "p95": 364.34400000000005
+      },
+      "registration_ms_by_frame": {
+        "2": 902.0103,
+        "253": 1686.8528000000001,
+        "493": 564.1600000000001
+      },
+      "mean_registration_ms_per_frame": 1051.0077
+    },
+    "predicted_ppf_robust": {
+      "passed": 5,
+      "total": 21
+    },
+    "controlled_ppf_robust": {
+      "total": 27,
+      "timed": 27,
+      "poses": 27,
+      "passed": 27,
+      "status": {
+        "converged": 27
+      },
+      "translation_mm": {
+        "median": 0.03351611485439005,
+        "max": 0.14213603053161558
+      },
+      "rotation_deg": {
+        "median": 0.05044209065681503,
+        "max": 0.29610594748928754
+      },
+      "distance_mm": {
+        "median": 0.04452586440636521,
+        "max": 0.19970084234531052
+      },
+      "ms": {
+        "mean": 9.347085185185184,
+        "p95": 12.933749999999998
+      },
+      "registration_ms_per_instance": {
+        "mean": 23.795062962962966,
+        "p95": 28.56937
+      }
+    },
+    "all_official_counts_match_phase6": true
+  },
+  "benchmark": {
+    "paired_frames": 18,
+    "controlled_cases": 15,
+    "candidate_matrix_max_delta": 1.0000333894311098e-13,
+    "wall_mean_speedup": 2.4277042480555164,
+    "before": {
+      "preprocess": {
+        "mean": 1.5287277777777777,
+        "p95": 1.6482399999999995,
+        "p99": 1.8043679999999995,
+        "fps": 654.1386992088557
+      },
+      "forward": {
+        "mean": 34.16547777777778,
+        "p95": 100.94143499999998,
+        "p99": 111.83428699999997,
+        "fps": 29.269311159770435
+      },
+      "decode": {
+        "mean": 1.446127777777778,
+        "p95": 1.640245,
+        "p99": 1.6431689999999999,
+        "fps": 691.5018267173256
+      },
+      "depth": {
+        "mean": 39.3178,
+        "p95": 53.56215999999999,
+        "p99": 55.964192,
+        "fps": 25.433772998489236
+      },
+      "cloud": {
+        "mean": 32.279349999999994,
+        "p95": 49.73215,
+        "p99": 50.913309999999996,
+        "fps": 30.979558138562275
+      },
+      "ppf": {
+        "mean": 49.27030555555555,
+        "p95": 73.84862,
+        "p99": 74.948044,
+        "fps": 20.296200494889025
+      },
+      "icp": {
+        "mean": 267.8381444444444,
+        "p95": 518.773695,
+        "p99": 528.875299,
+        "fps": 3.7335981477702562
+      },
+      "grasp": {
+        "mean": 83.03675555555556,
+        "p95": 131.169905,
+        "p99": 132.519501,
+        "fps": 12.042859734939332
+      },
+      "total": {
+        "mean": 508.90256666666664,
+        "p95": 857.4484199999999,
+        "p99": 902.5207239999999,
+        "fps": 1.9650126871044145
+      }
+    },
+    "after": {
+      "preprocess": {
+        "mean": 1.5417611111111111,
+        "p95": 1.6571449999999999,
+        "p99": 1.694069,
+        "fps": 648.6089140485087
+      },
+      "forward": {
+        "mean": 15.250322222222223,
+        "p95": 15.937714999999999,
+        "p99": 16.485863,
+        "fps": 65.57238499150108
+      },
+      "decode": {
+        "mean": 1.4263333333333332,
+        "p95": 1.810285,
+        "p99": 1.8945369999999997,
+        "fps": 701.0983874737088
+      },
+      "depth": {
+        "mean": 16.32195,
+        "p95": 20.850935,
+        "p99": 21.545146999999996,
+        "fps": 61.26718927579118
+      },
+      "cloud": {
+        "mean": 22.076805555555556,
+        "p95": 31.051045,
+        "p99": 31.101569,
+        "fps": 45.296408372286145
+      },
+      "ppf": {
+        "mean": 25.94866111111111,
+        "p95": 39.265969999999996,
+        "p99": 40.400074,
+        "fps": 38.537633819257216
+      },
+      "icp": {
+        "mean": 42.378444444444455,
+        "p95": 82.398575,
+        "p99": 82.402995,
+        "fps": 23.596901988956645
+      },
+      "grasp": {
+        "mean": 84.65797222222221,
+        "p95": 131.79811,
+        "p99": 131.805862,
+        "fps": 11.812236624036524
+      },
+      "total": {
+        "mean": 209.62296666666668,
+        "p95": 314.38238,
+        "p99": 322.200476,
+        "fps": 4.770469647966372
+      }
+    },
+    "png_sha256": {
+      "segmentation": "3c76ce69a724fb19c4ccb4eb7e09533dbb97cb5b82a79ae51c04606e1b1f4295",
+      "residuals": "e3f65461e383280ce4298b424d8c35ed5bbe5c4ac4693119e20e055d6604688d",
+      "guidance": "a1413ba89fdb0b917bc75edec8fcc1f901bbeef4812fe8d0f99440a2a4e599a1"
+    }
+  },
+  "published_png_sha256": {
+    "segmentation": "9d2da015e8d0b8777a1261ea26a2364e26f304c8c448a23e1776f76b95f71b3f",
+    "residuals": "e3f65461e383280ce4298b424d8c35ed5bbe5c4ac4693119e20e055d6604688d",
+    "guidance": "f29a76960b3c75f97a78cc6a1292fd5e9ef275e9f2c87e09fc94cb02e8fbcdb3"
+  },
+  "same_packets_as_frozen_phase8": true,
+  "grasp": {
+    "frames": [
+      {
+        "frame": 2,
+        "obstacle_points": 386684,
+        "clear": 9,
+        "rejected": 51,
+        "status": 1,
+        "object_id": 23
+      },
+      {
+        "frame": 253,
+        "obstacle_points": 382134,
+        "clear": 9,
+        "rejected": 51,
+        "status": 1,
+        "object_id": 23
+      },
+      {
+        "frame": 493,
+        "obstacle_points": 223994,
+        "clear": 0,
+        "rejected": 0,
+        "status": 0,
+        "object_id": 0
+      }
+    ],
+    "json_loopback_frames": 3,
+    "ascii_loopback_frames": 1,
+    "all_candidate_counts_and_clearances_match_full_image": true,
+    "calibrated_base": {
+      "fixed_and_per_frame_x_shift_mm": 10,
+      "invalid_units_preserved_published_file": true
+    }
+  },
+  "mermaid_rendered": 3,
+  "strict_pure_fp16_phase4_passed": false,
+  "physical_cell_validation": "UNTESTED",
+  "local_document_links_checked": 603
+}

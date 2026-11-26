@@ -1,0 +1,27 @@
+{
+  "library": "mermaid@11.12.0",
+  "browser": "Microsoft Edge headless",
+  "diagrams": [
+    {
+      "source": "README.md",
+      "sha256": "3dc3a43374cdb123f2c752999b5a5d13a958d4bac52331087aa37f4a81b007c5",
+      "nodes": 11,
+      "edges": 15,
+      "svg": true
+    },
+    {
+      "source": "README.md",
+      "sha256": "1d7f4d807c73dc0dbe6800152383719090b24aaf0c2ade34422f7b6c3ba716a5",
+      "nodes": 10,
+      "edges": 10,
+      "svg": true
+    },
+    {
+      "source": "docs/architecture.md",
+      "sha256": "7a0b8cf90f15a270b0f7149611fc554506ea4ec28e5e30a83666488d0b4a56d8",
+      "nodes": 13,
+      "edges": 11,
+      "svg": true
+    }
+  ]
+}

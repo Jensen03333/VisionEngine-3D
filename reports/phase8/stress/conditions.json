@@ -1,0 +1,112 @@
+[
+  {
+    "frame": 0,
+    "condition": "original",
+    "changed_depth_pixels": 0,
+    "changed_target_depth_pixels": 0,
+    "instances": 4,
+    "candidates": 60,
+    "blocked": 51,
+    "status": 1,
+    "object_id": 23,
+    "ms": {
+      "preprocess": 1.7058,
+      "forward": 334.4129,
+      "decode": 2.2425,
+      "depth": 20.287,
+      "cloud": 28.4078,
+      "ppf": 44.4356,
+      "icp": 79.6092,
+      "grasp": 136.8186,
+      "total": 647.9438
+    }
+  },
+  {
+    "frame": 1,
+    "condition": "heavy_occlusion",
+    "changed_depth_pixels": 15210,
+    "changed_target_depth_pixels": 9730,
+    "instances": 3,
+    "candidates": 48,
+    "blocked": 34,
+    "status": 1,
+    "object_id": 23,
+    "ms": {
+      "preprocess": 1.4688,
+      "forward": 16.281,
+      "decode": 1.4447,
+      "depth": 19.9734,
+      "cloud": 20.1312,
+      "ppf": 26.1705,
+      "icp": 43.972,
+      "grasp": 118.4843,
+      "total": 247.9443
+    }
+  },
+  {
+    "frame": 2,
+    "condition": "strong_noise",
+    "changed_depth_pixels": 381560,
+    "changed_target_depth_pixels": 14748,
+    "instances": 4,
+    "candidates": 60,
+    "blocked": 52,
+    "status": 1,
+    "object_id": 23,
+    "ms": {
+      "preprocess": 1.4944,
+      "forward": 14.3958,
+      "decode": 1.5664,
+      "depth": 23.4963,
+      "cloud": 49.1321,
+      "ppf": 43.1313,
+      "icp": 104.333,
+      "grasp": 161.9523,
+      "total": 399.5294
+    }
+  },
+  {
+    "frame": 3,
+    "condition": "missing_depth",
+    "changed_depth_pixels": 9196,
+    "changed_target_depth_pixels": 9196,
+    "instances": 4,
+    "candidates": 36,
+    "blocked": 33,
+    "status": 1,
+    "object_id": 23,
+    "ms": {
+      "preprocess": 1.5633,
+      "forward": 13.907,
+      "decode": 1.7428,
+      "depth": 19.772,
+      "cloud": 27.032,
+      "ppf": 38.6754,
+      "icp": 77.7763,
+      "grasp": 112.1772,
+      "total": 292.6675
+    }
+  },
+  {
+    "frame": 4,
+    "condition": "bin_corner",
+    "changed_depth_pixels": 15906,
+    "changed_target_depth_pixels": 3,
+    "instances": 3,
+    "candidates": 48,
+    "blocked": 44,
+    "status": 1,
+    "object_id": 23,
+    "ms": {
+      "preprocess": 1.4853,
+      "forward": 13.8288,
+      "decode": 1.3894,
+      "depth": 19.7377,
+      "cloud": 22.9288,
+      "ppf": 31.8855,
+      "icp": 69.4281,
+      "grasp": 122.3835,
+      "total": 283.086
+    }
+  }
+]

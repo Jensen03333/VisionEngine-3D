@@ -1,0 +1,78 @@
+start=2026-11-26T14:01:20.6592714+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\ctest.exe
+args=--test-dir C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\vcpkg-p1-final --output-on-failure --no-tests=error -j 1
+Internal ctest changing into directory: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/vcpkg-p1-final
+Test project C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/vcpkg-p1-final
+      Start  1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew
+ 1/34 Test  #1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew .......................   Passed    0.01 sec
+      Start  2: FrameContext.PreservesStorageAcrossOwnershipHandoff
+ 2/34 Test  #2: FrameContext.PreservesStorageAcrossOwnershipHandoff .......................   Passed    0.01 sec
+      Start  3: FrameContext.PreservesGrayAndRawDepthUnits
+ 3/34 Test  #3: FrameContext.PreservesGrayAndRawDepthUnits ................................   Passed    0.12 sec
+      Start  4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids
+ 4/34 Test  #4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids .................   Passed    0.01 sec
+      Start  5: FrameContext.RejectsEmptyGridAndAddressOverflow
+ 5/34 Test  #5: FrameContext.RejectsEmptyGridAndAddressOverflow ...........................   Passed    0.02 sec
+      Start  6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths
+ 6/34 Test  #6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths ....................   Passed    0.12 sec
+      Start  7: FrameContext.RejectsNonFinitePrincipalPointAndSkew
+ 7/34 Test  #7: FrameContext.RejectsNonFinitePrincipalPointAndSkew ........................   Passed    0.01 sec
+      Start  8: FrameContext.RejectsInvalidMetricScale
+ 8/34 Test  #8: FrameContext.RejectsInvalidMetricScale ....................................   Passed    0.01 sec
+      Start  9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers
+ 9/34 Test  #9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers ................   Passed    0.01 sec
+      Start 10: FrameContext.RejectsUnrecognizedColorEncoding
+10/34 Test #10: FrameContext.RejectsUnrecognizedColorEncoding .............................   Passed    0.01 sec
+      Start 11: ScopedProfiler.MonotonicBoundsContainMeasuredWork
+11/34 Test #11: ScopedProfiler.MonotonicBoundsContainMeasuredWork .........................   Passed    0.01 sec
+      Start 12: ScopedProfiler.RecordsDuringExceptionUnwind
+12/34 Test #12: ScopedProfiler.RecordsDuringExceptionUnwind ...............................   Passed    0.01 sec
+      Start 13: ScopedProfiler.NestedScopesHaveIndependentOutputs
+13/34 Test #13: ScopedProfiler.NestedScopesHaveIndependentOutputs .........................   Passed    0.01 sec
+      Start 14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles
+14/34 Test #14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles .....................   Passed    0.02 sec
+      Start 15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep
+15/34 Test #15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep .............   Passed    0.01 sec
+      Start 16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike
+16/34 Test #16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike .............   Passed    0.01 sec
+      Start 17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity
+17/34 Test #17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity ...   Passed    0.01 sec
+      Start 18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask
+18/34 Test #18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask ...................   Passed    0.01 sec
+      Start 19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity
+19/34 Test #19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity ................   Passed    0.01 sec
+      Start 20: Voxel.UsesSignedFloorCentroidColorAndStableOrder
+20/34 Test #20: Voxel.UsesSignedFloorCentroidColorAndStableOrder ..........................   Passed    0.01 sec
+      Start 21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation
+21/34 Test #21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation ...............   Passed    0.01 sec
+      Start 22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction
+22/34 Test #22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction ..................   Passed    0.01 sec
+      Start 23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius
+23/34 Test #23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius ..............   Passed    0.01 sec
+      Start 24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint
+24/34 Test #24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint ........................   Passed    0.01 sec
+      Start 25: Pipeline.PreservesAnInstanceWithPlanarGeometry
+25/34 Test #25: Pipeline.PreservesAnInstanceWithPlanarGeometry ............................   Passed    0.01 sec
+      Start 26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray
+26/34 Test #26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray .....   Passed    0.02 sec
+      Start 27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles
+27/34 Test #27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles .......   Passed    0.02 sec
+      Start 28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres
+28/34 Test #28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres .....   Passed    0.02 sec
+      Start 29: BopTest.RejectsImproperRotation
+29/34 Test #29: BopTest.RejectsImproperRotation ...........................................   Passed    0.02 sec
+      Start 30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError
+30/34 Test #30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError ..........   Passed    0.02 sec
+      Start 31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale
+31/34 Test #31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale ...................   Passed    0.03 sec
+      Start 32: BopTest.CameraAdaptersForwardTheSameImmutableFrame
+32/34 Test #32: BopTest.CameraAdaptersForwardTheSameImmutableFrame ........................   Passed    0.02 sec
+      Start 33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex
+33/34 Test #33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex ........................   Passed    0.02 sec
+      Start 34: BopTest.LoadsBinaryPlyAndBothStlEncodings
+34/34 Test #34: BopTest.LoadsBinaryPlyAndBothStlEncodings .................................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 34
+
+Total Test time (real) =   0.79 sec
+exit=0 wall_ms=832

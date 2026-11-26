@@ -1,0 +1,2 @@
+AMP forward/backward OK, allocator cap bytes 1161489152
+Resources {"budget_bytes": 3200000000, "nvml_baseline_bytes": 1538510848, "device_capacity_bytes": 4294967296, "nvml_peak_bytes": 1968955392, "torch_peak_allocated_bytes": 302600192, "torch_peak_reserved_bytes": 310378496, "samples": 58, "sample_interval_s": 0.1, "host_min_available_bytes": 3562594304, "host_process_peak_rss_bytes": 2061234176, "elapsed_s": 6.226759700002731}

@@ -1,0 +1,46 @@
+Project-owned source audit
+rg -n -i <TODO/FIXME/NotImplemented/placeholders> include src apps tests python_lab scripts cmake
+rg exit=1
+rg -n -C 3 <empty Python pass statement> include src apps tests python_lab scripts cmake
+python_lab\export_onnx\measure_phase4.py-99-                if process.wait(timeout=0.5) == 0:
+python_lab\export_onnx\measure_phase4.py-100-                    return None
+python_lab\export_onnx\measure_phase4.py-101-            except subprocess.TimeoutExpired:
+python_lab\export_onnx\measure_phase4.py:102:                pass
+python_lab\export_onnx\measure_phase4.py-103-        check(status, "QueryVideoMemoryInfo")
+python_lab\export_onnx\measure_phase4.py-104-        return info.usage
+python_lab\export_onnx\measure_phase4.py-105-
+rg -n <vendor preprocessing / NMS / mask calls> include/vision_engine/infer src/infer
+rg exit=1
+Native implementation and network forward
+apps/run_vision_pipeline.cpp:196:            const auto cloud = ve::process_instance(frame, scene.depth, det.mask, options);
+src/infer\segmentation.cpp:78:std::vector<Candidate> select_boxes(const std::vector<float> &rows, int n, const SegmentationConfig &cfg,
+src/infer\segmentation.cpp:128:std::vector<Sample> mask_axis(int original, int proto, double gain) {
+src/infer\segmentation.cpp:144:Letterbox prepare_rgb(const FrameContext::ColorBuffer &pixels, int width, int height, ColorFormat format, int side,
+src/infer\segmentation.cpp:208:    const auto kept = select_boxes(head, anchors, cfg, near_decision_boundary);
+src/infer\segmentation.cpp:222:    const auto xs = mask_axis(image.width, pw, proto_gain), ys = mask_axis(image.height, ph, proto_gain);
+src/infer\segmentation.cpp:245:                logits[j] += weight * basis[j];
+src/infer\segmentation.cpp:259:                const bool on = a * (1.f - v.fraction) + b * v.fraction > 0;
+src/infer\ort_seg_engine.cpp:211:        const auto image = prepare_rgb(pixels, width, height, format, side, input);
+src/infer\ort_seg_engine.cpp:250:        const auto result = active.Run(Ort::RunOptions{nullptr}, inputs, &tensor, 1, outputs, 2);
+Abstract acquisition interface and callback adapter
+12:    virtual FrameContext::Ptr next() = 0;
+23:    FrameContext::Ptr next() final { return capture_(); }
+Identity and sentinel return sites in deployed source
+apps\run_vision_pipeline.cpp:298:    return 0;
+apps\run_vision_pipeline.cpp:311:            return 0;
+apps\run_seg_benchmark.cpp:103:    return 0;
+apps\run_handeye_calib.cpp:117:        return true;
+apps\run_handeye_calib.cpp:119:        return false;
+apps\run_handeye_calib.cpp:265:        return {};
+apps\run_handeye_calib.cpp:404:            return 0;
+apps\run_handeye_calib.cpp:414:        return 0;
+src\pointcloud\geometry.cpp:113:        return {};
+src\pointcloud\geometry.cpp:154:        return {};
+src\infer\segmentation.cpp:111:                return false;
+src\pointcloud\spatial.cpp:87:        return {};
+src\pointcloud\spatial.cpp:102:        return {};
+src\pointcloud\scatter.hpp:29:            return {};
+src\pointcloud\scatter.hpp:34:            return {};
+src\pointcloud\scatter.hpp:67:            return {}; // a line or coincident points
+src\io\bop.cpp:132:        return {};
+src\core\buffered_grabber.cpp:52:        return {};

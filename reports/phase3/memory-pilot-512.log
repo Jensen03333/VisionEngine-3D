@@ -1,0 +1,2 @@
+512 pixels, batch 4, 28 masks, EMA, AdamW and AMP forward/backward passed
+Resources {"budget_bytes": 3200000000, "nvml_baseline_bytes": 1545588736, "device_capacity_bytes": 4294967296, "nvml_peak_bytes": 2372395008, "torch_peak_allocated_bytes": 627164672, "torch_peak_reserved_bytes": 710934528, "samples": 48, "sample_interval_s": 0.1, "host_min_available_bytes": 3651715072, "host_process_peak_rss_bytes": 1978314752, "elapsed_s": 5.088038699999743}

@@ -1,0 +1,19 @@
+start=2026-11-26T17:18:08.1019577+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev --parallel 2
+[1/15] Building CXX object CMakeFiles\vision_pose.dir\src\pose\model.cpp.obj
+[2/15] Building CXX object CMakeFiles\vision_core.dir\src\core\rigid_transform.cpp.obj
+[3/15] Linking CXX static library vision_core.lib
+[4/15] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh.cpp.obj
+[5/15] Building CXX object CMakeFiles\vision_pose.dir\src\pose\metrics.cpp.obj
+[6/15] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh_ransac.cpp.obj
+[7/15] Building CXX object CMakeFiles\vision_pose.dir\src\pose\robust_icp.cpp.obj
+[8/15] Linking CXX executable vision_core_smoke.exe
+[9/15] Linking CXX static library vision_pose.lib
+[10/15] Linking CXX executable vision_core_tests.exe
+[11/15] Building CXX object CMakeFiles\vision_pose_tests.dir\tests\pose_test.cpp.obj
+[12/15] Linking CXX executable run_vision_pipeline.exe
+[13/15] Linking CXX executable vision_phase1_tests.exe
+[14/15] Linking CXX executable run_benchmark_suite.exe
+[15/15] Linking CXX executable vision_pose_tests.exe
+exit=0 wall_ms=16112

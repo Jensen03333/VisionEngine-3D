@@ -1,0 +1,32 @@
+start=2026-11-26T17:10:12.6333655+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-dev --parallel 2
+[1/28] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/28] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/28] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[4/28] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[5/28] Building CXX object CMakeFiles\vision_core.dir\src\core\rigid_transform.cpp.obj
+[6/28] Linking CXX static library vision_core.lib
+[7/28] Linking CXX static library vision_pointcloud.lib
+[8/28] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[9/28] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[10/28] Linking CXX static library vision_bop.lib
+[11/28] Building CXX object CMakeFiles\vision_pose.dir\src\pose\model.cpp.obj
+[12/28] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh.cpp.obj
+[13/28] Building CXX object CMakeFiles\vision_pose.dir\src\pose\metrics.cpp.obj
+[14/28] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh_ransac.cpp.obj
+[15/28] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[16/28] Building CXX object CMakeFiles\vision_pose.dir\src\pose\robust_icp.cpp.obj
+[17/28] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[18/28] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[19/28] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\pose_replay.cpp.obj
+[20/28] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[21/28] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[22/28] Linking CXX executable vision_core_smoke.exe
+[23/28] Linking CXX static library vision_pose.lib
+[24/28] Linking CXX executable vision_core_tests.exe
+[25/28] Linking CXX executable run_vision_pipeline.exe
+[26/28] Linking CXX executable vision_phase1_tests.exe
+[27/28] Building CXX object CMakeFiles\vision_pose_tests.dir\tests\pose_test.cpp.obj
+[28/28] Linking CXX executable vision_pose_tests.exe
+exit=0 wall_ms=22646

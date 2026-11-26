@@ -1,0 +1,4 @@
+Independent re-audit from recorded poses: real=21 controlled=27
+All PCL native placements and strict termination records checked. All saved aggregate fields reproduced.
+27/27 global PPF+robust recoveries below 0.5 mm and 1 degree. Independent maxima {'translation_mm': 0.0, 'rotation_deg': 1.7458479106835512e-11, 'distance_mm': 3.907985046680551e-13}
+Validated rendered PNG: assets/phase6/tless_registration.png

@@ -1,0 +1,9 @@
+camera fit=70 holdout=18 missing=0 fit_mean_px=0.0932142 fit_rms_px=0.111236 holdout_mean_px=0.0968314
+hand-eye sessions=2 methods=2
+hand-eye sessions=216 methods=2
+Real camera mean fit/holdout 0.093214/0.096831 px, unseen-corner holdout 0.111176 px.
+Real tsai_lenz holdout closure 9.1771 mm, 0.45093 deg.
+  Refined robot-only reprojection 1.54841 px; independent pose closure 7.5437 mm and 0.57131 deg.
+Real daniilidis holdout closure 8.3873 mm, 0.46142 deg.
+  Refined robot-only reprojection 1.54841 px; independent pose closure 7.5437 mm and 0.57131 deg.
+Known-truth trials 432; declared nominal group 48/48 under 0.5 mm, worst 0.23237 mm, 0.02314 deg.

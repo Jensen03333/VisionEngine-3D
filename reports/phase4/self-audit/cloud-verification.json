@@ -1,0 +1,96 @@
+{
+  "input_files": [
+    "scene_camera.json",
+    "rgb/*.png",
+    "depth/*.png"
+  ],
+  "frame_ids": [
+    2,
+    253,
+    493
+  ],
+  "standalone_masks_bit_exact": true,
+  "instances": [
+    {
+      "frame": 2,
+      "index": 0,
+      "object": 23,
+      "projected": 13462,
+      "points": 1534,
+      "mask_pixels": 14466,
+      "max_voxel_error_m": 3.007687109718105e-08,
+      "max_normal_error": 3.938842296768996e-08
+    },
+    {
+      "frame": 2,
+      "index": 1,
+      "object": 23,
+      "projected": 16297,
+      "points": 1999,
+      "mask_pixels": 17105,
+      "max_voxel_error_m": 3.003215191389871e-08,
+      "max_normal_error": 4.0461377803779897e-08
+    },
+    {
+      "frame": 2,
+      "index": 2,
+      "object": 19,
+      "projected": 7097,
+      "points": 848,
+      "mask_pixels": 8377,
+      "max_voxel_error_m": 3.0202334350550675e-08,
+      "max_normal_error": 3.494023526062762e-08
+    },
+    {
+      "frame": 2,
+      "index": 3,
+      "object": 23,
+      "projected": 5245,
+      "points": 766,
+      "mask_pixels": 5963,
+      "max_voxel_error_m": 3.0208816113503795e-08,
+      "max_normal_error": 3.974530649042407e-08
+    },
+    {
+      "frame": 253,
+      "index": 0,
+      "object": 23,
+      "projected": 18011,
+      "points": 2574,
+      "mask_pixels": 18893,
+      "max_voxel_error_m": 3.064816351341654e-08,
+      "max_normal_error": 4.198957537226988e-08
+    },
+    {
+      "frame": 253,
+      "index": 1,
+      "object": 23,
+      "projected": 20345,
+      "points": 2596,
+      "mask_pixels": 21533,
+      "max_voxel_error_m": 3.0045776840583054e-08,
+      "max_normal_error": 4.7125219948540575e-08
+    },
+    {
+      "frame": 253,
+      "index": 2,
+      "object": 19,
+      "projected": 7439,
+      "points": 1321,
+      "mask_pixels": 7961,
+      "max_voxel_error_m": 3.061151187579946e-08,
+      "max_normal_error": 4.413391518909293e-08
+    },
+    {
+      "frame": 493,
+      "index": 0,
+      "object": 23,
+      "projected": 5195,
+      "points": 777,
+      "mask_pixels": 5698,
+      "max_voxel_error_m": 3.018804951105364e-08,
+      "max_normal_error": 4.115814444816124e-08
+    }
+  ],
+  "point_count": 12415
+}

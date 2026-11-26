@@ -1,0 +1,36 @@
+{
+  "dataset": "T-LESS scene 14, frame 493",
+  "independent_reference": "scene_camera.cam_R_w2c column 2 (world up)",
+  "variants": [
+    {
+      "min_fraction": 0.12,
+      "voxels": 9683,
+      "plane": {
+        "inliers": 1452,
+        "detected": true,
+        "normal": [
+          -0.231761573796,
+          -0.670190646764,
+          -0.705075222867
+        ],
+        "offset_m": 0.461549871238,
+        "rms_m": 0.00170005660955
+      },
+      "angle_to_world_up_deg": 37.06991591775857,
+      "clean_points": 8213
+    },
+    {
+      "min_fraction": 0.25,
+      "voxels": 9683,
+      "plane": {
+        "inliers": 0,
+        "detected": false,
+        "normal": null,
+        "offset_m": null,
+        "rms_m": null
+      },
+      "angle_to_world_up_deg": null,
+      "clean_points": 9683
+    }
+  ]
+}

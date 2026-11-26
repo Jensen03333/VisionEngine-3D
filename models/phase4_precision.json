@@ -1,0 +1,9 @@
+{
+  "fp32_sha256": "3683087f4ba1c68e82fbc3a89e46f1627605c9bfdd0171b6bebb63b855d33ab8",
+  "fp16_sha256": "979e5e0668ce330738330b4a60fcef48826bf0e2a04caca4488f0fa6c95145d1",
+  "validation_list_sha256": "e2526985ed4bb0b75c27b1ab72d7841dec2a55bccde88b373825741093c640d3",
+  "validation_frames": 63,
+  "confidence": 0.6,
+  "edge_radius_px": 0.5,
+  "score_radius": 0.02392578125
+}

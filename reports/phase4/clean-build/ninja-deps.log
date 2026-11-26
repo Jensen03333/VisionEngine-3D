@@ -1,0 +1,168 @@
+start=2026-11-26T16:12:19.3118288+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja\ninja.exe
+args=-C C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase4-delivery -t deps CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj
+CMakeFiles/vision_core.dir/src/core/frame_context.cpp.obj: #deps 162, deps mtime 8173839035479154 (VALID)
+    ../../include/vision_engine/core/frame_context.hpp
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/assert.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memcpy_s.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memory.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_search.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_stdio_config.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_terminate.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wconio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wdirect.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wprocess.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstring.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wtime.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/crtdbg.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/ctype.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/errno.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/float.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/locale.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/malloc.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/math.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/share.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stddef.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/stdlib.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/string.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/stat.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/sys/types.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/time.h
+    E:/Windows Kits/10/include/10.0.26100.0/ucrt/wchar.h
+    _deps/ve_eigen-src/Eigen/Core
+    _deps/ve_eigen-src/Eigen/src/Core/ArithmeticSequence.h
+    _deps/ve_eigen-src/Eigen/src/Core/Array.h
+    _deps/ve_eigen-src/Eigen/src/Core/ArrayBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/ArrayWrapper.h
+    _deps/ve_eigen-src/Eigen/src/Core/Assign.h
+    _deps/ve_eigen-src/Eigen/src/Core/AssignEvaluator.h
+    _deps/ve_eigen-src/Eigen/src/Core/BandMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/Block.h
+    _deps/ve_eigen-src/Eigen/src/Core/BooleanRedux.h
+    _deps/ve_eigen-src/Eigen/src/Core/CommaInitializer.h
+    _deps/ve_eigen-src/Eigen/src/Core/ConditionEstimator.h
+    _deps/ve_eigen-src/Eigen/src/Core/CoreEvaluators.h
+    _deps/ve_eigen-src/Eigen/src/Core/CoreIterators.h
+    _deps/ve_eigen-src/Eigen/src/Core/CwiseBinaryOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/CwiseNullaryOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/CwiseTernaryOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/CwiseUnaryOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/CwiseUnaryView.h
+    _deps/ve_eigen-src/Eigen/src/Core/DenseBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/DenseCoeffsBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/DenseStorage.h
+    _deps/ve_eigen-src/Eigen/src/Core/Diagonal.h
+    _deps/ve_eigen-src/Eigen/src/Core/DiagonalMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/DiagonalProduct.h
+    _deps/ve_eigen-src/Eigen/src/Core/Dot.h
+    _deps/ve_eigen-src/Eigen/src/Core/EigenBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/Fuzzy.h
+    _deps/ve_eigen-src/Eigen/src/Core/GeneralProduct.h
+    _deps/ve_eigen-src/Eigen/src/Core/GenericPacketMath.h
+    _deps/ve_eigen-src/Eigen/src/Core/GlobalFunctions.h
+    _deps/ve_eigen-src/Eigen/src/Core/IO.h
+    _deps/ve_eigen-src/Eigen/src/Core/IndexedView.h
+    _deps/ve_eigen-src/Eigen/src/Core/Inverse.h
+    _deps/ve_eigen-src/Eigen/src/Core/Map.h
+    _deps/ve_eigen-src/Eigen/src/Core/MapBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/MathFunctions.h
+    _deps/ve_eigen-src/Eigen/src/Core/MathFunctionsImpl.h
+    _deps/ve_eigen-src/Eigen/src/Core/Matrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/MatrixBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/NestByValue.h
+    _deps/ve_eigen-src/Eigen/src/Core/NoAlias.h
+    _deps/ve_eigen-src/Eigen/src/Core/NumTraits.h
+    _deps/ve_eigen-src/Eigen/src/Core/PartialReduxEvaluator.h
+    _deps/ve_eigen-src/Eigen/src/Core/PermutationMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/PlainObjectBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/Product.h
+    _deps/ve_eigen-src/Eigen/src/Core/ProductEvaluators.h
+    _deps/ve_eigen-src/Eigen/src/Core/Random.h
+    _deps/ve_eigen-src/Eigen/src/Core/Redux.h
+    _deps/ve_eigen-src/Eigen/src/Core/Ref.h
+    _deps/ve_eigen-src/Eigen/src/Core/Replicate.h
+    _deps/ve_eigen-src/Eigen/src/Core/Reshaped.h
+    _deps/ve_eigen-src/Eigen/src/Core/ReturnByValue.h
+    _deps/ve_eigen-src/Eigen/src/Core/Reverse.h
+    _deps/ve_eigen-src/Eigen/src/Core/Select.h
+    _deps/ve_eigen-src/Eigen/src/Core/SelfAdjointView.h
+    _deps/ve_eigen-src/Eigen/src/Core/SelfCwiseBinaryOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/Solve.h
+    _deps/ve_eigen-src/Eigen/src/Core/SolveTriangular.h
+    _deps/ve_eigen-src/Eigen/src/Core/SolverBase.h
+    _deps/ve_eigen-src/Eigen/src/Core/StableNorm.h
+    _deps/ve_eigen-src/Eigen/src/Core/StlIterators.h
+    _deps/ve_eigen-src/Eigen/src/Core/Stride.h
+    _deps/ve_eigen-src/Eigen/src/Core/Swap.h
+    _deps/ve_eigen-src/Eigen/src/Core/Transpose.h
+    _deps/ve_eigen-src/Eigen/src/Core/Transpositions.h
+    _deps/ve_eigen-src/Eigen/src/Core/TriangularMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/VectorBlock.h
+    _deps/ve_eigen-src/Eigen/src/Core/VectorwiseOp.h
+    _deps/ve_eigen-src/Eigen/src/Core/Visitor.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/BFloat16.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/ConjHelper.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/Half.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/Settings.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/Default/TypeCasting.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/SSE/Complex.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/SSE/MathFunctions.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/SSE/PacketMath.h
+    _deps/ve_eigen-src/Eigen/src/Core/arch/SSE/TypeCasting.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/AssignmentFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/BinaryFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/NullaryFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/StlFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/TernaryFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/functors/UnaryFunctors.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/GeneralBlockPanelKernel.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/GeneralMatrixMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/GeneralMatrixMatrixTriangular.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/GeneralMatrixVector.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/Parallelizer.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/SelfadjointMatrixMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/SelfadjointMatrixVector.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/SelfadjointProduct.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/SelfadjointRank2Update.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/TriangularMatrixMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/TriangularMatrixVector.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/TriangularSolverMatrix.h
+    _deps/ve_eigen-src/Eigen/src/Core/products/TriangularSolverVector.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/BlasUtil.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/ConfigureVectorization.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/Constants.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/DisableStupidWarnings.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/ForwardDeclarations.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/IndexedViewHelper.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/IntegralConstant.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/MKL_support.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/Macros.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/Memory.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/Meta.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/ReenableStupidWarnings.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/ReshapedHelper.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/StaticAssert.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/SymbolicIndex.h
+    _deps/ve_eigen-src/Eigen/src/Core/util/XprHelper.h
+    _deps/ve_eigen-src/Eigen/src/plugins/ArrayCwiseBinaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/ArrayCwiseUnaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/BlockMethods.h
+    _deps/ve_eigen-src/Eigen/src/plugins/CommonCwiseBinaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/CommonCwiseUnaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/IndexedViewMethods.h
+    _deps/ve_eigen-src/Eigen/src/plugins/MatrixCwiseBinaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/MatrixCwiseUnaryOps.h
+    _deps/ve_eigen-src/Eigen/src/plugins/ReshapedMethods.h
+
+exit=0 wall_ms=56

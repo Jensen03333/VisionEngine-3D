@@ -1,0 +1,24 @@
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.07s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *segm*
+DONE (t=0.09s).
+{
+  "status": "PASS",
+  "identical_checkpoint_sha256": "2e7e8253cf6f33f6383b75f55870c1e95cb250386d5b7e47f4109d1cdc0c8bd6",
+  "verified_graphs": 2,
+  "best_epoch": 4,
+  "samples": 2087,
+  "device_peak_bytes": 2522472448,
+  "test_confidence": 0.6,
+  "independent_test": {
+    "tp": 115,
+    "fp": 154,
+    "fn": 285,
+    "mask_iou_gt_zero_misses": 0.2364814463694926
+  }
+}

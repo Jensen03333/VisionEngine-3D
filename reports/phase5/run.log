@@ -1,0 +1,304 @@
+Verified 36 local files in C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\datasets\raw\tless_phase1
+**********************************************************************
+** Visual Studio 2022 Developer PowerShell v17.14.44
+** Copyright (c) 2025 Microsoft Corporation
+**********************************************************************
+-- The CXX compiler identification is MSVC 19.44.35229.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- The C compiler identification is MSVC 19.44.35229.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: E:/Microsoft Visual Studio/vs2022/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- Dependency yaml-cpp-0.8.0.tar.gz: bundled local archive
+-- Dependency lodepng-7b2893e.tar.gz: bundled local archive
+-- OpenCV ARCH: x64
+-- OpenCV RUNTIME: vc16
+-- OpenCV STATIC: OFF
+-- Found OpenCV: C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library (found suitable version "4.10.0", minimum required is "4") found components: core imgproc calib3d imgcodecs
+-- Found OpenCV 4.10.0 in C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library/cmake/x64/vc16/lib
+-- You might need to add C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake\x64\vc16\bin to your PATH to be able to run your applications.
+-- vision_calib | OpenCV 4.10.0 | C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (9.6s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase5-acceptance
+[1/88] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/88] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\binary.cpp.obj
+[4/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\convert.cpp.obj
+[5/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\depthguard.cpp.obj
+[6/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\directives.cpp.obj
+[7/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emit.cpp.obj
+[8/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitfromevents.cpp.obj
+[9/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitter.cpp.obj
+[10/88] Building CXX object CMakeFiles\vision_core.dir\src\core\rigid_transform.cpp.obj
+[11/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterstate.cpp.obj
+[12/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\emitterutils.cpp.obj
+[13/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exceptions.cpp.obj
+[14/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\exp.cpp.obj
+[15/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\memory.cpp.obj
+[16/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node.cpp.obj
+[17/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\node_data.cpp.obj
+[18/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodebuilder.cpp.obj
+[19/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\null.cpp.obj
+[20/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\nodeevents.cpp.obj
+[21/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\ostream_wrapper.cpp.obj
+[22/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parse.cpp.obj
+[23/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\parser.cpp.obj
+[24/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\regex_yaml.cpp.obj
+[25/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanner.cpp.obj
+[26/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scanscalar.cpp.obj
+[27/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantag.cpp.obj
+[28/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\scantoken.cpp.obj
+[29/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\simplekey.cpp.obj
+[30/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\singledocparser.cpp.obj
+[31/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\stream.cpp.obj
+[32/88] Linking CXX static library vision_core.lib
+[33/88] Building CXX object CMakeFiles\vision_yaml.dir\_deps\ve_yaml-src\src\tag.cpp.obj
+[34/88] Linking CXX static library vision_yaml.lib
+[35/88] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[36/88] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[37/88] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[38/88] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[39/88] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+[40/88] Linking CXX static library vision_png.lib
+[41/88] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[42/88] Linking CXX static library vision_pointcloud.lib
+[43/88] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[44/88] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+[45/88] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[46/88] Linking CXX static library vision_bop.lib
+[47/88] Generating ort-deploy.stamp
+[48/88] Building CXX object CMakeFiles\vision_calib.dir\src\calib\camera.cpp.obj
+[49/88] Building CXX object CMakeFiles\vision_calib.dir\src\calib\handeye.cpp.obj
+[50/88] Building CXX object CMakeFiles\vision_calib.dir\src\calib\refinement.cpp.obj
+[51/88] Building CXX object CMakeFiles\vision_pose.dir\src\pose\model.cpp.obj
+[52/88] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh.cpp.obj
+[53/88] Building CXX object CMakeFiles\vision_pose.dir\src\pose\metrics.cpp.obj
+[54/88] Building CXX object CMakeFiles\vision_pose.dir\src\pose\fpfh_ransac.cpp.obj
+[55/88] Linking CXX static library lib\gtest.lib
+[56/88] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[57/88] Building CXX object CMakeFiles\vision_infer.dir\src\infer\segmentation.cpp.obj
+[58/88] Building CXX object CMakeFiles\vision_pose.dir\src\pose\robust_icp.cpp.obj
+[59/88] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[60/88] Building CXX object CMakeFiles\vision_infer.dir\src\infer\ort_seg_engine.cpp.obj
+[61/88] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[62/88] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[63/88] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[64/88] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\pose_replay.cpp.obj
+[65/88] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[66/88] Linking CXX static library vision_calib.lib
+[67/88] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[68/88] Building CXX object CMakeFiles\run_handeye_calib.dir\apps\run_handeye_calib.cpp.obj
+[69/88] Linking CXX static library vision_infer.lib
+[70/88] Building CXX object CMakeFiles\vision_calib_tests.dir\tests\calibration_test.cpp.obj
+[71/88] Building CXX object CMakeFiles\run_seg_benchmark.dir\apps\run_seg_benchmark.cpp.obj
+[72/88] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\segmentation_test.cpp.obj
+[73/88] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\inference_release_test.cpp.obj
+[74/88] Linking CXX static library vision_pose.lib
+[75/88] Building CXX object CMakeFiles\vision_infer_tests.dir\tests\inference_letterbox_reference_test.cpp.obj
+[76/88] Building CXX object CMakeFiles\run_benchmark_suite.dir\apps\run_benchmark_suite.cpp.obj
+[77/88] Linking CXX static library lib\gtest_main.lib
+[78/88] Linking CXX executable vision_core_smoke.exe
+[79/88] Linking CXX executable vision_core_tests.exe
+[80/88] Linking CXX executable run_vision_pipeline.exe
+[81/88] Linking CXX executable vision_phase1_tests.exe
+[82/88] Linking CXX executable run_handeye_calib.exe
+[83/88] Linking CXX executable vision_calib_tests.exe
+[84/88] Linking CXX executable run_seg_benchmark.exe
+[85/88] Linking CXX executable vision_infer_tests.exe
+[86/88] Linking CXX executable run_benchmark_suite.exe
+[87/88] Building CXX object CMakeFiles\vision_pose_tests.dir\tests\pose_test.cpp.obj
+[88/88] Linking CXX executable vision_pose_tests.exe
+Internal ctest changing into directory: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase5-acceptance
+Test project C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase5-acceptance
+      Start  1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew
+ 1/81 Test  #1: CameraIntrinsics.ReproducesPixelMatrixIncludingSkew ..............................   Passed    0.01 sec
+      Start  2: FrameContext.PreservesStorageAcrossOwnershipHandoff
+ 2/81 Test  #2: FrameContext.PreservesStorageAcrossOwnershipHandoff ..............................   Passed    0.01 sec
+      Start  3: FrameContext.PreservesGrayAndRawDepthUnits
+ 3/81 Test  #3: FrameContext.PreservesGrayAndRawDepthUnits .......................................   Passed    0.01 sec
+      Start  4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids
+ 4/81 Test  #4: FrameContext.AcceptsOffImagePrincipalPointForCroppedGrids ........................   Passed    0.01 sec
+      Start  5: FrameContext.RejectsEmptyGridAndAddressOverflow
+ 5/81 Test  #5: FrameContext.RejectsEmptyGridAndAddressOverflow ..................................   Passed    0.01 sec
+      Start  6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths
+ 6/81 Test  #6: FrameContext.RejectsNonPositiveOrNonFiniteFocalLengths ...........................   Passed    0.01 sec
+      Start  7: FrameContext.RejectsNonFinitePrincipalPointAndSkew
+ 7/81 Test  #7: FrameContext.RejectsNonFinitePrincipalPointAndSkew ...............................   Passed    0.01 sec
+      Start  8: FrameContext.RejectsInvalidMetricScale
+ 8/81 Test  #8: FrameContext.RejectsInvalidMetricScale ...........................................   Passed    0.01 sec
+      Start  9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers
+ 9/81 Test  #9: FrameContext.ChecksBothRasterLengthsBeforeConsumingBuffers .......................   Passed    0.01 sec
+      Start 10: FrameContext.RejectsUnrecognizedColorEncoding
+10/81 Test #10: FrameContext.RejectsUnrecognizedColorEncoding ....................................   Passed    0.01 sec
+      Start 11: ScopedProfiler.MonotonicBoundsContainMeasuredWork
+11/81 Test #11: ScopedProfiler.MonotonicBoundsContainMeasuredWork ................................   Passed    0.02 sec
+      Start 12: ScopedProfiler.RecordsDuringExceptionUnwind
+12/81 Test #12: ScopedProfiler.RecordsDuringExceptionUnwind ......................................   Passed    0.01 sec
+      Start 13: ScopedProfiler.NestedScopesHaveIndependentOutputs
+13/81 Test #13: ScopedProfiler.NestedScopesHaveIndependentOutputs ................................   Passed    0.01 sec
+      Start 14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles
+14/81 Test #14: DepthCleaning.RejectsInvalidSamplesAndNeverFillsHoles ............................   Passed    0.01 sec
+      Start 15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep
+15/81 Test #15: DepthCleaning.RemovesMixedFlyingReturnButPreservesGenuineStep ....................   Passed    0.01 sec
+      Start 16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike
+16/81 Test #16: DepthCleaning.RetainsThinRidgeAndRejectsIsolatedOneSidedSpike ....................   Passed    0.01 sec
+      Start 17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity
+17/81 Test #17: DepthCleaning.BilateralAttenuatesSmallNoiseAndRetainsDepthDiscontinuity ..........   Passed    0.01 sec
+      Start 18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask
+18/81 Test #18: Projection.InvertsSkewAndPreservesOpticalAxesRgbAndMask ..........................   Passed    0.01 sec
+      Start 19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity
+19/81 Test #19: Projection.ErodesMaskWithZeroExteriorAndKeepsGrayIntensity .......................   Passed    0.01 sec
+      Start 20: Voxel.UsesSignedFloorCentroidColorAndStableOrder
+20/81 Test #20: Voxel.UsesSignedFloorCentroidColorAndStableOrder .................................   Passed    0.01 sec
+      Start 21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation
+21/81 Test #21: Plane.SeparatesSupportFromObjectsAndRejectsWrongOrientation ......................   Passed    0.01 sec
+      Start 22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction
+22/81 Test #22: Plane.RetainsBothSurfacesWhenNeitherMeetsMinimumFraction .........................   Passed    0.01 sec
+      Start 23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius
+23/81 Test #23: Neighborhood.MatchesBruteForceAcrossDuplicatesAndExactRadius .....................   Passed    0.01 sec
+      Start 24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint
+24/81 Test #24: Normals.RecoversTiltedSurfaceAndOrientsToViewpoint ...............................   Passed    0.01 sec
+      Start 25: Pipeline.PreservesAnInstanceWithPlanarGeometry
+25/81 Test #25: Pipeline.PreservesAnInstanceWithPlanarGeometry ...................................   Passed    0.01 sec
+      Start 26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray
+26/81 Test #26: BopTest.StreamsNumericallySortedSparseFramesWithPerFrameKScaleAndGray ............   Passed    0.02 sec
+      Start 27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles
+27/81 Test #27: BopTest.RejectsWrongDepthTypeWithoutAdvancingAndDetectsMissingFiles ..............   Passed    0.02 sec
+      Start 28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres
+28/81 Test #28: BopTest.LabelsRepeatedObjectByInstanceIndexAndConvertsPoseMillimetres ............   Passed    0.02 sec
+      Start 29: BopTest.RejectsImproperRotation
+29/81 Test #29: BopTest.RejectsImproperRotation ..................................................   Passed    0.02 sec
+      Start 30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError
+30/81 Test #30: BopTest.BufferedReplayDrainsValidFrameBeforeReportingDecodeError .................   Passed    0.02 sec
+      Start 31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale
+31/81 Test #31: BopTest.ValidatesContinuousSymmetryAxisAndPhysicalScale ..........................   Passed    0.02 sec
+      Start 32: BopTest.CameraAdaptersForwardTheSameImmutableFrame
+32/81 Test #32: BopTest.CameraAdaptersForwardTheSameImmutableFrame ...............................   Passed    0.02 sec
+      Start 33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex
+33/81 Test #33: BopTest.ReadsAsciiPlyPolygonAndRejectsInvalidIndex ...............................   Passed    0.02 sec
+      Start 34: BopTest.LoadsBinaryPlyAndBothStlEncodings
+34/81 Test #34: BopTest.LoadsBinaryPlyAndBothStlEncodings ........................................   Passed    0.02 sec
+      Start 35: HandEye.RecoversBothPhysicalMountsAndFullSE3WithTwoSolvers
+35/81 Test #35: HandEye.RecoversBothPhysicalMountsAndFullSE3WithTwoSolvers .......................   Passed    0.02 sec
+      Start 36: HandEye.HandlesAHalfTurnExtrinsic
+36/81 Test #36: HandEye.HandlesAHalfTurnExtrinsic ................................................   Passed    0.02 sec
+      Start 37: HandEye.RejectsSingleAxisPureTranslationAndMissingPairs
+37/81 Test #37: HandEye.RejectsSingleAxisPureTranslationAndMissingPairs ..........................   Passed    0.02 sec
+      Start 38: HandEye.AgreesWithIndependentOpenCVDualQuaternionSolution
+38/81 Test #38: HandEye.AgreesWithIndependentOpenCVDualQuaternionSolution ........................   Passed    0.02 sec
+      Start 39: HandEye.TsaiRemainsStableWithAnisotropicSmallRotationsAndNoise
+39/81 Test #39: HandEye.TsaiRemainsStableWithAnisotropicSmallRotationsAndNoise ...................   Passed    0.02 sec
+      Start 40: HandEye.PixelRefinementRecoversTwoPosesFromBothRobotMounts
+40/81 Test #40: HandEye.PixelRefinementRecoversTwoPosesFromBothRobotMounts .......................   Passed    0.02 sec
+      Start 41: CalibrationFrames.OpticalAxesMapToForwardLeftUpAndToolMotionIsComposedOnce
+41/81 Test #41: CalibrationFrames.OpticalAxesMapToForwardLeftUpAndToolMotionIsComposedOnce .......   Passed    0.01 sec
+      Start 42: CalibrationFrames.RejectsReflectionsBadLastRowAndNaN
+42/81 Test #42: CalibrationFrames.RejectsReflectionsBadLastRowAndNaN .............................   Passed    0.01 sec
+      Start 43: CameraCalibration.ZhangAndDistortionRecoverKnownLensOnUnseenPose
+43/81 Test #43: CameraCalibration.ZhangAndDistortionRecoverKnownLensOnUnseenPose .................   Passed    0.03 sec
+      Start 44: CameraCalibration.FailsOnRepeatedOrientationAndMalformedView
+44/81 Test #44: CameraCalibration.FailsOnRepeatedOrientationAndMalformedView .....................   Passed    0.01 sec
+      Start 45: CameraCalibration.SubpixelImageCornersAndBlankImage
+45/81 Test #45: CameraCalibration.SubpixelImageCornersAndBlankImage ..............................   Passed    0.05 sec
+      Start 46: CameraCalibration.RemapUsesInverseSamplingAndRetainsOriginalImageSize
+46/81 Test #46: CameraCalibration.RemapUsesInverseSamplingAndRetainsOriginalImageSize ............   Passed    0.03 sec
+      Start 47: LetterboxTest.RgbChannelOrderAndOddPaddingInBothOrientations
+47/81 Test #47: LetterboxTest.RgbChannelOrderAndOddPaddingInBothOrientations .....................   Passed    0.01 sec
+      Start 48: LetterboxTest.BilinearMixesFourGraySamplesBeforeNormalization
+48/81 Test #48: LetterboxTest.BilinearMixesFourGraySamplesBeforeNormalization ....................   Passed    0.02 sec
+      Start 49: LetterboxTest.RejectsWrongBufferAndOversizedGrid
+49/81 Test #49: LetterboxTest.RejectsWrongBufferAndOversizedGrid .................................   Passed    0.02 sec
+      Start 50: SegDecodeTest.SameClassNmsRetainsCoincidentOtherClass
+50/81 Test #50: SegDecodeTest.SameClassNmsRetainsCoincidentOtherClass ............................   Passed    0.02 sec
+      Start 51: SegDecodeTest.TieKeepsFirstAnchorAndFirstClass
+51/81 Test #51: SegDecodeTest.TieKeepsFirstAnchorAndFirstClass ...................................   Passed    0.02 sec
+      Start 52: SegDecodeTest.RemovesPrototypePaddingBeforeBilinearInterpolation
+52/81 Test #52: SegDecodeTest.RemovesPrototypePaddingBeforeBilinearInterpolation .................   Passed    0.02 sec
+      Start 53: SegDecodeTest.CombinesSignedCoefficientsAndDropsZeroLogits
+53/81 Test #53: SegDecodeTest.CombinesSignedCoefficientsAndDropsZeroLogits .......................   Passed    0.02 sec
+      Start 54: SegDecodeTest.ClipsBeforeCroppingAndRoundsHalfToEven
+54/81 Test #54: SegDecodeTest.ClipsBeforeCroppingAndRoundsHalfToEven .............................   Passed    0.01 sec
+      Start 55: SegDecodeTest.EmptySceneAndInvalidContracts
+55/81 Test #55: SegDecodeTest.EmptySceneAndInvalidContracts ......................................   Passed    0.02 sec
+      Start 56: SegDecodeTest.CrowdedImageUsesHalfOpenFloatingBoxEdges
+56/81 Test #56: SegDecodeTest.CrowdedImageUsesHalfOpenFloatingBoxEdges ...........................   Passed    0.01 sec
+      Start 57: SegDecodeTest.ProposalPopulationControlsCropAtInclusiveWorkingPoint
+57/81 Test #57: SegDecodeTest.ProposalPopulationControlsCropAtInclusiveWorkingPoint ..............   Passed    0.02 sec
+      Start 58: SegDecodeTest.ProposalFloorStaysStrictWhenWorkingPointIsLower
+58/81 Test #58: SegDecodeTest.ProposalFloorStaysStrictWhenWorkingPointIsLower ....................   Passed    0.02 sec
+      Start 59: SegDecodeTest.RejectsInvalidProbabilitiesMarginsAndOverflowingFiniteProducts
+59/81 Test #59: SegDecodeTest.RejectsInvalidProbabilitiesMarginsAndOverflowingFiniteProducts .....   Passed    0.02 sec
+      Start 60: SegDecodeTest.ReviewTriggersOnlyForObservableDecisionBoundaries
+60/81 Test #60: SegDecodeTest.ReviewTriggersOnlyForObservableDecisionBoundaries ..................   Passed    0.01 sec
+      Start 61: OrtSegEngineTest.InvalidBackendAndMissingReleaseSurfaceErrors
+61/81 Test #61: OrtSegEngineTest.InvalidBackendAndMissingReleaseSurfaceErrors ....................   Passed    0.04 sec
+      Start 62: OrtReleaseTest.CpuPredictsArchivedMasksFromUnlabelledRgbdFrame
+62/81 Test #62: OrtReleaseTest.CpuPredictsArchivedMasksFromUnlabelledRgbdFrame ...................   Passed    0.39 sec
+      Start 63: OrtReleaseTest.CheckedCudaResolvesForegroundAndKeepsConfidentEmptyFrameInFp16
+63/81 Test #63: OrtReleaseTest.CheckedCudaResolvesForegroundAndKeepsConfidentEmptyFrameInFp16 ....   Passed    1.70 sec
+      Start 64: OrtReleaseIntegrityTest.RejectsSingleByteChangeBeforeOpeningGraph
+64/81 Test #64: OrtReleaseIntegrityTest.RejectsSingleByteChangeBeforeOpeningGraph ................   Passed    0.14 sec
+      Start 65: OrtReleaseIntegrityTest.DetectsSwappedObjectIdsWithUnchangedGraphShape
+65/81 Test #65: OrtReleaseIntegrityTest.DetectsSwappedObjectIdsWithUnchangedGraphShape ...........   Passed    0.21 sec
+      Start 66: LetterboxReferenceTest.RealSensorCropsAgreeWithOpenCvAtEveryRgbAndGrayPixel
+66/81 Test #66: LetterboxReferenceTest.RealSensorCropsAgreeWithOpenCvAtEveryRgbAndGrayPixel ......   Passed    0.08 sec
+      Start 67: Se3Exponential.QuarterTurnCouplesTranslationAndInvertsAtNegativeTwist
+67/81 Test #67: Se3Exponential.QuarterTurnCouplesTranslationAndInvertsAtNegativeTwist ............   Passed    0.01 sec
+      Start 68: PoseGeometry.AreaWeightedSamplingUsesMetricTrianglesAndRejectsEmptyArea
+68/81 Test #68: PoseGeometry.AreaWeightedSamplingUsesMetricTrianglesAndRejectsEmptyArea ..........   Passed    0.01 sec
+      Start 69: PoseGeometry.OrientedVoxelsDropOppositeNormalsAndTreeBreaksTiesByInputIndex
+69/81 Test #69: PoseGeometry.OrientedVoxelsDropOppositeNormalsAndTreeBreaksTiesByInputIndex ......   Passed    0.01 sec
+      Start 70: Fpfh.RigidMotionPreservesAllThreeMarginalsAndSparsePointsStayUnsupported
+70/81 Test #70: Fpfh.RigidMotionPreservesAllThreeMarginalsAndSparsePointsStayUnsupported .........   Passed    0.05 sec
+      Start 71: FpfhRansac.FindsFullPoseWithoutAnInitialTransformUnderPartialOcclusion
+71/81 Test #71: FpfhRansac.FindsFullPoseWithoutAnInitialTransformUnderPartialOcclusion ...........   Passed    0.29 sec
+      Start 72: FpfhRansac.RejectsSparseDescriptorsAndInvalidRatio
+72/81 Test #72: FpfhRansac.RejectsSparseDescriptorsAndInvalidRatio ...............................   Passed    0.03 sec
+      Start 73: FpfhRansac.EdgeCheckRejectsUniformScaleEvenWithMatchingDescriptors
+73/81 Test #73: FpfhRansac.EdgeCheckRejectsUniformScaleEvenWithMatchingDescriptors ...............   Passed    0.01 sec
+      Start 74: RobustIcp.BothKernelsRecoverPerturbationWithOcclusionDepthNoiseAndClutter
+74/81 Test #74: RobustIcp.BothKernelsRecoverPerturbationWithOcclusionDepthNoiseAndClutter ........   Passed    0.02 sec
+      Start 75: RobustIcp.TukeyRejectsBiasedReturnsWhileHuberRetainsBoundedInfluence
+75/81 Test #75: RobustIcp.TukeyRejectsBiasedReturnsWhileHuberRetainsBoundedInfluence .............   Passed    0.01 sec
+      Start 76: RobustIcp.ReportsUnobservablePlaneDisjointCloudAndUnconvergedBudget
+76/81 Test #76: RobustIcp.ReportsUnobservablePlaneDisjointCloudAndUnconvergedBudget ..............   Passed    0.01 sec
+      Start 77: RobustIcp.FinalFitnessAndBothResidualsAgreeWithExhaustiveCorrespondences
+77/81 Test #77: RobustIcp.FinalFitnessAndBothResidualsAgreeWithExhaustiveCorrespondences .........   Passed    0.04 sec
+      Start 78: RobustIcp.RejectsReflectionsInvalidSchedulesAndNonfiniteSamples
+78/81 Test #78: RobustIcp.RejectsReflectionsInvalidSchedulesAndNonfiniteSamples ..................   Passed    0.01 sec
+      Start 79: PoseMetrics.UsesCatalogSymmetryForOffsetAxisHalfTurnAndStrictDiameterThreshold
+79/81 Test #79: PoseMetrics.UsesCatalogSymmetryForOffsetAxisHalfTurnAndStrictDiameterThreshold ...   Passed    0.01 sec
+      Start 80: PoseMetrics.AddSQueriesTruthAgainstEstimateWithEuclideanUnsquaredDistances
+80/81 Test #80: PoseMetrics.AddSQueriesTruthAgainstEstimateWithEuclideanUnsquaredDistances .......   Passed    0.01 sec
+      Start 81: PoseMetrics.AngularErrorRemovesTextRoundoffAndADDUsesOriginalCoordinates
+81/81 Test #81: PoseMetrics.AngularErrorRemovesTextRoundoffAndADDUsesOriginalCoordinates .........   Passed    0.01 sec
+
+100% tests passed, 0 tests failed out of 81
+
+Total Test time (real) =   4.25 sec
+fixture=synthetic-2x2-gray8-depth16 sequence=1 samples=4 same_storage=true frame_publish_us=1.700
+Running C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase3-env\Scripts\python.exe -s -m unittest discover -s tests -p test_*.py -v
+Running C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\run_benchmark_suite.exe
+Running C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\run_vision_pipeline.exe --pose --output C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\phase5-output\official-masks
+Running C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\run_vision_pipeline.exe --pose --backend cpu --scene C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\phase5-output\tmpf276yb7h --output C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\phase5-output\predictions
+Running C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\run_vision_pipeline.exe --pose --scene C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\phase5-output\tmpf276yb7h --output C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase5-acceptance\phase5-output\changed-reference --frame 2 --instance 4
+controlled=True official_mask_recall=7/21 predicted_mask_recall=3/21 independent_max={'translation_mm': 4.142293619224802e-09, 'rotation_deg': 4.963283117831452e-10, 'distance_mm': 2.3783286451362073e-09}

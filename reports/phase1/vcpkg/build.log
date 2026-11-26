@@ -1,0 +1,30 @@
+start=2026-11-26T14:01:06.8959774+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\vcpkg-p1-final --parallel 2
+[1/24] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/24] Building CXX object CMakeFiles\vision_core.dir\src\core\buffered_grabber.cpp.obj
+[3/24] Linking CXX static library vision_core.lib
+[4/24] Building CXX object CMakeFiles\vision_png.dir\_deps\ve_png-src\lodepng.cpp.obj
+[5/24] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\geometry.cpp.obj
+[6/24] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\spatial.cpp.obj
+[7/24] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\rgbd.cpp.obj
+[8/24] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\config.cpp.obj
+Defining YAML_CPP_API for DLL import
+[9/24] Linking CXX static library vision_png.lib
+[10/24] Building CXX object CMakeFiles\vision_pointcloud.dir\src\pointcloud\pipeline.cpp.obj
+[11/24] Linking CXX static library vision_pointcloud.lib
+[12/24] Building CXX object CMakeFiles\vision_bop.dir\src\io\mesh.cpp.obj
+[13/24] Building CXX object CMakeFiles\vision_bop.dir\src\io\bop.cpp.obj
+Defining YAML_CPP_API for DLL import
+[14/24] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[15/24] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[16/24] Linking CXX static library vision_bop.lib
+[17/24] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[18/24] Building CXX object CMakeFiles\run_vision_pipeline.dir\apps\run_vision_pipeline.cpp.obj
+[19/24] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\pointcloud_test.cpp.obj
+[20/24] Linking CXX executable vision_core_smoke.exe
+[21/24] Building CXX object CMakeFiles\vision_phase1_tests.dir\tests\bop_test.cpp.obj
+[22/24] Linking CXX executable vision_core_tests.exe
+[23/24] Linking CXX executable run_vision_pipeline.exe
+[24/24] Linking CXX executable vision_phase1_tests.exe
+exit=0 wall_ms=13719

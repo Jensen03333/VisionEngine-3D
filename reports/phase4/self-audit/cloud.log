@@ -1,0 +1,5 @@
+frame=2 raw_workspace=386684 flying=0 plane=21938 clean=23408
+frame=253 raw_workspace=344563 flying=0 plane=32823 clean=24189
+frame=493 raw_workspace=87130 flying=0 plane=0 clean=9683
+ort=1.20.0 backend=cuda-fp16 init_ms=308.663 warmup=0 measured=3
+Checked 3 frames, 8 predicted masks, 12415 points.

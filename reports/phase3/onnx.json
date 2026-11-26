@@ -1,0 +1,149 @@
+{
+  "checker": "onnx.checker.check_model(full_check=True)",
+  "onnx": "1.17.0",
+  "runtime": "1.20.1",
+  "provider": "CPUExecutionProvider",
+  "graphs": {
+    "fp32": {
+      "file": "tless_yolo11s_seg_fp32_3683087f4ba1.onnx",
+      "opset": 17,
+      "tensors": [
+        {
+          "name": "images",
+          "type": "FLOAT",
+          "shape": [
+            1,
+            3,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "output0",
+          "type": "FLOAT",
+          "shape": [
+            1,
+            41,
+            5376
+          ]
+        },
+        {
+          "name": "output1",
+          "type": "FLOAT",
+          "shape": [
+            1,
+            32,
+            128,
+            128
+          ]
+        }
+      ],
+      "initializer_elements": {
+        "FLOAT": 10068751
+      },
+      "nodes": 391,
+      "operators": [
+        "Add",
+        "Concat",
+        "Constant",
+        "Conv",
+        "ConvTranspose",
+        "Div",
+        "Gather",
+        "MatMul",
+        "MaxPool",
+        "Mul",
+        "Reshape",
+        "Resize",
+        "Shape",
+        "Sigmoid",
+        "Slice",
+        "Softmax",
+        "Split",
+        "Sub",
+        "Transpose"
+      ],
+      "sha256": "3683087f4ba1c68e82fbc3a89e46f1627605c9bfdd0171b6bebb63b855d33ab8",
+      "bytes": 40458540
+    },
+    "fp16": {
+      "file": "tless_yolo11s_seg_fp16_979e5e0668ce.onnx",
+      "opset": 17,
+      "tensors": [
+        {
+          "name": "images",
+          "type": "FLOAT16",
+          "shape": [
+            1,
+            3,
+            512,
+            512
+          ]
+        },
+        {
+          "name": "output0",
+          "type": "FLOAT16",
+          "shape": [
+            1,
+            41,
+            5376
+          ]
+        },
+        {
+          "name": "output1",
+          "type": "FLOAT16",
+          "shape": [
+            1,
+            32,
+            128,
+            128
+          ]
+        }
+      ],
+      "initializer_elements": {
+        "FLOAT16": 10068751
+      },
+      "nodes": 391,
+      "operators": [
+        "Add",
+        "Concat",
+        "Constant",
+        "Conv",
+        "ConvTranspose",
+        "Div",
+        "Gather",
+        "MatMul",
+        "MaxPool",
+        "Mul",
+        "Reshape",
+        "Resize",
+        "Shape",
+        "Sigmoid",
+        "Slice",
+        "Softmax",
+        "Split",
+        "Sub",
+        "Transpose"
+      ],
+      "sha256": "979e5e0668ce330738330b4a60fcef48826bf0e2a04caca4488f0fa6c95145d1",
+      "bytes": 20267219
+    }
+  },
+  "local_fp32_fp16_smoke": [
+    {
+      "image": "images/val/s04_f000000.png",
+      "max_box_abs_px": 1.1108474731445312,
+      "max_score_abs": 0.004223674535751343,
+      "max_coefficient_abs": 0.007883474230766296,
+      "max_prototype_abs": 0.062315940856933594
+    },
+    {
+      "image": "images/val/s10_f000005.png",
+      "max_box_abs_px": 1.908966064453125,
+      "max_score_abs": 0.002765059471130371,
+      "max_coefficient_abs": 0.008821964263916016,
+      "max_prototype_abs": 0.057610511779785156
+    }
+  ],
+  "checkpoint_sha256": "2e7e8253cf6f33f6383b75f55870c1e95cb250386d5b7e47f4109d1cdc0c8bd6"
+}

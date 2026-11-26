@@ -1,0 +1,26 @@
+[
+  {
+    "file": "test_primesense/000012/mask_visib/000066_000004.png",
+    "object_id": 7,
+    "png_area": 27155,
+    "metadata_area": 27154
+  },
+  {
+    "file": "test_primesense/000012/mask_visib/000142_000001.png",
+    "object_id": 2,
+    "png_area": 3389,
+    "metadata_area": 3388
+  },
+  {
+    "file": "test_primesense/000014/mask_visib/000054_000000.png",
+    "object_id": 19,
+    "png_area": 6481,
+    "metadata_area": 6480
+  },
+  {
+    "file": "test_primesense/000019/mask_visib/000055_000005.png",
+    "object_id": 17,
+    "png_area": 20979,
+    "metadata_area": 20978
+  }
+]

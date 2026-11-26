@@ -1,0 +1,68 @@
+{
+  "backend": "cuda-fp32",
+  "python_ort": "1.20.0",
+  "torch": "2.5.1+cu121",
+  "torch_device": "cpu",
+  "torch_precision": "fp32",
+  "providers": [
+    "CUDAExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "test_frames": 113,
+  "input_max_abs": 0.0,
+  "pairs": {
+    "phase3_torch": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 1.0,
+      "min_iou": 1.0,
+      "fraction_iou_over_995": 1.0
+    },
+    "python_ort_cpp": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 0.9999995623536426,
+      "min_iou": 0.999938856618771,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.0,
+        "score": 0.0,
+        "coefficient": 0.0,
+        "prototype": 0.0
+      }
+    },
+    "torch_cpp": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 0.9999995623536426,
+      "min_iou": 0.999938856618771,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.009918212890625,
+        "score": 6.377696990966797e-06,
+        "coefficient": 3.24249267578125e-05,
+        "prototype": 0.00017070770263671875
+      }
+    },
+    "torch_python_ort": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 1.0,
+      "min_iou": 1.0,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.009918212890625,
+        "score": 6.377696990966797e-06,
+        "coefficient": 3.24249267578125e-05,
+        "prototype": 0.00017070770263671875
+      }
+    }
+  },
+  "boundary_cases": [],
+  "same_precision_gate_passed": true,
+  "original_fp32_gate_passed": true
+}

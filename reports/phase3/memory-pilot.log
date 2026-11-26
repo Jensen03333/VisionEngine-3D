@@ -1,0 +1,11 @@
+baseline/allocator_cap 1545326592 1154673408
+Resources {"budget_bytes": 3200000000, "nvml_baseline_bytes": 1545326592, "device_capacity_bytes": 4294967296, "nvml_peak_bytes": 1781653504, "torch_peak_allocated_bytes": 118954496, "torch_peak_reserved_bytes": 138412032, "samples": 39, "sample_interval_s": 0.1, "host_min_available_bytes": 3465494528, "host_process_peak_rss_bytes": 1708707840, "elapsed_s": 4.2028264999971725}
+Traceback (most recent call last):
+  File "<stdin>", line 23, in <module>
+  File "D:\Anaconda\envs\torch_gpu\lib\site-packages\torch\_tensor.py", line 581, in backward
+    torch.autograd.backward(
+  File "D:\Anaconda\envs\torch_gpu\lib\site-packages\torch\autograd\__init__.py", line 347, in backward
+    _engine_run_backward(
+  File "D:\Anaconda\envs\torch_gpu\lib\site-packages\torch\autograd\graph.py", line 825, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: element 0 of tensors does not require grad and does not have a grad_fn

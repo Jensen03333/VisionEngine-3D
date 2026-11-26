@@ -1,0 +1,13 @@
+tless_test_primesense_bop19.zip: 2287 members, 156 ranges, 240.7 MB to fetch
+tless_test_primesense_bop19.zip: 40/156 ranges
+tless_test_primesense_bop19.zip: 80/156 ranges
+tless_test_primesense_bop19.zip: 120/156 ranges
+tless_train_primesense.zip: 628 members, 308 ranges, 18.6 MB to fetch
+tless_train_primesense.zip: 40/308 ranges
+tless_train_primesense.zip: 80/308 ranges
+tless_train_primesense.zip: 120/308 ranges
+tless_train_primesense.zip: 160/308 ranges
+tless_train_primesense.zip: 200/308 ranges
+tless_train_primesense.zip: 240/308 ranges
+tless_train_primesense.zip: 280/308 ranges
+Verified inputs {'revision': '5fd309a04476a842d93abfb584fba9ee7caecdf1', 'files': 2915, 'sha256': '82687e143a27cbfaaf5510ce4ac21ebe634d1f1d32649a3b06a6e0737a24350b'}

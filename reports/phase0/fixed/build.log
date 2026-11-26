@@ -1,0 +1,10 @@
+start=2026-11-26T13:25:20.6741106+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build "C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\Acceptance Release" --parallel 2
+[1/6] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/6] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[3/6] Linking CXX static library vision_core.lib
+[4/6] Linking CXX executable vision_core_smoke.exe
+[5/6] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[6/6] Linking CXX executable vision_core_tests.exe
+exit=0 wall_ms=2946

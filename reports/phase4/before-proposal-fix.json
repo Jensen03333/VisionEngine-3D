@@ -1,0 +1,64 @@
+{
+  "backend": "cpu",
+  "python_ort": "1.20.0",
+  "torch": "2.5.1+cu121",
+  "torch_device": "cpu",
+  "torch_precision": "fp32",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "test_frames": 113,
+  "input_max_abs": 0.0,
+  "pairs": {
+    "phase3_torch": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 0.9931532065385478,
+      "min_iou": 0.9651370196205611,
+      "fraction_iou_over_995": 0.46096654275092935
+    },
+    "python_ort_cpp": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 0.9999997895929297,
+      "min_iou": 0.9999434004980756,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.0,
+        "score": 0.0,
+        "coefficient": 0.0,
+        "prototype": 0.0
+      }
+    },
+    "torch_cpp": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 0.9999997895929297,
+      "min_iou": 0.9999434004980756,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.00848388671875,
+        "score": 4.693865776062012e-06,
+        "coefficient": 2.7358531951904297e-05,
+        "prototype": 0.00014734268188476562
+      }
+    },
+    "torch_python_ort": {
+      "instance_slots": 269,
+      "unmatched": 0,
+      "empty_frames": 12,
+      "mean_iou": 1.0,
+      "min_iou": 1.0,
+      "fraction_iou_over_995": 1.0,
+      "max_abs": {
+        "box_px": 0.00848388671875,
+        "score": 4.693865776062012e-06,
+        "coefficient": 2.7358531951904297e-05,
+        "prototype": 0.00014734268188476562
+      }
+    }
+  }
+}

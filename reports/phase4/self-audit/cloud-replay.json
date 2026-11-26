@@ -1,0 +1,319 @@
+{
+  "schema": 1,
+  "coordinate_frame": "camera_optical_frame",
+  "length_unit": "m",
+  "cloud_directory": "clouds-65148207883700-0",
+  "models": [],
+  "frames": [
+    {
+      "frame_id": 2,
+      "width": 720,
+      "height": 540,
+      "has_capture_time": false,
+      "meters_per_tick": 0.0001,
+      "K": [
+        1075.65091572,
+        0,
+        373.06888344,
+        0,
+        1073.90347929,
+        239.72159802,
+        0,
+        0,
+        1
+      ],
+      "invalid": 2116,
+      "flying": 0,
+      "raw_workspace": 386684,
+      "counts": {
+        "projected": 386684,
+        "workspace": 386684,
+        "voxels": 45409,
+        "off_plane": 23471,
+        "supported": 23412,
+        "normals": 23408
+      },
+      "plane": {
+        "inliers": 21938,
+        "detected": true,
+        "normal": [
+          -0.00498546346948,
+          -0.299753359742,
+          -0.954003704645
+        ],
+        "offset_m": 0.758488302919,
+        "rms_m": 0.00141809823257
+      },
+      "depth_us": 47880,
+      "geometry_us": 192535.1,
+      "instances": [
+        {
+          "prediction_index": 0,
+          "object_id": 23,
+          "score": 0.89794921875,
+          "bbox_xyxy": [
+            248.291015625,
+            105.029296875,
+            440.771484375,
+            221.923828125
+          ],
+          "mask_pixels": 14466,
+          "eroded_pixels": 13560,
+          "status": "ok",
+          "counts": {
+            "projected": 13462,
+            "workspace": 13462,
+            "voxels": 1549,
+            "off_plane": 1549,
+            "supported": 1536,
+            "normals": 1534
+          }
+        },
+        {
+          "prediction_index": 1,
+          "object_id": 23,
+          "score": 0.87939453125,
+          "bbox_xyxy": [
+            348.662109375,
+            188.7890625,
+            559.775390625,
+            301.640625
+          ],
+          "mask_pixels": 17105,
+          "eroded_pixels": 16323,
+          "status": "ok",
+          "counts": {
+            "projected": 16297,
+            "workspace": 16297,
+            "voxels": 2000,
+            "off_plane": 2000,
+            "supported": 1999,
+            "normals": 1999
+          }
+        },
+        {
+          "prediction_index": 2,
+          "object_id": 19,
+          "score": 0.61328125,
+          "bbox_xyxy": [
+            241.787109375,
+            255.9375,
+            343.212890625,
+            378.984375
+          ],
+          "mask_pixels": 8377,
+          "eroded_pixels": 7628,
+          "status": "ok",
+          "counts": {
+            "projected": 7097,
+            "workspace": 7097,
+            "voxels": 852,
+            "off_plane": 852,
+            "supported": 848,
+            "normals": 848
+          }
+        },
+        {
+          "prediction_index": 3,
+          "object_id": 23,
+          "score": 0.60400390625,
+          "bbox_xyxy": [
+            182.109375,
+            201.796875,
+            300.9375,
+            315.703125
+          ],
+          "mask_pixels": 5963,
+          "eroded_pixels": 5257,
+          "status": "ok",
+          "counts": {
+            "projected": 5245,
+            "workspace": 5245,
+            "voxels": 771,
+            "off_plane": 771,
+            "supported": 766,
+            "normals": 766
+          }
+        }
+      ],
+      "mask_source": "prediction",
+      "fp32_reviewed": false
+    },
+    {
+      "frame_id": 253,
+      "width": 720,
+      "height": 540,
+      "has_capture_time": false,
+      "meters_per_tick": 0.0001,
+      "K": [
+        1075.65091572,
+        0,
+        367.06888344,
+        0,
+        1073.90347929,
+        287.72159802,
+        0,
+        0,
+        1
+      ],
+      "invalid": 38925,
+      "flying": 0,
+      "raw_workspace": 344563,
+      "counts": {
+        "projected": 349875,
+        "workspace": 344577,
+        "voxels": 57159,
+        "off_plane": 24336,
+        "supported": 24189,
+        "normals": 24189
+      },
+      "plane": {
+        "inliers": 32823,
+        "detected": true,
+        "normal": [
+          0.00744939079251,
+          -0.734969404939,
+          -0.678059348715
+        ],
+        "offset_m": 0.540755774921,
+        "rms_m": 0.00125168502399
+      },
+      "depth_us": 48149.9,
+      "geometry_us": 209256.5,
+      "instances": [
+        {
+          "prediction_index": 0,
+          "object_id": 23,
+          "score": 0.8876953125,
+          "bbox_xyxy": [
+            169.8046875,
+            176.484375,
+            372.3046875,
+            296.71875
+          ],
+          "mask_pixels": 18893,
+          "eroded_pixels": 18076,
+          "status": "ok",
+          "counts": {
+            "projected": 18011,
+            "workspace": 18011,
+            "voxels": 2595,
+            "off_plane": 2595,
+            "supported": 2575,
+            "normals": 2574
+          }
+        },
+        {
+          "prediction_index": 1,
+          "object_id": 23,
+          "score": 0.7822265625,
+          "bbox_xyxy": [
+            280.634765625,
+            231.6796875,
+            505.458984375,
+            368.7890625
+          ],
+          "mask_pixels": 21533,
+          "eroded_pixels": 20355,
+          "status": "ok",
+          "counts": {
+            "projected": 20345,
+            "workspace": 20345,
+            "voxels": 2603,
+            "off_plane": 2603,
+            "supported": 2596,
+            "normals": 2596
+          }
+        },
+        {
+          "prediction_index": 2,
+          "object_id": 19,
+          "score": 0.69775390625,
+          "bbox_xyxy": [
+            438.22265625,
+            158.203125,
+            527.87109375,
+            289.6875
+          ],
+          "mask_pixels": 7961,
+          "eroded_pixels": 7439,
+          "status": "ok",
+          "counts": {
+            "projected": 7439,
+            "workspace": 7439,
+            "voxels": 1330,
+            "off_plane": 1330,
+            "supported": 1323,
+            "normals": 1321
+          }
+        }
+      ],
+      "mask_source": "prediction",
+      "fp32_reviewed": false
+    },
+    {
+      "frame_id": 493,
+      "width": 720,
+      "height": 540,
+      "has_capture_time": false,
+      "meters_per_tick": 0.0001,
+      "K": [
+        1075.65091572,
+        0,
+        364.06888344,
+        0,
+        1073.90347929,
+        311.72159802,
+        0,
+        0,
+        1
+      ],
+      "invalid": 297244,
+      "flying": 0,
+      "raw_workspace": 87130,
+      "counts": {
+        "projected": 91556,
+        "workspace": 87130,
+        "voxels": 9683,
+        "off_plane": 9683,
+        "supported": 9683,
+        "normals": 9683
+      },
+      "plane": {
+        "inliers": 0,
+        "detected": false,
+        "normal": null,
+        "offset_m": null,
+        "rms_m": null
+      },
+      "depth_us": 14047.6,
+      "geometry_us": 65941.6,
+      "instances": [
+        {
+          "prediction_index": 0,
+          "object_id": 23,
+          "score": 0.67138671875,
+          "bbox_xyxy": [
+            195.205078125,
+            157.1484375,
+            281.513671875,
+            239.4140625
+          ],
+          "mask_pixels": 5698,
+          "eroded_pixels": 5364,
+          "status": "ok",
+          "counts": {
+            "projected": 5195,
+            "workspace": 5195,
+            "voxels": 777,
+            "off_plane": 777,
+            "supported": 777,
+            "normals": 777
+          }
+        }
+      ],
+      "mask_source": "prediction",
+      "fp32_reviewed": false
+    }
+  ]
+}

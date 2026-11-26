@@ -1,0 +1,55 @@
+HTTP(S) proxy set to unreachable loopback; CPU FP32; published checkpoint models\tless_yolo11s_seg_2e7e8253cf6f.pt; separate output build/phase3-offline-replay
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.04s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *segm*
+DONE (t=0.19s).
+Accumulating evaluation results...
+DONE (t=0.05s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.310
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.428
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.380
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.000
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.275
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.313
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.386
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.495
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.500
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.000
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.477
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.581
+val {'mask_mAP50_95': 0.30994479700059274, 'mask_mAP50': 0.4282732858136427, 'mask_mAP75': 0.38042370443843393, 'mask_AP50_95_by_object': {19: 0.42286222780362326, 20: 0.13953172302023437, 22: 0.20203221372541694, 23: 0.6070116629943393, 24: 0.1782861574593498}, 'tp': 93, 'fp': 87, 'fn': 157, 'precision': 0.5166666666666667, 'recall': 0.372, 'f1': 0.4325581395348837, 'gt': 250, 'predictions': 180, 'mask_iou_matched': 0.8615600385560686, 'mask_iou_gt_zero_misses': 0.3205003343428575, 'visibility': {'heavy': {'gt': 13, 'matched': 0, 'recall': 0.0}, 'partial': {'gt': 25, 'matched': 5, 'recall': 0.2}, 'clear': {'gt': 212, 'matched': 88, 'recall': 0.41509433962264153}}, 'matched_touching': 77, 'touching_with_neighbor_spill': 72, 'touching_neighbor_spill_px': 30782}
+creating index...
+index created!
+Loading and preparing results...
+DONE (t=0.06s)
+creating index...
+index created!
+Running per image evaluation...
+Evaluate annotation type *segm*
+DONE (t=0.29s).
+Accumulating evaluation results...
+DONE (t=0.08s).
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.198
+ Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.310
+ Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.250
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.000
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.143
+ Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.288
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.218
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.423
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.432
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.000
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.407
+ Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.489
+test {'mask_mAP50_95': 0.19810593509163546, 'mask_mAP50': 0.3102681816886935, 'mask_mAP75': 0.2497138950192798, 'mask_AP50_95_by_object': {19: 0.10136648758734351, 20: 0.0734153421986246, 22: 0.00806390702743495, 23: 0.5597872296434658, 24: 0.24789670900130845}, 'tp': 115, 'fp': 154, 'fn': 285, 'precision': 0.4275092936802974, 'recall': 0.2875, 'f1': 0.34379671150971597, 'gt': 400, 'predictions': 269, 'mask_iou_matched': 0.8225441612851915, 'mask_iou_gt_zero_misses': 0.23648144636949253, 'visibility': {'heavy': {'gt': 30, 'matched': 0, 'recall': 0.0}, 'partial': {'gt': 76, 'matched': 4, 'recall': 0.05263157894736842}, 'clear': {'gt': 294, 'matched': 111, 'recall': 0.37755102040816324}}, 'matched_touching': 94, 'touching_with_neighbor_spill': 88, 'touching_neighbor_spill_px': 53097}
+SHA256 identical val_predictions.json 385396D7CE7994C427C8739E63B52C0845DDC56B00D53614F738FD66F203C7B9
+SHA256 identical test_predictions.json 1DDB501F6E6E35919366DCB2F064BEAC860FB618FF623E56A4674D431FDBC4B4
+SHA256 identical validation_threshold.json 3200EEA7C64871ED046D807A1E63A254100D4C2262BEC6200859A30F0C13358D
+SHA256 identical val_instances.csv EB52B8DDBCE510996B9CBCAA9D03A1960A586D09A082F812AD6F89236E462451
+SHA256 identical test_instances.csv B8E3B74D34DEE8BDF3FCC65B26D5DEC4AB00F7154071BF88E0D7904262D38887
+SHA256 identical metrics.json F15DD7326A4AC38E82CB5174C48686C42E3372A79BC236E12105E6313CA97211

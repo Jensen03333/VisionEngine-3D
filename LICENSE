@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 VisionEngine-3D contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Dataset attribution
+
+The separate T-LESS images, annotations and CAD meshes, and the point clouds
+and visualizations derived from them, are attributed to T. Hodan, P. Haluza,
+S. Obdrzalek, J. Matas, M. Lourakis and X. Zabulis and provided under
+Creative Commons Attribution 4.0 International. See datasets/README.md for
+the authors' citation, source, license link and a description of adaptations.
+The Phase 2 DS1 chessboard captures and robot logs are from Amy Tabb, USDA
+Agricultural Research Service. See datasets/README.md for the data DOI,
+public-domain designation, reference tables and description of derivatives.
+Bundled dependencies retain the upstream licenses listed in third_party/README.md.
+
+Phase 3 segmentation weights
+
+Ultralytics YOLO11 pretrained checkpoints and the fine-tuned PyTorch and ONNX
+weights provided in models/ use the upstream GNU Affero General Public License
+v3.0. See models/LICENSE-AGPL-3.0.txt, the release manifest in models/, and
+docs/phase3_segmentation.md for the corresponding training and export sources.
+T-LESS image crops, composites, segmentation labels and diagnostic overlays
+carry the T-LESS attribution and CC BY 4.0 terms described above.

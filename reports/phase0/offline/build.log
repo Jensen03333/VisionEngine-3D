@@ -1,0 +1,15 @@
+start=2026-11-26T13:21:11.5681981+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=--build C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\offline --parallel 2
+[1/11] Building CXX object CMakeFiles\vision_core.dir\src\core\frame_context.cpp.obj
+[2/11] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest_main.dir\src\gtest_main.cc.obj
+[3/11] Linking CXX static library vision_core.lib
+[4/11] Building CXX object _deps\googletest-build\googletest\CMakeFiles\gtest.dir\src\gtest-all.cc.obj
+[5/11] Linking CXX static library lib\gtest.lib
+[6/11] Building CXX object CMakeFiles\vision_core_smoke.dir\apps\core_smoke.cpp.obj
+[7/11] Building CXX object CMakeFiles\vision_core_tests.dir\tests\scoped_profiler_test.cpp.obj
+[8/11] Linking CXX static library lib\gtest_main.lib
+[9/11] Building CXX object CMakeFiles\vision_core_tests.dir\tests\frame_context_test.cpp.obj
+[10/11] Linking CXX executable vision_core_smoke.exe
+[11/11] Linking CXX executable vision_core_tests.exe
+exit=0 wall_ms=6033

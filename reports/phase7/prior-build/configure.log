@@ -1,0 +1,20 @@
+start=2026-11-26T17:47:33.4863829+08:00 jobs=2 host=x64 target=x64
+executable=E:\Microsoft Visual Studio\vs2022\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe
+args=-S C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D -B C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\build\phase6-signoff -G Ninja -DCMAKE_CXX_COMPILER=cl -DCMAKE_BUILD_TYPE=Release -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DBUILD_TESTING=ON -DVE_BUILD_POSE=True -DVE_BUILD_PCL_BASELINE=ON -DVE_PCL_ROOT=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase6-pcl\Library -DVE_BUILD_CALIBRATION=ON -DOpenCV_DIR=C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake -DVE_BUILD_INFERENCE=ON -DVE_ORT_ROOT=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase4-ort -DVE_TEST_INFERENCE_RELEASE=True -DVE_USE_SYSTEM_DEPS=OFF -DVE_ARCHIVE_DIR=
+-- Dependency eigen-3.4.0.tar.gz: bundled local archive
+-- Eigen 3.4.0 | header-only | SHA-256 pinned
+-- Dependency googletest-1.15.2.tar.gz: bundled local archive
+-- GoogleTest 1.15.2 | gtest + gtest_main | SHA-256 pinned
+-- Dependency yaml-cpp-0.8.0.tar.gz: bundled local archive
+-- Dependency lodepng-7b2893e.tar.gz: bundled local archive
+-- OpenCV ARCH: x64
+-- OpenCV RUNTIME: vc16
+-- OpenCV STATIC: OFF
+-- Found OpenCV 4.10.0 in C:/Users/Lenovo/Documents/Codex/2026-11-22/files-pasted-by-the-user-fallguard/work/native/opencv-env/Library/cmake/x64/vc16/lib
+-- You might need to add C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake\x64\vc16\bin to your PATH to be able to run your applications.
+-- vision_calib | OpenCV 4.10.0 | C:\Users\Lenovo\Documents\Codex\2026-11-22\files-pasted-by-the-user-fallguard\work\native\opencv-env\Library\cmake
+-- VisionEngine-3D 0.1.0 | MSVC 19.44.35229.0 | 8-byte pointers | C++17
+-- Configuring done (1.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Lenovo/Documents/ChatGPT/VisionEngine-3D/build/phase6-signoff
+exit=0 wall_ms=1636

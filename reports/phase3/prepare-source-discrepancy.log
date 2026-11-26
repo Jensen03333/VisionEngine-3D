@@ -1,0 +1,10 @@
+start=2026-11-26T15:05:57.3642950+08:00 exe=C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\.cache\phase3-env\Scripts\python.exe args=python_lab/dataset_tools/prepare_phase3.py --report C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\reports\phase3\split.json
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\python_lab\dataset_tools\prepare_phase3.py", line 273, in <module>
+    main()
+  File "C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\python_lab\dataset_tools\prepare_phase3.py", line 259, in main
+    items = source_masks(args.raw, group, frame, gt[str(frame)], info[str(frame)], rgb.shape[:2])
+  File "C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\python_lab\dataset_tools\prepare_phase3.py", line 104, in source_masks
+    raise ValueError(f"Inconsistent visible area or fraction {path}")
+ValueError: Inconsistent visible area or fraction C:\Users\Lenovo\Documents\ChatGPT\VisionEngine-3D\datasets\raw\tless_phase3\test_primesense\000012\mask_visib\000066_000004.png
+exit=1 end=2026-11-26T15:06:04.1351655+08:00

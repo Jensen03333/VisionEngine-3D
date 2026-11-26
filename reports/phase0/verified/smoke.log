@@ -1,0 +1,5 @@
+start=2026-11-26T13:17:48.6021776+08:00 jobs=2 host=x64 target=x64
+executable=C:\Users\Lenovo\Documents\Codex\2026-11-26\files-pasted-by-the-user-c\work\builds\verified\vision_core_smoke.exe
+args=
+fixture=synthetic-2x2-gray16depth sequence=1 samples=4 same_storage=true frame_publish_us=1.900
+exit=0 wall_ms=65
